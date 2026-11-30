@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "Please cite this software when using the NavWitness evaluators or reproduction tools. Prof. Jaerock Kwon served as thesis advisor."
 type: software
 title: NavWitness
-version: 1.0.0
+version: 1.1.0
 authors:
   - given-names: Ali
     family-names: Al-Bustami

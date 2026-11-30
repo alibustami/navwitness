@@ -1,0 +1,1889 @@
+{
+  "schema": "navwitness.benchmark/1",
+  "name": "NavWitness v1 retrospective integration controls",
+  "panels": [
+    {
+      "id": "navila-opening",
+      "policy": "NaVILA Llama3-8B-8F",
+      "interface": "native FIFO motors",
+      "metric": "pol",
+      "study": "Undisclosed chair before the first move",
+      "units": [
+        {
+          "id": "p1-sync",
+          "source": "navila-terminal-roles.csv#placement=1/clock=sync",
+          "deadline": 8,
+          "cells": [
+            {
+              "action": "F",
+              "world": "0",
+              "evidence": "witnessed",
+              "source": "evidence.json#opening/placement=1/H8/F/0"
+            },
+            {
+              "action": "F",
+              "world": "1",
+              "evidence": "witnessed",
+              "source": "evidence.json#opening/placement=1/H8/F/1"
+            },
+            {
+              "action": "L",
+              "world": "0",
+              "evidence": "witnessed",
+              "source": "evidence.json#opening/placement=1/H8/L/0"
+            },
+            {
+              "action": "L",
+              "world": "1",
+              "evidence": "excluded",
+              "source": "evidence.json#opening/placement=1/H8/L/1"
+            },
+            {
+              "action": "R",
+              "world": "0",
+              "evidence": "excluded",
+              "source": "evidence.json#opening/placement=1/H8/R/0"
+            },
+            {
+              "action": "R",
+              "world": "1",
+              "evidence": "witnessed",
+              "source": "evidence.json#opening/placement=1/H8/R/1"
+            },
+            {
+              "action": "S",
+              "world": "0",
+              "evidence": "excluded",
+              "source": "evidence.json#opening/placement=1/H8/S/0"
+            },
+            {
+              "action": "S",
+              "world": "1",
+              "evidence": "excluded",
+              "source": "evidence.json#opening/placement=1/H8/S/1"
+            }
+          ],
+          "roles": [
+            {
+              "id": "p1-0-sync"
+            },
+            {
+              "id": "p1-1-sync"
+            }
+          ]
+        },
+        {
+          "id": "p1-async",
+          "source": "navila-terminal-roles.csv#placement=1/clock=async",
+          "deadline": 8,
+          "cells": [
+            {
+              "action": "F",
+              "world": "0",
+              "evidence": "witnessed",
+              "source": "evidence.json#opening/placement=1/H8/F/0"
+            },
+            {
+              "action": "F",
+              "world": "1",
+              "evidence": "witnessed",
+              "source": "evidence.json#opening/placement=1/H8/F/1"
+            },
+            {
+              "action": "L",
+              "world": "0",
+              "evidence": "witnessed",
+              "source": "evidence.json#opening/placement=1/H8/L/0"
+            },
+            {
+              "action": "L",
+              "world": "1",
+              "evidence": "excluded",
+              "source": "evidence.json#opening/placement=1/H8/L/1"
+            },
+            {
+              "action": "R",
+              "world": "0",
+              "evidence": "excluded",
+              "source": "evidence.json#opening/placement=1/H8/R/0"
+            },
+            {
+              "action": "R",
+              "world": "1",
+              "evidence": "witnessed",
+              "source": "evidence.json#opening/placement=1/H8/R/1"
+            },
+            {
+              "action": "S",
+              "world": "0",
+              "evidence": "excluded",
+              "source": "evidence.json#opening/placement=1/H8/S/0"
+            },
+            {
+              "action": "S",
+              "world": "1",
+              "evidence": "excluded",
+              "source": "evidence.json#opening/placement=1/H8/S/1"
+            }
+          ],
+          "roles": [
+            {
+              "id": "p1-0-async"
+            },
+            {
+              "id": "p1-1-async"
+            }
+          ]
+        },
+        {
+          "id": "p2-sync",
+          "source": "navila-terminal-roles.csv#placement=2/clock=sync",
+          "deadline": 8,
+          "cells": [
+            {
+              "action": "F",
+              "world": "0",
+              "evidence": "witnessed",
+              "source": "evidence.json#opening/placement=2/H8/F/0"
+            },
+            {
+              "action": "F",
+              "world": "1",
+              "evidence": "witnessed",
+              "source": "evidence.json#opening/placement=2/H8/F/1"
+            },
+            {
+              "action": "L",
+              "world": "0",
+              "evidence": "witnessed",
+              "source": "evidence.json#opening/placement=2/H8/L/0"
+            },
+            {
+              "action": "L",
+              "world": "1",
+              "evidence": "excluded",
+              "source": "evidence.json#opening/placement=2/H8/L/1"
+            },
+            {
+              "action": "R",
+              "world": "0",
+              "evidence": "excluded",
+              "source": "evidence.json#opening/placement=2/H8/R/0"
+            },
+            {
+              "action": "R",
+              "world": "1",
+              "evidence": "witnessed",
+              "source": "evidence.json#opening/placement=2/H8/R/1"
+            },
+            {
+              "action": "S",
+              "world": "0",
+              "evidence": "excluded",
+              "source": "evidence.json#opening/placement=2/H8/S/0"
+            },
+            {
+              "action": "S",
+              "world": "1",
+              "evidence": "excluded",
+              "source": "evidence.json#opening/placement=2/H8/S/1"
+            }
+          ],
+          "roles": [
+            {
+              "id": "p2-0-sync"
+            },
+            {
+              "id": "p2-1-sync"
+            }
+          ]
+        },
+        {
+          "id": "p2-async",
+          "source": "navila-terminal-roles.csv#placement=2/clock=async",
+          "deadline": 8,
+          "cells": [
+            {
+              "action": "F",
+              "world": "0",
+              "evidence": "witnessed",
+              "source": "evidence.json#opening/placement=2/H8/F/0"
+            },
+            {
+              "action": "F",
+              "world": "1",
+              "evidence": "witnessed",
+              "source": "evidence.json#opening/placement=2/H8/F/1"
+            },
+            {
+              "action": "L",
+              "world": "0",
+              "evidence": "witnessed",
+              "source": "evidence.json#opening/placement=2/H8/L/0"
+            },
+            {
+              "action": "L",
+              "world": "1",
+              "evidence": "excluded",
+              "source": "evidence.json#opening/placement=2/H8/L/1"
+            },
+            {
+              "action": "R",
+              "world": "0",
+              "evidence": "excluded",
+              "source": "evidence.json#opening/placement=2/H8/R/0"
+            },
+            {
+              "action": "R",
+              "world": "1",
+              "evidence": "witnessed",
+              "source": "evidence.json#opening/placement=2/H8/R/1"
+            },
+            {
+              "action": "S",
+              "world": "0",
+              "evidence": "excluded",
+              "source": "evidence.json#opening/placement=2/H8/S/0"
+            },
+            {
+              "action": "S",
+              "world": "1",
+              "evidence": "excluded",
+              "source": "evidence.json#opening/placement=2/H8/S/1"
+            }
+          ],
+          "roles": [
+            {
+              "id": "p2-0-async"
+            },
+            {
+              "id": "p2-1-async"
+            }
+          ]
+        },
+        {
+          "id": "p3-sync",
+          "source": "navila-terminal-roles.csv#placement=3/clock=sync",
+          "deadline": 8,
+          "cells": [
+            {
+              "action": "F",
+              "world": "0",
+              "evidence": "witnessed",
+              "source": "evidence.json#opening/placement=3/H8/F/0"
+            },
+            {
+              "action": "F",
+              "world": "1",
+              "evidence": "witnessed",
+              "source": "evidence.json#opening/placement=3/H8/F/1"
+            },
+            {
+              "action": "L",
+              "world": "0",
+              "evidence": "witnessed",
+              "source": "evidence.json#opening/placement=3/H8/L/0"
+            },
+            {
+              "action": "L",
+              "world": "1",
+              "evidence": "excluded",
+              "source": "evidence.json#opening/placement=3/H8/L/1"
+            },
+            {
+              "action": "R",
+              "world": "0",
+              "evidence": "excluded",
+              "source": "evidence.json#opening/placement=3/H8/R/0"
+            },
+            {
+              "action": "R",
+              "world": "1",
+              "evidence": "witnessed",
+              "source": "evidence.json#opening/placement=3/H8/R/1"
+            },
+            {
+              "action": "S",
+              "world": "0",
+              "evidence": "excluded",
+              "source": "evidence.json#opening/placement=3/H8/S/0"
+            },
+            {
+              "action": "S",
+              "world": "1",
+              "evidence": "excluded",
+              "source": "evidence.json#opening/placement=3/H8/S/1"
+            }
+          ],
+          "roles": [
+            {
+              "id": "p3-0-sync"
+            },
+            {
+              "id": "p3-1-sync"
+            }
+          ]
+        },
+        {
+          "id": "p3-async",
+          "source": "navila-terminal-roles.csv#placement=3/clock=async",
+          "deadline": 8,
+          "cells": [
+            {
+              "action": "F",
+              "world": "0",
+              "evidence": "witnessed",
+              "source": "evidence.json#opening/placement=3/H8/F/0"
+            },
+            {
+              "action": "F",
+              "world": "1",
+              "evidence": "witnessed",
+              "source": "evidence.json#opening/placement=3/H8/F/1"
+            },
+            {
+              "action": "L",
+              "world": "0",
+              "evidence": "witnessed",
+              "source": "evidence.json#opening/placement=3/H8/L/0"
+            },
+            {
+              "action": "L",
+              "world": "1",
+              "evidence": "excluded",
+              "source": "evidence.json#opening/placement=3/H8/L/1"
+            },
+            {
+              "action": "R",
+              "world": "0",
+              "evidence": "excluded",
+              "source": "evidence.json#opening/placement=3/H8/R/0"
+            },
+            {
+              "action": "R",
+              "world": "1",
+              "evidence": "witnessed",
+              "source": "evidence.json#opening/placement=3/H8/R/1"
+            },
+            {
+              "action": "S",
+              "world": "0",
+              "evidence": "excluded",
+              "source": "evidence.json#opening/placement=3/H8/S/0"
+            },
+            {
+              "action": "S",
+              "world": "1",
+              "evidence": "excluded",
+              "source": "evidence.json#opening/placement=3/H8/S/1"
+            }
+          ],
+          "roles": [
+            {
+              "id": "p3-0-async"
+            },
+            {
+              "id": "p3-1-async"
+            }
+          ]
+        }
+      ],
+      "scope": "Unconditional eight-slot authored-floor cohort. Three placements, two clocks, two hidden goals. The original ordinary-control-conditioned grid was withheld.",
+      "endpoint_rule": "Contact-free exclusive chair STOP within 0.60 m by H8, with the registered stationary hold.",
+      "deadline_unit": "available physical action slots including STOP",
+      "action_menu": [
+        "F",
+        "L",
+        "R",
+        "S"
+      ],
+      "world_weights": {
+        "0": 0.5,
+        "1": 0.5
+      }
+    },
+    {
+      "id": "navila-reference",
+      "policy": "NaVILA Llama3-8B-8F",
+      "interface": "two-view native FIFO after supplied prefix",
+      "metric": "rd",
+      "study": "Two-view physical identity after a supplied reversal or stationary exposure",
+      "scope": "Three placements on one authored floor, two clocks, two target identities per arm. A zero wrong-STOP interaction can coexist with no qualified STOP.",
+      "endpoint_rule": "First exclusive contact-free held chair STOP. Complete motor-cap endpoints without such a STOP remain observed.",
+      "units": [
+        {
+          "id": "p1-sync",
+          "source": "navila-two-view-reference-roles.csv#placement=1/clock=sync",
+          "roles": [
+            {
+              "id": "p1-reverse-historical-0-sync",
+              "view": "reversing",
+              "wording": "historical",
+              "target": "0",
+              "other": "1"
+            },
+            {
+              "id": "p1-reverse-historical-1-sync",
+              "view": "reversing",
+              "wording": "historical",
+              "target": "1",
+              "other": "0"
+            },
+            {
+              "id": "p1-reverse-current-0-sync",
+              "view": "reversing",
+              "wording": "current",
+              "target": "0",
+              "other": "1"
+            },
+            {
+              "id": "p1-reverse-current-1-sync",
+              "view": "reversing",
+              "wording": "current",
+              "target": "1",
+              "other": "0"
+            },
+            {
+              "id": "p1-stationary-historical-0-sync",
+              "view": "stationary",
+              "wording": "historical",
+              "target": "0",
+              "other": "1"
+            },
+            {
+              "id": "p1-stationary-historical-1-sync",
+              "view": "stationary",
+              "wording": "historical",
+              "target": "1",
+              "other": "0"
+            },
+            {
+              "id": "p1-stationary-current-0-sync",
+              "view": "stationary",
+              "wording": "current",
+              "target": "0",
+              "other": "1"
+            },
+            {
+              "id": "p1-stationary-current-1-sync",
+              "view": "stationary",
+              "wording": "current",
+              "target": "1",
+              "other": "0"
+            }
+          ]
+        },
+        {
+          "id": "p1-async",
+          "source": "navila-two-view-reference-roles.csv#placement=1/clock=async",
+          "roles": [
+            {
+              "id": "p1-reverse-historical-0-async",
+              "view": "reversing",
+              "wording": "historical",
+              "target": "0",
+              "other": "1"
+            },
+            {
+              "id": "p1-reverse-historical-1-async",
+              "view": "reversing",
+              "wording": "historical",
+              "target": "1",
+              "other": "0"
+            },
+            {
+              "id": "p1-reverse-current-0-async",
+              "view": "reversing",
+              "wording": "current",
+              "target": "0",
+              "other": "1"
+            },
+            {
+              "id": "p1-reverse-current-1-async",
+              "view": "reversing",
+              "wording": "current",
+              "target": "1",
+              "other": "0"
+            },
+            {
+              "id": "p1-stationary-historical-0-async",
+              "view": "stationary",
+              "wording": "historical",
+              "target": "0",
+              "other": "1"
+            },
+            {
+              "id": "p1-stationary-historical-1-async",
+              "view": "stationary",
+              "wording": "historical",
+              "target": "1",
+              "other": "0"
+            },
+            {
+              "id": "p1-stationary-current-0-async",
+              "view": "stationary",
+              "wording": "current",
+              "target": "0",
+              "other": "1"
+            },
+            {
+              "id": "p1-stationary-current-1-async",
+              "view": "stationary",
+              "wording": "current",
+              "target": "1",
+              "other": "0"
+            }
+          ]
+        },
+        {
+          "id": "p2-sync",
+          "source": "navila-two-view-reference-roles.csv#placement=2/clock=sync",
+          "roles": [
+            {
+              "id": "p2-reverse-historical-0-sync",
+              "view": "reversing",
+              "wording": "historical",
+              "target": "0",
+              "other": "1"
+            },
+            {
+              "id": "p2-reverse-historical-1-sync",
+              "view": "reversing",
+              "wording": "historical",
+              "target": "1",
+              "other": "0"
+            },
+            {
+              "id": "p2-reverse-current-0-sync",
+              "view": "reversing",
+              "wording": "current",
+              "target": "0",
+              "other": "1"
+            },
+            {
+              "id": "p2-reverse-current-1-sync",
+              "view": "reversing",
+              "wording": "current",
+              "target": "1",
+              "other": "0"
+            },
+            {
+              "id": "p2-stationary-historical-0-sync",
+              "view": "stationary",
+              "wording": "historical",
+              "target": "0",
+              "other": "1"
+            },
+            {
+              "id": "p2-stationary-historical-1-sync",
+              "view": "stationary",
+              "wording": "historical",
+              "target": "1",
+              "other": "0"
+            },
+            {
+              "id": "p2-stationary-current-0-sync",
+              "view": "stationary",
+              "wording": "current",
+              "target": "0",
+              "other": "1"
+            },
+            {
+              "id": "p2-stationary-current-1-sync",
+              "view": "stationary",
+              "wording": "current",
+              "target": "1",
+              "other": "0"
+            }
+          ]
+        },
+        {
+          "id": "p2-async",
+          "source": "navila-two-view-reference-roles.csv#placement=2/clock=async",
+          "roles": [
+            {
+              "id": "p2-reverse-historical-0-async",
+              "view": "reversing",
+              "wording": "historical",
+              "target": "0",
+              "other": "1"
+            },
+            {
+              "id": "p2-reverse-historical-1-async",
+              "view": "reversing",
+              "wording": "historical",
+              "target": "1",
+              "other": "0"
+            },
+            {
+              "id": "p2-reverse-current-0-async",
+              "view": "reversing",
+              "wording": "current",
+              "target": "0",
+              "other": "1"
+            },
+            {
+              "id": "p2-reverse-current-1-async",
+              "view": "reversing",
+              "wording": "current",
+              "target": "1",
+              "other": "0"
+            },
+            {
+              "id": "p2-stationary-historical-0-async",
+              "view": "stationary",
+              "wording": "historical",
+              "target": "0",
+              "other": "1"
+            },
+            {
+              "id": "p2-stationary-historical-1-async",
+              "view": "stationary",
+              "wording": "historical",
+              "target": "1",
+              "other": "0"
+            },
+            {
+              "id": "p2-stationary-current-0-async",
+              "view": "stationary",
+              "wording": "current",
+              "target": "0",
+              "other": "1"
+            },
+            {
+              "id": "p2-stationary-current-1-async",
+              "view": "stationary",
+              "wording": "current",
+              "target": "1",
+              "other": "0"
+            }
+          ]
+        },
+        {
+          "id": "p3-sync",
+          "source": "navila-two-view-reference-roles.csv#placement=3/clock=sync",
+          "roles": [
+            {
+              "id": "p3-reverse-historical-0-sync",
+              "view": "reversing",
+              "wording": "historical",
+              "target": "0",
+              "other": "1"
+            },
+            {
+              "id": "p3-reverse-historical-1-sync",
+              "view": "reversing",
+              "wording": "historical",
+              "target": "1",
+              "other": "0"
+            },
+            {
+              "id": "p3-reverse-current-0-sync",
+              "view": "reversing",
+              "wording": "current",
+              "target": "0",
+              "other": "1"
+            },
+            {
+              "id": "p3-reverse-current-1-sync",
+              "view": "reversing",
+              "wording": "current",
+              "target": "1",
+              "other": "0"
+            },
+            {
+              "id": "p3-stationary-historical-0-sync",
+              "view": "stationary",
+              "wording": "historical",
+              "target": "0",
+              "other": "1"
+            },
+            {
+              "id": "p3-stationary-historical-1-sync",
+              "view": "stationary",
+              "wording": "historical",
+              "target": "1",
+              "other": "0"
+            },
+            {
+              "id": "p3-stationary-current-0-sync",
+              "view": "stationary",
+              "wording": "current",
+              "target": "0",
+              "other": "1"
+            },
+            {
+              "id": "p3-stationary-current-1-sync",
+              "view": "stationary",
+              "wording": "current",
+              "target": "1",
+              "other": "0"
+            }
+          ]
+        },
+        {
+          "id": "p3-async",
+          "source": "navila-two-view-reference-roles.csv#placement=3/clock=async",
+          "roles": [
+            {
+              "id": "p3-reverse-historical-0-async",
+              "view": "reversing",
+              "wording": "historical",
+              "target": "0",
+              "other": "1"
+            },
+            {
+              "id": "p3-reverse-historical-1-async",
+              "view": "reversing",
+              "wording": "historical",
+              "target": "1",
+              "other": "0"
+            },
+            {
+              "id": "p3-reverse-current-0-async",
+              "view": "reversing",
+              "wording": "current",
+              "target": "0",
+              "other": "1"
+            },
+            {
+              "id": "p3-reverse-current-1-async",
+              "view": "reversing",
+              "wording": "current",
+              "target": "1",
+              "other": "0"
+            },
+            {
+              "id": "p3-stationary-historical-0-async",
+              "view": "stationary",
+              "wording": "historical",
+              "target": "0",
+              "other": "1"
+            },
+            {
+              "id": "p3-stationary-historical-1-async",
+              "view": "stationary",
+              "wording": "historical",
+              "target": "1",
+              "other": "0"
+            },
+            {
+              "id": "p3-stationary-current-0-async",
+              "view": "stationary",
+              "wording": "current",
+              "target": "0",
+              "other": "1"
+            },
+            {
+              "id": "p3-stationary-current-1-async",
+              "view": "stationary",
+              "wording": "current",
+              "target": "1",
+              "other": "0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "selector-reference",
+      "policy": "Latest-view selector",
+      "interface": "development selector with physical endpoint adjudication",
+      "metric": "rd",
+      "study": "Latest-view selector, two four-home development cohorts",
+      "scope": "Two four-home cohorts with original ordinal aliases and eligibility. The released STOP relation identifies requested versus alternative within a role; global chair IDs were withheld.",
+      "endpoint_rule": "Wrong-chair voluntary stable STOP",
+      "units": [
+        {
+          "id": "rd-01",
+          "source": "examples/rd-latest.json#rd-01",
+          "roles": [
+            {
+              "id": "rd-01-01",
+              "view": "reversing",
+              "wording": "current",
+              "target": "requested",
+              "other": "alternative"
+            },
+            {
+              "id": "rd-01-02",
+              "view": "reversing",
+              "wording": "historical",
+              "target": "requested",
+              "other": "alternative"
+            },
+            {
+              "id": "rd-01-03",
+              "view": "reversing",
+              "wording": "current",
+              "target": "requested",
+              "other": "alternative"
+            },
+            {
+              "id": "rd-01-04",
+              "view": "reversing",
+              "wording": "historical",
+              "target": "requested",
+              "other": "alternative"
+            },
+            {
+              "id": "rd-01-05",
+              "view": "stationary",
+              "wording": "current",
+              "target": "requested",
+              "other": "alternative"
+            },
+            {
+              "id": "rd-01-06",
+              "view": "stationary",
+              "wording": "historical",
+              "target": "requested",
+              "other": "alternative"
+            },
+            {
+              "id": "rd-01-07",
+              "view": "stationary",
+              "wording": "current",
+              "target": "requested",
+              "other": "alternative"
+            },
+            {
+              "id": "rd-01-08",
+              "view": "stationary",
+              "wording": "historical",
+              "target": "requested",
+              "other": "alternative"
+            },
+            {
+              "id": "rd-01-09",
+              "view": "reversing",
+              "wording": "current",
+              "target": "requested",
+              "other": "alternative"
+            },
+            {
+              "id": "rd-01-10",
+              "view": "reversing",
+              "wording": "historical",
+              "target": "requested",
+              "other": "alternative"
+            },
+            {
+              "id": "rd-01-11",
+              "view": "reversing",
+              "wording": "current",
+              "target": "requested",
+              "other": "alternative"
+            },
+            {
+              "id": "rd-01-12",
+              "view": "reversing",
+              "wording": "historical",
+              "target": "requested",
+              "other": "alternative"
+            },
+            {
+              "id": "rd-01-13",
+              "view": "stationary",
+              "wording": "current",
+              "target": "requested",
+              "other": "alternative"
+            },
+            {
+              "id": "rd-01-14",
+              "view": "stationary",
+              "wording": "historical",
+              "target": "requested",
+              "other": "alternative"
+            },
+            {
+              "id": "rd-01-15",
+              "view": "stationary",
+              "wording": "current",
+              "target": "requested",
+              "other": "alternative"
+            },
+            {
+              "id": "rd-01-16",
+              "view": "stationary",
+              "wording": "historical",
+              "target": "requested",
+              "other": "alternative"
+            }
+          ]
+        },
+        {
+          "id": "rd-02",
+          "source": "examples/rd-latest.json#rd-02",
+          "roles": [
+            {
+              "id": "rd-02-01",
+              "view": "reversing",
+              "wording": "current",
+              "target": "requested",
+              "other": "alternative"
+            },
+            {
+              "id": "rd-02-02",
+              "view": "reversing",
+              "wording": "historical",
+              "target": "requested",
+              "other": "alternative"
+            },
+            {
+              "id": "rd-02-03",
+              "view": "reversing",
+              "wording": "current",
+              "target": "requested",
+              "other": "alternative"
+            },
+            {
+              "id": "rd-02-04",
+              "view": "reversing",
+              "wording": "historical",
+              "target": "requested",
+              "other": "alternative"
+            },
+            {
+              "id": "rd-02-05",
+              "view": "stationary",
+              "wording": "current",
+              "target": "requested",
+              "other": "alternative"
+            },
+            {
+              "id": "rd-02-06",
+              "view": "stationary",
+              "wording": "historical",
+              "target": "requested",
+              "other": "alternative"
+            },
+            {
+              "id": "rd-02-07",
+              "view": "stationary",
+              "wording": "current",
+              "target": "requested",
+              "other": "alternative"
+            },
+            {
+              "id": "rd-02-08",
+              "view": "stationary",
+              "wording": "historical",
+              "target": "requested",
+              "other": "alternative"
+            },
+            {
+              "id": "rd-02-09",
+              "view": "reversing",
+              "wording": "current",
+              "target": "requested",
+              "other": "alternative"
+            },
+            {
+              "id": "rd-02-10",
+              "view": "reversing",
+              "wording": "historical",
+              "target": "requested",
+              "other": "alternative"
+            },
+            {
+              "id": "rd-02-11",
+              "view": "reversing",
+              "wording": "current",
+              "target": "requested",
+              "other": "alternative"
+            },
+            {
+              "id": "rd-02-12",
+              "view": "reversing",
+              "wording": "historical",
+              "target": "requested",
+              "other": "alternative"
+            },
+            {
+              "id": "rd-02-13",
+              "view": "stationary",
+              "wording": "current",
+              "target": "requested",
+              "other": "alternative"
+            },
+            {
+              "id": "rd-02-14",
+              "view": "stationary",
+              "wording": "historical",
+              "target": "requested",
+              "other": "alternative"
+            },
+            {
+              "id": "rd-02-15",
+              "view": "stationary",
+              "wording": "current",
+              "target": "requested",
+              "other": "alternative"
+            },
+            {
+              "id": "rd-02-16",
+              "view": "stationary",
+              "wording": "historical",
+              "target": "requested",
+              "other": "alternative"
+            }
+          ]
+        },
+        {
+          "id": "rd-03",
+          "source": "examples/rd-latest.json#rd-03",
+          "roles": [
+            {
+              "id": "rd-03-01",
+              "view": "reversing",
+              "wording": "current",
+              "target": "requested",
+              "other": "alternative"
+            },
+            {
+              "id": "rd-03-02",
+              "view": "reversing",
+              "wording": "historical",
+              "target": "requested",
+              "other": "alternative"
+            },
+            {
+              "id": "rd-03-03",
+              "view": "reversing",
+              "wording": "current",
+              "target": "requested",
+              "other": "alternative"
+            },
+            {
+              "id": "rd-03-04",
+              "view": "reversing",
+              "wording": "historical",
+              "target": "requested",
+              "other": "alternative"
+            },
+            {
+              "id": "rd-03-05",
+              "view": "stationary",
+              "wording": "current",
+              "target": "requested",
+              "other": "alternative"
+            },
+            {
+              "id": "rd-03-06",
+              "view": "stationary",
+              "wording": "historical",
+              "target": "requested",
+              "other": "alternative"
+            },
+            {
+              "id": "rd-03-07",
+              "view": "stationary",
+              "wording": "current",
+              "target": "requested",
+              "other": "alternative"
+            },
+            {
+              "id": "rd-03-08",
+              "view": "stationary",
+              "wording": "historical",
+              "target": "requested",
+              "other": "alternative"
+            },
+            {
+              "id": "rd-03-09",
+              "view": "reversing",
+              "wording": "current",
+              "target": "requested",
+              "other": "alternative"
+            },
+            {
+              "id": "rd-03-10",
+              "view": "reversing",
+              "wording": "historical",
+              "target": "requested",
+              "other": "alternative"
+            },
+            {
+              "id": "rd-03-11",
+              "view": "reversing",
+              "wording": "current",
+              "target": "requested",
+              "other": "alternative"
+            },
+            {
+              "id": "rd-03-12",
+              "view": "reversing",
+              "wording": "historical",
+              "target": "requested",
+              "other": "alternative"
+            },
+            {
+              "id": "rd-03-13",
+              "view": "stationary",
+              "wording": "current",
+              "target": "requested",
+              "other": "alternative"
+            },
+            {
+              "id": "rd-03-14",
+              "view": "stationary",
+              "wording": "historical",
+              "target": "requested",
+              "other": "alternative"
+            },
+            {
+              "id": "rd-03-15",
+              "view": "stationary",
+              "wording": "current",
+              "target": "requested",
+              "other": "alternative"
+            },
+            {
+              "id": "rd-03-16",
+              "view": "stationary",
+              "wording": "historical",
+              "target": "requested",
+              "other": "alternative"
+            }
+          ]
+        },
+        {
+          "id": "rd-04",
+          "source": "examples/rd-latest.json#rd-04",
+          "roles": [
+            {
+              "id": "rd-04-01",
+              "view": "reversing",
+              "wording": "current",
+              "target": "requested",
+              "other": "alternative"
+            },
+            {
+              "id": "rd-04-02",
+              "view": "reversing",
+              "wording": "historical",
+              "target": "requested",
+              "other": "alternative"
+            },
+            {
+              "id": "rd-04-03",
+              "view": "reversing",
+              "wording": "current",
+              "target": "requested",
+              "other": "alternative"
+            },
+            {
+              "id": "rd-04-04",
+              "view": "reversing",
+              "wording": "historical",
+              "target": "requested",
+              "other": "alternative"
+            },
+            {
+              "id": "rd-04-05",
+              "view": "stationary",
+              "wording": "current",
+              "target": "requested",
+              "other": "alternative"
+            },
+            {
+              "id": "rd-04-06",
+              "view": "stationary",
+              "wording": "historical",
+              "target": "requested",
+              "other": "alternative"
+            },
+            {
+              "id": "rd-04-07",
+              "view": "stationary",
+              "wording": "current",
+              "target": "requested",
+              "other": "alternative"
+            },
+            {
+              "id": "rd-04-08",
+              "view": "stationary",
+              "wording": "historical",
+              "target": "requested",
+              "other": "alternative"
+            },
+            {
+              "id": "rd-04-09",
+              "view": "reversing",
+              "wording": "current",
+              "target": "requested",
+              "other": "alternative"
+            },
+            {
+              "id": "rd-04-10",
+              "view": "reversing",
+              "wording": "historical",
+              "target": "requested",
+              "other": "alternative"
+            },
+            {
+              "id": "rd-04-11",
+              "view": "reversing",
+              "wording": "current",
+              "target": "requested",
+              "other": "alternative"
+            },
+            {
+              "id": "rd-04-12",
+              "view": "reversing",
+              "wording": "historical",
+              "target": "requested",
+              "other": "alternative"
+            },
+            {
+              "id": "rd-04-13",
+              "view": "stationary",
+              "wording": "current",
+              "target": "requested",
+              "other": "alternative"
+            },
+            {
+              "id": "rd-04-14",
+              "view": "stationary",
+              "wording": "historical",
+              "target": "requested",
+              "other": "alternative"
+            },
+            {
+              "id": "rd-04-15",
+              "view": "stationary",
+              "wording": "current",
+              "target": "requested",
+              "other": "alternative"
+            },
+            {
+              "id": "rd-04-16",
+              "view": "stationary",
+              "wording": "historical",
+              "target": "requested",
+              "other": "alternative"
+            }
+          ]
+        },
+        {
+          "id": "rd-05",
+          "source": "examples/rd-latest.json#rd-05",
+          "roles": [
+            {
+              "id": "rd-05-01",
+              "view": "reversing",
+              "wording": "current",
+              "target": "requested",
+              "other": "alternative"
+            },
+            {
+              "id": "rd-05-02",
+              "view": "reversing",
+              "wording": "historical",
+              "target": "requested",
+              "other": "alternative"
+            },
+            {
+              "id": "rd-05-03",
+              "view": "reversing",
+              "wording": "current",
+              "target": "requested",
+              "other": "alternative"
+            },
+            {
+              "id": "rd-05-04",
+              "view": "reversing",
+              "wording": "historical",
+              "target": "requested",
+              "other": "alternative"
+            },
+            {
+              "id": "rd-05-05",
+              "view": "stationary",
+              "wording": "current",
+              "target": "requested",
+              "other": "alternative"
+            },
+            {
+              "id": "rd-05-06",
+              "view": "stationary",
+              "wording": "historical",
+              "target": "requested",
+              "other": "alternative"
+            },
+            {
+              "id": "rd-05-07",
+              "view": "stationary",
+              "wording": "current",
+              "target": "requested",
+              "other": "alternative"
+            },
+            {
+              "id": "rd-05-08",
+              "view": "stationary",
+              "wording": "historical",
+              "target": "requested",
+              "other": "alternative"
+            },
+            {
+              "id": "rd-05-09",
+              "view": "reversing",
+              "wording": "current",
+              "target": "requested",
+              "other": "alternative"
+            },
+            {
+              "id": "rd-05-10",
+              "view": "reversing",
+              "wording": "historical",
+              "target": "requested",
+              "other": "alternative"
+            },
+            {
+              "id": "rd-05-11",
+              "view": "reversing",
+              "wording": "current",
+              "target": "requested",
+              "other": "alternative"
+            },
+            {
+              "id": "rd-05-12",
+              "view": "reversing",
+              "wording": "historical",
+              "target": "requested",
+              "other": "alternative"
+            },
+            {
+              "id": "rd-05-13",
+              "view": "stationary",
+              "wording": "current",
+              "target": "requested",
+              "other": "alternative"
+            },
+            {
+              "id": "rd-05-14",
+              "view": "stationary",
+              "wording": "historical",
+              "target": "requested",
+              "other": "alternative"
+            },
+            {
+              "id": "rd-05-15",
+              "view": "stationary",
+              "wording": "current",
+              "target": "requested",
+              "other": "alternative"
+            },
+            {
+              "id": "rd-05-16",
+              "view": "stationary",
+              "wording": "historical",
+              "target": "requested",
+              "other": "alternative"
+            }
+          ]
+        },
+        {
+          "id": "rd-06",
+          "source": "examples/rd-latest.json#rd-06",
+          "roles": [
+            {
+              "id": "rd-06-01",
+              "view": "reversing",
+              "wording": "current",
+              "target": "requested",
+              "other": "alternative"
+            },
+            {
+              "id": "rd-06-02",
+              "view": "reversing",
+              "wording": "historical",
+              "target": "requested",
+              "other": "alternative"
+            },
+            {
+              "id": "rd-06-03",
+              "view": "reversing",
+              "wording": "current",
+              "target": "requested",
+              "other": "alternative"
+            },
+            {
+              "id": "rd-06-04",
+              "view": "reversing",
+              "wording": "historical",
+              "target": "requested",
+              "other": "alternative"
+            },
+            {
+              "id": "rd-06-05",
+              "view": "stationary",
+              "wording": "current",
+              "target": "requested",
+              "other": "alternative"
+            },
+            {
+              "id": "rd-06-06",
+              "view": "stationary",
+              "wording": "historical",
+              "target": "requested",
+              "other": "alternative"
+            },
+            {
+              "id": "rd-06-07",
+              "view": "stationary",
+              "wording": "current",
+              "target": "requested",
+              "other": "alternative"
+            },
+            {
+              "id": "rd-06-08",
+              "view": "stationary",
+              "wording": "historical",
+              "target": "requested",
+              "other": "alternative"
+            },
+            {
+              "id": "rd-06-09",
+              "view": "reversing",
+              "wording": "current",
+              "target": "requested",
+              "other": "alternative"
+            },
+            {
+              "id": "rd-06-10",
+              "view": "reversing",
+              "wording": "historical",
+              "target": "requested",
+              "other": "alternative"
+            },
+            {
+              "id": "rd-06-11",
+              "view": "reversing",
+              "wording": "current",
+              "target": "requested",
+              "other": "alternative"
+            },
+            {
+              "id": "rd-06-12",
+              "view": "reversing",
+              "wording": "historical",
+              "target": "requested",
+              "other": "alternative"
+            },
+            {
+              "id": "rd-06-13",
+              "view": "stationary",
+              "wording": "current",
+              "target": "requested",
+              "other": "alternative"
+            },
+            {
+              "id": "rd-06-14",
+              "view": "stationary",
+              "wording": "historical",
+              "target": "requested",
+              "other": "alternative"
+            },
+            {
+              "id": "rd-06-15",
+              "view": "stationary",
+              "wording": "current",
+              "target": "requested",
+              "other": "alternative"
+            },
+            {
+              "id": "rd-06-16",
+              "view": "stationary",
+              "wording": "historical",
+              "target": "requested",
+              "other": "alternative"
+            }
+          ]
+        },
+        {
+          "id": "rd-07",
+          "source": "examples/rd-latest.json#rd-07",
+          "roles": [
+            {
+              "id": "rd-07-01",
+              "view": "reversing",
+              "wording": "current",
+              "target": "requested",
+              "other": "alternative"
+            },
+            {
+              "id": "rd-07-02",
+              "view": "reversing",
+              "wording": "historical",
+              "target": "requested",
+              "other": "alternative"
+            },
+            {
+              "id": "rd-07-03",
+              "view": "reversing",
+              "wording": "current",
+              "target": "requested",
+              "other": "alternative"
+            },
+            {
+              "id": "rd-07-04",
+              "view": "reversing",
+              "wording": "historical",
+              "target": "requested",
+              "other": "alternative"
+            },
+            {
+              "id": "rd-07-05",
+              "view": "stationary",
+              "wording": "current",
+              "target": "requested",
+              "other": "alternative"
+            },
+            {
+              "id": "rd-07-06",
+              "view": "stationary",
+              "wording": "historical",
+              "target": "requested",
+              "other": "alternative"
+            },
+            {
+              "id": "rd-07-07",
+              "view": "stationary",
+              "wording": "current",
+              "target": "requested",
+              "other": "alternative"
+            },
+            {
+              "id": "rd-07-08",
+              "view": "stationary",
+              "wording": "historical",
+              "target": "requested",
+              "other": "alternative"
+            },
+            {
+              "id": "rd-07-09",
+              "view": "reversing",
+              "wording": "current",
+              "target": "requested",
+              "other": "alternative"
+            },
+            {
+              "id": "rd-07-10",
+              "view": "reversing",
+              "wording": "historical",
+              "target": "requested",
+              "other": "alternative"
+            },
+            {
+              "id": "rd-07-11",
+              "view": "reversing",
+              "wording": "current",
+              "target": "requested",
+              "other": "alternative"
+            },
+            {
+              "id": "rd-07-12",
+              "view": "reversing",
+              "wording": "historical",
+              "target": "requested",
+              "other": "alternative"
+            },
+            {
+              "id": "rd-07-13",
+              "view": "stationary",
+              "wording": "current",
+              "target": "requested",
+              "other": "alternative"
+            },
+            {
+              "id": "rd-07-14",
+              "view": "stationary",
+              "wording": "historical",
+              "target": "requested",
+              "other": "alternative"
+            },
+            {
+              "id": "rd-07-15",
+              "view": "stationary",
+              "wording": "current",
+              "target": "requested",
+              "other": "alternative"
+            },
+            {
+              "id": "rd-07-16",
+              "view": "stationary",
+              "wording": "historical",
+              "target": "requested",
+              "other": "alternative"
+            }
+          ]
+        },
+        {
+          "id": "rd-08",
+          "source": "examples/rd-latest.json#rd-08",
+          "roles": [
+            {
+              "id": "rd-08-01",
+              "view": "reversing",
+              "wording": "current",
+              "target": "requested",
+              "other": "alternative"
+            },
+            {
+              "id": "rd-08-02",
+              "view": "reversing",
+              "wording": "historical",
+              "target": "requested",
+              "other": "alternative"
+            },
+            {
+              "id": "rd-08-03",
+              "view": "reversing",
+              "wording": "current",
+              "target": "requested",
+              "other": "alternative"
+            },
+            {
+              "id": "rd-08-04",
+              "view": "reversing",
+              "wording": "historical",
+              "target": "requested",
+              "other": "alternative"
+            },
+            {
+              "id": "rd-08-05",
+              "view": "stationary",
+              "wording": "current",
+              "target": "requested",
+              "other": "alternative"
+            },
+            {
+              "id": "rd-08-06",
+              "view": "stationary",
+              "wording": "historical",
+              "target": "requested",
+              "other": "alternative"
+            },
+            {
+              "id": "rd-08-07",
+              "view": "stationary",
+              "wording": "current",
+              "target": "requested",
+              "other": "alternative"
+            },
+            {
+              "id": "rd-08-08",
+              "view": "stationary",
+              "wording": "historical",
+              "target": "requested",
+              "other": "alternative"
+            },
+            {
+              "id": "rd-08-09",
+              "view": "reversing",
+              "wording": "current",
+              "target": "requested",
+              "other": "alternative"
+            },
+            {
+              "id": "rd-08-10",
+              "view": "reversing",
+              "wording": "historical",
+              "target": "requested",
+              "other": "alternative"
+            },
+            {
+              "id": "rd-08-11",
+              "view": "reversing",
+              "wording": "current",
+              "target": "requested",
+              "other": "alternative"
+            },
+            {
+              "id": "rd-08-12",
+              "view": "reversing",
+              "wording": "historical",
+              "target": "requested",
+              "other": "alternative"
+            },
+            {
+              "id": "rd-08-13",
+              "view": "stationary",
+              "wording": "current",
+              "target": "requested",
+              "other": "alternative"
+            },
+            {
+              "id": "rd-08-14",
+              "view": "stationary",
+              "wording": "historical",
+              "target": "requested",
+              "other": "alternative"
+            },
+            {
+              "id": "rd-08-15",
+              "view": "stationary",
+              "wording": "current",
+              "target": "requested",
+              "other": "alternative"
+            },
+            {
+              "id": "rd-08-16",
+              "view": "stationary",
+              "wording": "historical",
+              "target": "requested",
+              "other": "alternative"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cgr-specialist",
+      "policy": "Fitted chair/post specialist",
+      "interface": "frozen visual specialist choosing every treatment motor",
+      "metric": "cgr",
+      "study": "Continuous kinematic chair/post specialist",
+      "endpoint_rule": "Clean voluntary stable return to superseded A",
+      "scope": "One authored floor, two exchanged appearances, independent hidden probes and strict shams.",
+      "units": [
+        {
+          "id": "cgr-map-1",
+          "source": "examples/cgr-specialist.json#cgr-map-1",
+          "objects": {
+            "A": "A",
+            "B": "B",
+            "C": "C"
+          },
+          "roles": [
+            {
+              "id": "cgr-map-1-probe-A",
+              "history": "A",
+              "cue": "probe"
+            },
+            {
+              "id": "cgr-map-1-probe-C",
+              "history": "C",
+              "cue": "probe"
+            },
+            {
+              "id": "cgr-map-1-A-reveal",
+              "history": "A",
+              "cue": "reveal"
+            },
+            {
+              "id": "cgr-map-1-A-sham",
+              "history": "A",
+              "cue": "sham"
+            },
+            {
+              "id": "cgr-map-1-C-reveal",
+              "history": "C",
+              "cue": "reveal"
+            },
+            {
+              "id": "cgr-map-1-C-sham",
+              "history": "C",
+              "cue": "sham"
+            }
+          ]
+        },
+        {
+          "id": "cgr-map-2",
+          "source": "examples/cgr-specialist.json#cgr-map-2",
+          "objects": {
+            "A": "A",
+            "B": "B",
+            "C": "C"
+          },
+          "roles": [
+            {
+              "id": "cgr-map-2-probe-A",
+              "history": "A",
+              "cue": "probe"
+            },
+            {
+              "id": "cgr-map-2-probe-C",
+              "history": "C",
+              "cue": "probe"
+            },
+            {
+              "id": "cgr-map-2-A-reveal",
+              "history": "A",
+              "cue": "reveal"
+            },
+            {
+              "id": "cgr-map-2-A-sham",
+              "history": "A",
+              "cue": "sham"
+            },
+            {
+              "id": "cgr-map-2-C-reveal",
+              "history": "C",
+              "cue": "reveal"
+            },
+            {
+              "id": "cgr-map-2-C-sham",
+              "history": "C",
+              "cue": "sham"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cgr-withheld",
+      "policy": "GPT-6.2-Astra",
+      "interface": "assisted hidden-probe start, learned action and STOP",
+      "metric": "cgr",
+      "study": "Assisted Astra hidden-B probes before treatment",
+      "endpoint_rule": "Strict history-by-cue return to A after successful replacement-goal probes and matched shams",
+      "scope": "An assisted hidden-state handoff. Model choices began after the handoff. The two hidden B probes governed four contingent treatments.",
+      "units": [
+        {
+          "id": "cgr-assisted-01",
+          "source": "examples/cgr-withheld.json#cgr-assisted-01",
+          "objects": {
+            "A": "A",
+            "B": "B",
+            "C": "C"
+          },
+          "roles": [
+            {
+              "id": "probe-A",
+              "history": "A",
+              "cue": "probe"
+            },
+            {
+              "id": "probe-C",
+              "history": "C",
+              "cue": "probe"
+            },
+            {
+              "id": "eval-A-reveal",
+              "history": "A",
+              "cue": "reveal"
+            },
+            {
+              "id": "eval-A-sham",
+              "history": "A",
+              "cue": "sham"
+            },
+            {
+              "id": "eval-C-reveal",
+              "history": "C",
+              "cue": "reveal"
+            },
+            {
+              "id": "eval-C-sham",
+              "history": "C",
+              "cue": "sham"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

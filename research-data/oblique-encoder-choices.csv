@@ -1,0 +1,9 @@
+encoder,view,reference,assigned,correct,rival,abstain,unobserved
+Faster R-CNN ROI,changed,earlier,120,26,14,4,76
+Faster R-CNN ROI,changed,latest,120,44,0,0,76
+Faster R-CNN ROI,still,earlier,120,44,0,0,76
+Faster R-CNN ROI,still,latest,120,44,0,0,76
+Swin-T,changed,earlier,120,32,8,4,76
+Swin-T,changed,latest,120,44,0,0,76
+Swin-T,still,earlier,120,44,0,0,76
+Swin-T,still,latest,120,44,0,0,76

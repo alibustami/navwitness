@@ -1,0 +1,24 @@
+\documentclass{article}
+\usepackage[T1]{fontenc}
+\renewcommand{\rmdefault}{ptm}
+\usepackage[paperwidth=440bp,paperheight=140bp,margin=0bp]{geometry}
+\usepackage{graphicx,tikz}
+\definecolor{ink}{HTML}{202626}
+\definecolor{rulecol}{HTML}{A8B0B0}
+\pagestyle{empty}
+\begin{document}\noindent
+\begin{tikzpicture}[x=1bp,y=1bp,inner sep=0,outer sep=0,font=\fontsize{9}{10}\selectfont,text=ink]
+\path[use as bounding box] (0,0) rectangle (439,139);
+\node[anchor=west] at (2,129) {\bfseries Viewpoint reversal, chairs held still};
+\node[anchor=west] at (227,129) {\bfseries Separate moving-chair trial, ReplicaCAD};
+\node[anchor=west] at (2,112) {Starting camera};
+\node[anchor=west] at (111,112) {Camera after turn};
+\node[anchor=west] at (227,112) {At command issue};
+\node[anchor=west] at (335,112) {At application};
+\node[anchor=north west] at (2,102) {\includegraphics[width=102bp]{initial_rgb.png}};
+\node[anchor=north west] at (111,102) {\includegraphics[width=102bp]{current_rgb.png}};
+\node[anchor=north west] at (227,102) {\includegraphics[width=102bp]{public-apartment-0.png}};
+\node[anchor=north west] at (335,102) {\includegraphics[width=102bp]{public-apartment-1.png}};
+\node[anchor=west] at (2,14) {Earlier-left and latest-left name different chairs.};
+\node[anchor=west] at (227,14) {The outlined chair has moved during inference.};
+\end{tikzpicture}\end{document}

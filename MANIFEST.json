@@ -1,10 +1,10 @@
 {
   "project": "NavWitness",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "files": {
     "CITATION.cff": {
       "bytes": 486,
-      "sha256": "cf6e8389e5eb1ceef2c4609431a79c315a0d52e86eb1ee0b7559e0c69a757715",
+      "sha256": "ca99bd8e2156ad703da4a17db9fae52f00824a1c38abd020969a449d6d99edf1",
       "source": "NavWitness software or documentation"
     },
     "LICENSE": {
@@ -18,13 +18,13 @@
       "source": "NavWitness software or documentation"
     },
     "README.md": {
-      "bytes": 4462,
-      "sha256": "b31e0b9bf4da89ef7dd74081cd35e93a694071850baef1c0f7bc99d1f97b4c45",
+      "bytes": 6525,
+      "sha256": "14f75d98202a1af5ff56ea33eaed807a429b34761f8a987bebe0b36228d6ebea",
       "source": "NavWitness software or documentation"
     },
     "SOURCES.md": {
-      "bytes": 5496,
-      "sha256": "aa256277580db7625b906eef22ab8e8c72e0c9e1f62735823723a5a0c334fe6d",
+      "bytes": 5500,
+      "sha256": "ea5619d68508186e830354fd6432279c344ccadb1681a2011f13e265897304d1",
       "source": "NavWitness software or documentation"
     },
     "examples/cgr-specialist.json": {
@@ -93,14 +93,54 @@
       "source": "NavWitness software or documentation"
     },
     "pyproject.toml": {
-      "bytes": 1130,
-      "sha256": "89b9d3681b0d46a5f69f8b29756f19e837cd49004814ed419db0e5ec3911b235",
+      "bytes": 1189,
+      "sha256": "5db4d17c772e6f49b458570ae17e1cea46752b38fc4f1d5b3154f75277f16d2d",
       "source": "NavWitness software or documentation"
     },
     "verify_examples.py": {
       "bytes": 2470,
       "sha256": "efb16601e8df96ee21f303356ef07ebe3b70cda2fb13ea19fabd89c3b2acdad0",
       "source": "NavWitness software or documentation"
+    },
+    "navwitness_metrics/benchmark.py": {
+      "source": "Project code or documentation, see RESEARCH-NOTICE.md",
+      "bytes": 17759,
+      "sha256": "cf249984b92ad3051ff1dd12997619b03dd888a2234fc9f9d9264d929d246f6a"
+    },
+    "RESEARCH-NOTICE.md": {
+      "source": "Project code or documentation, see RESEARCH-NOTICE.md",
+      "bytes": 3134,
+      "sha256": "258275318163e51ccbf749ecc6d4d115e16d22657b9313505efe9b78c42ff08f"
+    },
+    "navwitness_metrics/examples/benchmark/evidence.json": {
+      "source": "Worked benchmark evidence, see RESEARCH-NOTICE.md",
+      "bytes": 4751,
+      "sha256": "ca768c6e0f49761300b0b982dba4eb01c353e7d8359604e39ba39ea58b285f8c"
+    },
+    "navwitness_metrics/examples/benchmark/CC-BY-4.0.txt": {
+      "source": "Worked benchmark evidence, see RESEARCH-NOTICE.md",
+      "bytes": 18657,
+      "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    "navwitness_metrics/examples/benchmark/suite.json": {
+      "source": "Worked benchmark evidence, see RESEARCH-NOTICE.md",
+      "bytes": 55976,
+      "sha256": "de682fefea55250dd32fa5e4d4c98d1039cee9d5adeebfe01a1fe1ee2240108e"
+    },
+    "navwitness_metrics/examples/benchmark/README.md": {
+      "source": "Worked benchmark evidence, see RESEARCH-NOTICE.md",
+      "bytes": 3289,
+      "sha256": "5b98e637051c1e09a7e4d75b8fa12532f71dce548f7050b63c65f862834e31de"
+    },
+    "navwitness_metrics/examples/benchmark/journal.jsonl": {
+      "source": "Worked benchmark evidence, see RESEARCH-NOTICE.md",
+      "bytes": 48616,
+      "sha256": "681a1ec28b8da91cf3d860b5c85e061daaa409d16bf995bcbca13a7789f98781"
+    },
+    "navwitness_metrics/examples/benchmark/RESEARCH-NOTICE.md": {
+      "source": "Worked benchmark evidence, see RESEARCH-NOTICE.md",
+      "bytes": 3134,
+      "sha256": "258275318163e51ccbf749ecc6d4d115e16d22657b9313505efe9b78c42ff08f"
     }
   }
 }

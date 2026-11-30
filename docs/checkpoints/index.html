@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Choose a first motor in a real two-guide R2R case and compare the reachable checkpoints with twelve Uni-NaVid drives.">
+  <title>Which first move keeps the route open? · NavWitness</title>
+  <link rel="stylesheet" href="../style.css"><link rel="stylesheet" href="checkpoint.css">
+  <script src="checkpoint.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to the experiment</a>
+  <header class="mast"><a class="wordmark" href="../">NavWitness</a><nav aria-label="Research"><a href="../#materials">Paper and data</a><a href="#drives">Measured drives</a></nav></header>
+  <main class="wrap research-reader" id="main">
+    <h1>Which first move keeps the route open?</h1>
+    <p>Two human guides began with the same three words in one scanned home. Their next checkpoints lay 1.5 metres along different routes. Each correct finish required a STOP within 0.5 metres. Choose an opening and see which destination can still be reached before the deadline.</p>
+    <figure>
+      <img src="first-motor.png" width="1100" height="350" alt="At eight commands, left and right preserve different checkpoints. At ten, any of the three moving openings preserves both.">
+      <figcaption>All 3,280 possible STOP-ending sequences were tried afresh in the eight-command case. Across all 44 wording pairs at the primary ten-command budget, zero to four were forced splits. <a href="first-motor.pdf">Open the paper figure</a>.</figcaption>
+    </figure>
+    <fieldset hidden id="controls"><legend>Replay the physical choice</legend>
+      <label>Command budget <select id="budget"><option>8</option><option>10</option><option>12</option></select></label>
+      <label>First motor <select id="opening"><option value="L">Left</option><option value="R">Right</option><option value="F">Forward</option><option value="S">STOP</option></select></label>
+    </fieldset>
+    <div class="pair" aria-live="polite" aria-atomic="true">
+      <div><h2>Left-turn guide</h2><output id="left-out">Reachable</output></div>
+      <div><h2>Right-turn guide</h2><output id="right-out">Outside reach</output></div>
+    </div>
+    <noscript><p>The displayed case starts with a left turn and has eight commands. All motor–deadline combinations are available in the CSV.</p></noscript>
+    <p>Guide labels refer to the eight-command solution at this one fork. At ten commands, either turn or forward can serve both. The radius, motor increments and explicit STOP are part of the result. <a href="checkpoint-openings.csv" download>Download the 24 physical cells</a>.</p>
+    <section id="drives"><h2>What did the navigator actually do?</h2>
+      <p>Uni-NaVid drove six times with the full guide and six after its first three shared words. From the second decision onward each pair had the same goal-specific instructions. Each condition used both goals and three seeds.</p>
+      <table><caption>Eight commands at one selected reset</caption><thead><tr><th scope="col">First message</th><th scope="col">Viable opening</th><th scope="col">Entered with time to stop</th><th scope="col">Correct voluntary STOP</th></tr></thead>
+      <tbody><tr><th scope="row">Full guide</th><td>5 / 6</td><td>5 / 6</td><td>0 / 6</td></tr><tr><th scope="row">Shared words</th><td>3 / 6</td><td>3 / 6</td><td>0 / 6</td></tr></tbody></table>
+      <p>All eight drives that entered with time to stop received a fresh model decision inside the requested region and went forward. No marker identified the local checkpoint. <a href="checkpoint-drives.csv" download>Download all 12 measured drives</a>.</p>
+    </section>
+    <p class="rights">Ali Al-Bustami, University of Michigan–Dearborn. Thesis advisor Prof. Jaerock Kwon. Original numerical measurements from Habitat and authorized Matterport3D scenes are subject to the academic agreement. <a href="https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf">Matterport academic agreement</a> · <a href="../papers/RESEARCH-NOTICE.md">Credits and reuse</a>.</p>
+    <script type="application/json" id="physical-cells">[{"deadline":8,"opening":"F","guide":"left-guide","reachable":false},{"deadline":8,"opening":"F","guide":"right-guide","reachable":false},{"deadline":8,"opening":"L","guide":"left-guide","reachable":true},{"deadline":8,"opening":"L","guide":"right-guide","reachable":false},{"deadline":8,"opening":"R","guide":"left-guide","reachable":false},{"deadline":8,"opening":"R","guide":"right-guide","reachable":true},{"deadline":8,"opening":"S","guide":"left-guide","reachable":false},{"deadline":8,"opening":"S","guide":"right-guide","reachable":false},{"deadline":10,"opening":"F","guide":"left-guide","reachable":true},{"deadline":10,"opening":"F","guide":"right-guide","reachable":true},{"deadline":10,"opening":"L","guide":"left-guide","reachable":true},{"deadline":10,"opening":"L","guide":"right-guide","reachable":true},{"deadline":10,"opening":"R","guide":"left-guide","reachable":true},{"deadline":10,"opening":"R","guide":"right-guide","reachable":true},{"deadline":10,"opening":"S","guide":"left-guide","reachable":false},{"deadline":10,"opening":"S","guide":"right-guide","reachable":false},{"deadline":12,"opening":"F","guide":"left-guide","reachable":true},{"deadline":12,"opening":"F","guide":"right-guide","reachable":true},{"deadline":12,"opening":"L","guide":"left-guide","reachable":true},{"deadline":12,"opening":"L","guide":"right-guide","reachable":true},{"deadline":12,"opening":"R","guide":"left-guide","reachable":true},{"deadline":12,"opening":"R","guide":"right-guide","reachable":true},{"deadline":12,"opening":"S","guide":"left-guide","reachable":false},{"deadline":12,"opening":"S","guide":"right-guide","reachable":false}]</script>
+  </main>
+</body></html>

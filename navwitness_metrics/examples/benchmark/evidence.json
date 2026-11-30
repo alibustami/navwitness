@@ -1,0 +1,185 @@
+{
+  "source_revision": "v1.0.0",
+  "original_enrollment_sha256": "b769761d1a3aebdc24b7f58e6e5e5b2eb7e6d5243946dbcdac0d9b810824a30c",
+  "public_dataset_revision": "2de271da524504f89f218814e7bc4e8051494a02",
+  "physical_evidence": {
+    "opening/placement=1/H8/F/0": {
+      "action": "F",
+      "world": "0",
+      "evidence": "witnessed"
+    },
+    "opening/placement=1/H8/F/1": {
+      "action": "F",
+      "world": "1",
+      "evidence": "witnessed"
+    },
+    "opening/placement=1/H8/L/0": {
+      "action": "L",
+      "world": "0",
+      "evidence": "witnessed"
+    },
+    "opening/placement=1/H8/L/1": {
+      "action": "L",
+      "world": "1",
+      "evidence": "excluded"
+    },
+    "opening/placement=1/H8/R/0": {
+      "action": "R",
+      "world": "0",
+      "evidence": "excluded"
+    },
+    "opening/placement=1/H8/R/1": {
+      "action": "R",
+      "world": "1",
+      "evidence": "witnessed"
+    },
+    "opening/placement=1/H8/S/0": {
+      "action": "S",
+      "world": "0",
+      "evidence": "excluded"
+    },
+    "opening/placement=1/H8/S/1": {
+      "action": "S",
+      "world": "1",
+      "evidence": "excluded"
+    },
+    "opening/placement=2/H8/F/0": {
+      "action": "F",
+      "world": "0",
+      "evidence": "witnessed"
+    },
+    "opening/placement=2/H8/F/1": {
+      "action": "F",
+      "world": "1",
+      "evidence": "witnessed"
+    },
+    "opening/placement=2/H8/L/0": {
+      "action": "L",
+      "world": "0",
+      "evidence": "witnessed"
+    },
+    "opening/placement=2/H8/L/1": {
+      "action": "L",
+      "world": "1",
+      "evidence": "excluded"
+    },
+    "opening/placement=2/H8/R/0": {
+      "action": "R",
+      "world": "0",
+      "evidence": "excluded"
+    },
+    "opening/placement=2/H8/R/1": {
+      "action": "R",
+      "world": "1",
+      "evidence": "witnessed"
+    },
+    "opening/placement=2/H8/S/0": {
+      "action": "S",
+      "world": "0",
+      "evidence": "excluded"
+    },
+    "opening/placement=2/H8/S/1": {
+      "action": "S",
+      "world": "1",
+      "evidence": "excluded"
+    },
+    "opening/placement=3/H8/F/0": {
+      "action": "F",
+      "world": "0",
+      "evidence": "witnessed"
+    },
+    "opening/placement=3/H8/F/1": {
+      "action": "F",
+      "world": "1",
+      "evidence": "witnessed"
+    },
+    "opening/placement=3/H8/L/0": {
+      "action": "L",
+      "world": "0",
+      "evidence": "witnessed"
+    },
+    "opening/placement=3/H8/L/1": {
+      "action": "L",
+      "world": "1",
+      "evidence": "excluded"
+    },
+    "opening/placement=3/H8/R/0": {
+      "action": "R",
+      "world": "0",
+      "evidence": "excluded"
+    },
+    "opening/placement=3/H8/R/1": {
+      "action": "R",
+      "world": "1",
+      "evidence": "witnessed"
+    },
+    "opening/placement=3/H8/S/0": {
+      "action": "S",
+      "world": "0",
+      "evidence": "excluded"
+    },
+    "opening/placement=3/H8/S/1": {
+      "action": "S",
+      "world": "1",
+      "evidence": "excluded"
+    },
+    "opening/placement=1": {
+      "checks": {
+        "common_observation": true
+      }
+    },
+    "opening/placement=2": {
+      "checks": {
+        "common_observation": true
+      }
+    },
+    "opening/placement=3": {
+      "checks": {
+        "common_observation": true
+      }
+    },
+    "camera/p1-sync": {
+      "checks": {
+        "matched_conditions": true,
+        "reference_verified": true
+      }
+    },
+    "camera/p1-async": {
+      "checks": {
+        "matched_conditions": true,
+        "reference_verified": true
+      }
+    },
+    "camera/p2-sync": {
+      "checks": {
+        "matched_conditions": true,
+        "reference_verified": true
+      }
+    },
+    "camera/p2-async": {
+      "checks": {
+        "matched_conditions": true,
+        "reference_verified": true
+      }
+    },
+    "camera/p3-sync": {
+      "checks": {
+        "matched_conditions": true,
+        "reference_verified": true
+      }
+    },
+    "camera/p3-async": {
+      "checks": {
+        "matched_conditions": true,
+        "reference_verified": true
+      }
+    }
+  },
+  "original_journal_sha256": "e678da13af00b1db09bdc029d1ba31a4ec09bfb63d9821e683aaa2e51dcf8398",
+  "public_files": {
+    "navila-terminal-roles.csv": "https://huggingface.co/datasets/alibustami/navwitness/blob/2de271da524504f89f218814e7bc4e8051494a02/navila-terminal-roles.csv",
+    "navila-two-view-reference-roles.csv": "https://huggingface.co/datasets/alibustami/navwitness/blob/2de271da524504f89f218814e7bc4e8051494a02/navila-two-view-reference-roles.csv",
+    "earned-and-withheld-reminders.csv": "https://huggingface.co/datasets/alibustami/navwitness/blob/2de271da524504f89f218814e7bc4e8051494a02/earned-and-withheld-reminders.csv"
+  },
+  "public_examples": "https://github.com/alibustami/navwitness/tree/v1.0.0/examples"
+}

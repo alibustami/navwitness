@@ -1,3 +1,7 @@
+# Reproduce NavWitness v1.1
+
+Use the wheel and offline instructions in the [benchmark guide](navwitness_metrics/examples/benchmark/README.md). Run `python3 -ISB research-data/verify_research.py` for the five new numerical tables. The standard repository replay runs the original checks and these new controls.
+
 # Reproducing NavWitness
 
 Clone the repository or download the v1.0.0 source. Python 3.11 or later can replay the published scoring examples, the numerical dataset and the manuscript's figure checks offline.

@@ -1,0 +1,7 @@
+study_home,timing,assigned,viable_h20,clean_correct_stop_h40
+1,early,6,6,0
+1,late,6,3,0
+2,early,6,3,3
+2,late,6,3,2
+3,early,6,2,2
+3,late,6,0,0

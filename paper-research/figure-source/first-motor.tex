@@ -1,0 +1,56 @@
+\documentclass{article}\usepackage[T1]{fontenc}\renewcommand{\rmdefault}{ptm}\usepackage{tikz}
+\usepackage[paperwidth=480bp,paperheight=167bp,margin=0bp]{geometry}
+\definecolor{ink}{HTML}{182D28}\definecolor{accent}{HTML}{247553}\definecolor{rust}{HTML}{994A32}\definecolor{line}{HTML}{CBD5CD}
+\pagestyle{empty}\begin{document}\noindent\begin{tikzpicture}[x=1bp,y=1bp,inner sep=0pt,outer sep=0pt,text=ink,font=\fontsize{9}{11}\selectfont]
+\path[use as bounding box](0,0)rectangle(479,166);
+\node[anchor=west] at (3,156) {\bfseries Two routes from one camera pose};
+\node[anchor=west] at (234,156) {\bfseries All 44 pairs at ten commands};
+\node[anchor=west] at (3,139) {Can an opening still serve each checkpoint?};
+\node[anchor=west] at (234,139) {Share of requested checkpoints still attainable};
+\node[anchor=center] at (123,118) {\bfseries 8 commands};
+\node[anchor=center] at (111,101) {A};
+\draw[fill=white,draw=line,line width=.9bp] (111,83) circle(3.8bp);
+\draw[fill=accent,draw=accent,line width=.9bp] (111,67) circle(3.8bp);
+\draw[fill=white,draw=line,line width=.9bp] (111,51) circle(3.8bp);
+\draw[fill=white,draw=line,line width=.9bp] (111,35) circle(3.8bp);
+\node[anchor=center] at (135,101) {B};
+\draw[fill=white,draw=line,line width=.9bp] (135,83) circle(3.8bp);
+\draw[fill=white,draw=line,line width=.9bp] (135,67) circle(3.8bp);
+\draw[fill=accent,draw=accent,line width=.9bp] (135,51) circle(3.8bp);
+\draw[fill=white,draw=line,line width=.9bp] (135,35) circle(3.8bp);
+\node[anchor=center] at (185,118) {\bfseries 10 commands};
+\node[anchor=center] at (173,101) {A};
+\draw[fill=accent,draw=accent,line width=.9bp] (173,83) circle(3.8bp);
+\draw[fill=accent,draw=accent,line width=.9bp] (173,67) circle(3.8bp);
+\draw[fill=accent,draw=accent,line width=.9bp] (173,51) circle(3.8bp);
+\draw[fill=white,draw=line,line width=.9bp] (173,35) circle(3.8bp);
+\node[anchor=center] at (197,101) {B};
+\draw[fill=accent,draw=accent,line width=.9bp] (197,83) circle(3.8bp);
+\draw[fill=accent,draw=accent,line width=.9bp] (197,67) circle(3.8bp);
+\draw[fill=accent,draw=accent,line width=.9bp] (197,51) circle(3.8bp);
+\draw[fill=white,draw=line,line width=.9bp] (197,35) circle(3.8bp);
+\node[anchor=west] at (3,83) {Forward};
+\node[anchor=west] at (3,67) {Turn left};
+\node[anchor=west] at (3,51) {Turn right};
+\node[anchor=west] at (3,35) {Stop now};
+\node[anchor=west] at (3,11) {Filled circles mark reachable STOPs.};
+\draw[line,line width=.5bp] (329.0,35)--(329.0,104);
+\node[anchor=center] at (329.0,115) {0\%};
+\draw[line,line width=.5bp] (396.0,35)--(396.0,104);
+\node[anchor=center] at (396.0,115) {50\%};
+\draw[line,line width=.5bp] (463.0,35)--(463.0,104);
+\node[anchor=center] at (463.0,115) {100\%};
+\node[anchor=west] at (234,84) {Recorded motor};
+\draw[rust,line width=2.5bp] (408.182,84)--(418.841,84);
+\draw[rust,line width=.9bp] (408.182,81)--(408.182,87);
+\draw[rust,line width=.9bp] (418.841,81)--(418.841,87);
+\node[anchor=west] at (234,60) {Best common motor};
+\draw[accent,line width=2.5bp] (444.727,60)--(455.386,60);
+\draw[accent,line width=.9bp] (444.727,57)--(444.727,63);
+\draw[accent,line width=.9bp] (455.386,57)--(455.386,63);
+\node[anchor=west] at (234,36) {Goal-informed motor};
+\draw[accent,line width=2.5bp] (446.250,36)--(455.386,36);
+\draw[accent,line width=.9bp] (446.250,33)--(446.250,39);
+\draw[accent,line width=.9bp] (455.386,33)--(455.386,39);
+\node[anchor=west] at (234,11) {Intervals retain unresolved physical outcomes.};
+\end{tikzpicture}\end{document}

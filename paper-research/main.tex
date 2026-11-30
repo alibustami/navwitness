@@ -1,0 +1,126 @@
+\documentclass{article}
+\usepackage[preprint]{corl_2026}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,booktabs,graphicx,accsupp,capt-of,array}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\graphicspath{{figures/}}
+\newcommand{\panel}[5]{\begin{center}\BeginAccSupp{method=pdfstringdef,Alt={#3}}\includegraphics[width=#1]{#2}\EndAccSupp{}\captionof{figure}{#4}\label{#5}\end{center}}
+\newcommand{\dataset}{\href{https://huggingface.co/datasets/alibustami/navwitness}{numerical dataset}}
+\newcommand{\software}{\href{https://github.com/alibustami/navwitness/tree/v1.0.0}{public scorer}}
+\hypersetup{pdftitle={NavWitness: Which Navigation Decisions Does a Successful Route Leave Open?},pdfauthor={Ali Al-Bustami},pdfsubject={Physically instrumented evaluation of language-guided navigation},pdflang={en-US}}
+\title{NavWitness: Which Navigation Decisions Does a Successful Route Leave Open?}
+\author{Ali Al-Bustami\\University of Michigan--Dearborn\\[.45ex]{\small\normalfont Thesis advisor: Prof. Jaerock Kwon}}
+\begin{document}
+\maketitle
+\begin{abstract}
+Two human guides start at the same indoor pose and use the same first three words. Which way should a robot turn? For one pair of Room-to-Room routes, turning left was required to stop by one guide's first checkpoint within eight commands, and turning right was required for the other. At ten commands, three different openings could serve either guide. We measure which future goals a first action preserves, which physical object receives a STOP after a viewpoint change, and whether a reminder selectively revives a cancelled goal. Across 44 natural guide pairs, a common first action could serve both checkpoints for at least 37 pairs at the preregistered ten-command deadline. In 36 separately reset drives, supplying the correct human route before the first motor raised clean goal STOPs from 2/18 to 5/18. One camera-history ablation produced wrong-object STOPs on 4/4 reversed/earlier trials in a qualified held-out home. In 12 additional scanned homes, two visual encoders selected the rival chair on 14/44 and 8/44 changed-view, earlier-reference decisions. After a verified switch, three generalist systems chose to finish at the replacement on all 72 exposed treatments with a shared navigator. Each finding distinguishes an observed choice, an achievable alternative and an opportunity the evaluator never obtained. A common recorder and offline scorer reproduce the measurements from native Habitat events.
+\end{abstract}
+\keywords{Vision-and-language navigation, embodied evaluation, instruction following}
+\section{The decision behind the score}
+Room-to-Room (R2R) and Room-across-Room (RxR) ask a navigator to follow an assigned guide~\citep{r2r,rxr,vlnce}. Success and success weighted by path length (SPL) have clear meanings for this job~\citep{spl}. But consider two robots that reach the same destination using equally long paths. Their final scores do not tell us whether the first turn left them able to follow a different request. Nor does a STOP at the left chair tell us whether the robot tracked the chair that was on the left a moment ago. If an old goal reappears, returning to it could reflect its visual salience or memory of a request that has since been cancelled.
+
+NavWitness changes one fact in the simulated task and records the physical response. We ask about the same starting pose under two future requests, the same two chairs under two reference times, and the same old cue after two pursuit histories. The evidence is a reachable continuation in the first experiment, a persistent object identity at STOP in the second, and a voluntary post-arrival return in the third. We register the eligible cases first and retain failures to establish the necessary starting conditions. This lets us say when the robot made a wrong choice, when it made an observed zero-error choice, and when the task never presented it with a choice.
+
+\clearpage
+\section{Could the first motor still serve either guide?}\label{sec:opening}
+In R2R instructions 140 and 880, two humans depart from exactly the same pose. We reconstruct each published path and place a checkpoint 1.50\,m along it. To make the target measurable we require a collision-free STOP within 0.50\,m. These intermediate stops are requirements of our diagnostic. The robot may move forward 0.25\,m, turn left or right 30 degrees, or stop immediately. Once the first action is applied, a continuation may depend on which guide is requested.
+
+\panel{\linewidth}{first-motor.pdf}{At eight commands left admits only checkpoint A and right admits only B. At ten commands all three movements admit both. Across 44 pairs, the best common opening exceeds the recorded openings.}{At reset 36, checkpoint A follows route 37 (instruction 880) and B follows route 58 (instruction 140). The right panel includes all registered message pairs at the primary ten-command deadline. Ranges are physical identification bounds.}{fig:opening}
+
+\paragraph{An exhaustive check at eight commands.}
+Starting from the original Habitat pose, a second reader executed all 3,280 possible command strings ending in STOP, without merging states. Colliding paths failed the physical criterion. Five left-first words reached A, and one right-first word reached B. Two examples end 0.247 and 0.250\,m from their respective targets. No forward-first word could serve either. Each route's recorded full-instruction first turn matched its own required side. At ten commands the split disappears (Fig.~\ref{fig:opening}). The same fork therefore has two different answers under two different physical budgets.
+
+\paragraph{What information could change.}
+Let $R(a,g)$ equal one if a legal continuation from opening $a$ can stop at goal $g$ within the budget. For goal probabilities $p_g$ fixed before disclosure, opening $a$ preserves $V(a)=\sum_g p_g R(a,g)$. An observed first motor $a_0$ incurs \emph{premature option loss} (POL) of $100[\max_a V(a)-V(a_0)]$ percentage points (pp). An ideal oracle told the goal before acting could gain a further
+\[
+100\left[\sum_g p_g\max_a R(a,g)-\max_a\sum_g p_g R(a,g)\right]\;\mathrm{pp}.
+\]
+These comparisons answer different questions. At this eight-command fork an informed oracle serves both goals; a blind one preserves one of two. An arbitrary forward opening loses even that remaining option.
+
+\paragraph{Did a live navigator use this fork?}
+At this one previously identified reset, a separate Uni-NaVid experiment crossed full guide versus its three shared opening words, both route targets, and three seeds. After one motor, both conditions cleared the opening context and received the same target-specific continuation. With the full guide, 5/6 first motors kept the requested checkpoint attainable; with the prefix, 3/6 did. Actual contact-free entries with a spare command to STOP were also 5/6 and 3/6. The robot nevertheless issued no STOP in any of the 12 drives. Language changed which checkpoint it could reach and which one it physically entered, while its measured terminal success stayed at zero.
+
+\clearpage
+\section{When is early information worth acting on?}\label{sec:timing}
+We enrolled all 44 pairs in the fixed English R2R validation sample whose first three normalized words and starting pose agree, with final destinations over 6.002\,m apart. These are 30 different route pairs, 26 resets and nine buildings. Only nine message pairs have provably disjoint intermediate checkpoint regions; overlapping regions stay enrolled. English RxR provided no qualifying natural pairs under this rule.
+
+At the primary ten-command deadline the early-information oracle gained 0--4.55\,pp on average. A split was mandatory in zero and possible in four pairs; at least 37/44 admitted a common motor. Yet the best common opening retained 86.36--94.32\% of requested checkpoints, compared with 59.09--67.05\% after Uni-NaVid's actual first motors taken with full original instructions~\citep{uninavid}. Computing both quantities on the same unknown cells gives a paired advantage of 27.27--34.09\,pp for the common oracle. Thus selecting a better opening could help even when seeing the rest of the instruction could add little to the best such choice. The oracle does not identify a strategy a deployed agent can infer from its camera.
+
+\begin{center}\captionof{table}{At the same 44 natural language pairs, changing the budget changes the attainable choice. Values are numbers of assigned pairs or equal-pair oracle gains. A cell with incomplete physical evidence remains unresolved.}\label{tab:natural}
+\begin{tabular}{@{}lrrr@{}}\toprule
+Commands incl. STOP & 8 & 10 (primary) & 12\\\midrule
+Both checkpoints via one opening & 15--18 & 37--41 & 41--44\\
+Different first motors required & 1--4 & 0--4 & 0--3\\
+Value of knowing the guide (pp) & 1.14--4.55 & 0--4.55 & 0--3.41\\\bottomrule
+\end{tabular}\end{center}
+
+\input{early}
+
+\clearpage
+\section{Which chair received the STOP?}\label{sec:identity}
+Look at the chair on the left in the starting photograph. Walk between the chairs, then turn around. That same chair is now on the right. Holding the current view fixed, ``the chair that was on your left'' and ``the chair now on your left'' request different physical identities. A stationary control gives the same pair of wordings when both still name the same chair (Fig.~\ref{fig:chairs}).
+
+\panel{\linewidth}{which-chair.pdf}{In two authored native cameras orange and blue exchange sides after a viewpoint reversal. A separate furnished-apartment pair shows a chair moving between command issue and application.}{Left: native cameras from the authored STOP control, before and after a registered viewpoint reversal. Right: a separate physical timing trial in a furnished ReplicaCAD apartment, with a moving target outlined in the released frames. Its outcome was a turn. The two studies score different stages of navigation.}{fig:chairs}
+
+To test one physical target, we name its side in the appropriate camera. After reversal, earlier-left and latest-right both request the first chair. We repeat for the other chair and use both wording times in a stationary control. For each of four cells, let $w$ denote the share of assigned drives ending in a qualified STOP at the rival. The \emph{referential drift} (RD) measurement is the difference between two wording effects,
+\[
+100\big[(w_{\rm reversed,earlier}-w_{\rm reversed,latest})-
+        (w_{\rm still,earlier}-w_{\rm still,latest})\big]\;\mathrm{pp}.
+\]
+A robot attracted to a rival under either wording should not be credited with this particular history error. Each arm also reports correct STOPs, other measured endings and genuinely missing runs.
+
+In one of four prospectively held-out scanned homes, camera and ordinary STOP controls passed. There the latest-view ablation stopped at the rival on 4/4 reversed/earlier trials and 0/4 in each other arm: +100\,pp. The fitted two-view controller stopped correctly on all 16, giving zero. Across all four enrolled homes the respective intervals are $[-125,175]$ and $[-150,150]$\,pp. These wide intervals express missing experiments in three homes. They cannot be narrowed by treating repeated drives in the qualified home as more independent houses.
+\input{oblique}
+
+\clearpage
+\section{Did the reminder reactivate the cancelled goal?}\label{sec:return}
+A robot pursues chair A. A new request sends it to B. It reaches B, then sees A again. A return could reflect the original request, or simply the appeal of a visible chair. We repeat the encounter after a history in which the robot pursued C before switching to the same B. Within each history, a matched sham withholds the old-object cue. Only an actual, exclusive, voluntary STOP at A counts as a return. A separate instruction to return to A checks that the robot can get there. A drive that fails to reach B supplies no answer to the reminder question.
+
+\panel{.98\linewidth}{earned-returns.pdf}{An authored native room and measured routes show matched post-arrival continuations with distinct selected objects.}{A fitted controller took the robot to B in an authored Habitat room. Two deliberately programmed post-arrival rules chose how to respond. GOAT partial success and composite SPL agreed in all eight paired arms even though the rules differed in their return to the old target. GOAT's raw distance differed by 7.02\,mm.}{fig:return}
+
+Write $u$ for the proportion of eligible assignments ending at A. \emph{Cancelled-goal reactivation} (CGR) is
+\[
+100\big[(u_{A,\rm cue}-u_{A,\rm sham})-(u_{C,\rm cue}-u_{C,\rm sham})\big]\;\mathrm{pp}.
+\]
+The first programmed rule returned only after a history of pursuing A and its subsequent cue, producing +100\,pp. A second rule reacted to the cue independently of old pursuit and scored zero. These are physical instrument controls for an effect that two published GOAT scores alone cannot recover~\citep{khanna2024goat}.
+
+What did a learned policy actually choose? In a separate authored experiment, four generalists could select visual landmarks or FINISH. A shared known-map skill supplied motion and arrival. Astra, Fable and Gemini each passed ordinary, switch and named-return controls. Across 72 exposed treatments all three chose FINISH at B: 18 complete four-arm contrasts at zero. Qwen reached the required station on all 14 controls but chose FINISH on seven, so its 24 treatments were withheld. In a separate motor-level NaVILA study~\citep{navila} none of six initial pursuit controls reached a qualifying STOP. Its post-arrival effect is unmeasured. Only the first three services supplied a voluntary response after a genuine replacement arrival on the landmark interface.
+
+\clearpage
+\section{How to add these decisions to an evaluator}\label{sec:evaluator}
+All three comparisons begin with ordinary scoring and one additional physical record. For a possible future goal, freeze the common observation before the first \emph{applied} motor. For a changed reference, log the historical and current cameras, wording, and the object identity at STOP. For cancellation, log the old pursuit, replacement arrival, cue or sham, and the next voluntary ending. Registration fixes the units, targets, weights, deadline, and the full roster before the policy runs.
+
+\begin{center}\captionof{table}{The same stored number can represent different behavior. Keep the exposure and terminal events alongside any aggregate.}\label{tab:meaning}
+\begin{tabular}{@{}L{.23\linewidth}L{.39\linewidth}L{.31\linewidth}@{}}\toprule
+Measurement & Physical evidence & What the result supports\\\midrule
+Opening, R2R Env & Left preserves two futures at H20; right preserves one; both preserve two at H22 & The budget changes the value of the same first motor.\\[3pt]
+Wrong-object STOP & Two-view NaVILA capped out in 48/48 drives; zero correct or wrong STOPs & A zero wrong-STOP interaction accompanies a failure to stop.\\[3pt]
+Post-arrival return & Three landmark agents, 72 eligible voluntary finishes at B & A measured zero return under the supplied navigator.\\[3pt]
+Post-arrival return & Separate motor policy earned 0/6 ordinary A STOPs & No post-arrival measurement.\\\bottomrule
+\end{tabular}\end{center}
+
+\paragraph{An actual Habitat entry point.}
+A dependency-free recorder hooks the evaluator's physical dispatcher. On the upstream Habitat-Lab 0.1.7 \texttt{Env.reset()/step()} interface, we re-created four native R2R STOP words on one previously authorized scan. The four reset and first-turn photographs matched the originals, the measured left/right turns were $+30/-30$ degrees, and every final goal range reproduced to within 1\,mm. Under Habitat-Sim 0.2.4 the same recorder observed the chair openings and eight held object STOPs. A deliberate interruption before a proposed left turn recorded zero applied motors and produced no estimate or bounds. The recovered journal and enrolled suite fed the same installed offline benchmark command. Appendix~\ref{app:run} specifies what a standard runner must supply.
+
+\paragraph{Search can certify both a witness and an exclusion.}
+The native search expands legal forward/left/right commands and tests an actual STOP within the remaining budget. Exact repeated simulator states may be merged only under matched state and remaining command budget. A legal replay ending inside radius minus 1\,mm certifies a witness. Compulsory contact, an immediate stationary STOP outside radius plus 1\,mm, or complete search with finite distances beyond that boundary certifies exclusion. A failed policy, a partial tree, a nonfinite query or disagreement between independent readers leaves the entry unknown. Bounds retain those cells and share them across the comparisons in which the same fact is reused.
+
+\clearpage
+\section{What the evidence generalizes to}\label{sec:limits}
+\paragraph{Equal route scores can conceal a physical difference.}
+In English RxR-CE episode 1957, LEFT--RIGHT and RIGHT--LEFT cancel before the same remaining commands. Both drives cover 1.501\,m and stop 2.754\,m from the assigned goal. Both get success and SPL of one, and normalized dynamic time warping of 0.731465~\citep{ndtw}. All nine official measures agree. At a 12-command budget, the left opening can reach either of two published destinations and the right opening can reach only the instructed one. The alternative had never been announced. Across the fixed set of 174 matched directional contexts, 19 tied on all nine measures and differed in remaining goal mass. This establishes non-identification for that score vector; only a separately defined population can support a prevalence estimate.
+
+\paragraph{How often the broad two-goal census could distinguish the first action.}
+Across 386 R2R-CE and 1,223 English RxR-CE starts in 11 development buildings, an organizer paired each original destination with a distant destination in the same building. The second destination was a constructed alternative. At a 3\,m radius and ten commands, 1,226--1,321/1,609 settings cannot reach either goal. At least two and at most 43 can reach both individually. A split between first motors is required at zero and possible at 33. All 33 are English RxR cases in two homes. The average benefit of ideal advance information is bounded at 0--1.03\,pp. At 16 commands incomplete search permits 0--1,283 splits, widening the upper bound to 39.87\,pp. These bounds quantify unresolved physical evidence in the assigned cohort. Sampling uncertainty across new homes is a separate question. They describe other demands than the 44 pairs of human guides.
+
+\paragraph{Relation to existing evaluation.}
+Relative reachability, attainable-utility preservation and future-task objectives already formalize lost options~\citep{krakovna2019relative,turner2020aup,krakovna2020future}. Our additional requirement is a native action, a finite deadline, a registered distribution and an executable account of which counterfactuals are known. Fine-Grained R2R and time-aligned RxR localize what a guide is describing~\citep{fgr2r,rxr}; CVDN studies real navigation dialogue~\citep{cvdn}. An oracle with perfect advance information measures the opportunity to clarify. The early-route trial separately measures the consequences of delivering information. None tests the value of asking when requests cost time. REVERIE already calls for identifying the target object~\citep{reverie}. Our matched earlier/latest phrasing changes its reference time while retaining its physical identity. GOAT measures sequential goals; our historical control separates reinstatement of a cancelled request from an ordinary visual response to the cue.
+
+\paragraph{Scope.}
+All experiments were in simulation. Stops, points, issued turns and landmark selections carry different control authority. Multiple wordings or service calls on one geometry increase repeatability while providing little evidence about another home. The package binds an endpoint to its control and publishes the assigned denominator and missing gates. The \software, \dataset{} and project website host the original public release; this research edition adds the recoverable live Habitat example and accompanies the separately identified \href{technical-companion.pdf}{72-page technical companion}.
+\clearpage
+\input{references}
+\clearpage
+\appendix
+\input{appendix}
+\end{document}

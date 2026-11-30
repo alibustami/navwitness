@@ -37,12 +37,13 @@ def main():
                 (target / member.filename).write_bytes(data.read(member))
         measurements = read_report(target / "verify.py")
     coverage = read_report(ROOT / "verify_examples.py")
+    followup = read_report(ROOT / "research-data/verify_research.py")
     figures_dir = ROOT / "paper"
     figures = json.loads((figures_dir / "figures.json").read_bytes())
     for name, info in figures.items():
         verify_file(figures_dir / name, info["sha256"])
     print(json.dumps({"worked_examples": list(coverage), "verified_figures": len(figures),
-                      "numerical_replay": measurements}, indent=2))
+                      "numerical_replay": measurements, "research_v1_1": followup}, indent=2))
 
 
 if __name__ == "__main__":

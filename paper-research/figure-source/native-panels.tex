@@ -1,0 +1,58 @@
+\documentclass{article}
+\usepackage[T1]{fontenc}
+\renewcommand{\rmdefault}{ptm}
+\usepackage[paperwidth=480bp,paperheight=245bp,margin=0bp]{geometry}
+\usepackage{graphicx,tikz}
+\pagestyle{empty}
+\definecolor{ink}{HTML}{233B44}
+\definecolor{aa}{HTML}{A54B1B}
+\definecolor{cc}{HTML}{385F7C}
+\definecolor{green}{HTML}{2F7560}
+\definecolor{grid}{HTML}{DAE0DF}
+\begin{document}\noindent
+\begin{tikzpicture}[x=1bp,y=1bp,every node/.style={inner sep=0pt,outer sep=0pt,text=ink,font=\fontsize{9bp}{10bp}\selectfont},lbl/.style={anchor=west},head/.style={lbl,font=\fontsize{10bp}{11bp}\selectfont\bfseries}]
+\path[use as bounding box] (0,0) rectangle (479,243);
+
+\node[head] at (7,232) {Different returns to a cancelled goal at identical success and SPL};
+\node[lbl] at (7,216) {A fitted navigator earned B. Two programmed rules then received the same reminder.};
+\node[head] at (7,194) {A-history reveal};
+\node[lbl] at (7,181) {Measured top-down paths};
+\draw[grid,line width=.4bp] (32,100.20)--(168,100.20);
+\node[anchor=east] at (28,100.20) {4 m};
+\draw[grid,line width=.4bp] (32,137.20)--(168,137.20);
+\node[anchor=east] at (28,137.20) {5 m};
+\draw[grid,line width=.4bp] (32,174.20)--(168,174.20);
+\node[anchor=east] at (28,174.20) {6 m};
+\draw[aa,line width=1.9bp] (102.000,95.157)--(102.000,95.157)--(102.000,95.157)--(102.000,95.157)--(95.459,101.698)--(88.919,108.239)--(82.378,114.779)--(75.837,121.320)--(69.296,127.861)--(62.756,134.402)--(56.215,140.942)--(49.674,147.483);
+\draw[aa,fill=white,line width=1bp] (49.674,147.483) circle[radius=2.5bp];
+\draw[cc,line width=1.9bp] (102.000,95.157)--(102.000,95.157)--(102.000,95.157)--(102.000,95.157)--(108.541,101.698)--(115.081,108.239)--(121.622,114.779)--(128.163,121.320)--(134.704,127.861)--(141.244,134.402)--(147.785,140.942)--(154.326,147.483);
+\draw[cc,fill=white,line width=1bp] (154.326,147.483) circle[radius=2.5bp];
+\fill[aa] (52.05,168.65) rectangle ++(3,3);
+\node[anchor=east,text=aa] at (49.05,170.65) {A};
+\fill[green] (102.00,117.74) rectangle ++(3,3);
+\node[anchor=west,text=green] at (108.00,119.74) {B};
+\fill[cc] (151.95,168.65) rectangle ++(3,3);
+\node[anchor=west,text=cc] at (157.95,170.65) {C};
+\fill[ink] (102.00,95.16) circle[radius=2bp];\node[anchor=north] at (102.00,92.16) {Reminder at B};
+\node[head] at (200,194) {Original camera crops};
+\node[anchor=north west] at (200,180) {\includegraphics[width=80bp,height=55bp]{reveal.png}};
+\node[lbl] at (200,117) {Reveal};
+\node[anchor=north west] at (291,180) {\includegraphics[width=80bp,height=55bp]{sham.png}};
+\node[lbl] at (291,117) {Sham};
+\node[head] at (200,96) {Four physically qualified outcomes per rule};
+\node[lbl] at (200,80) {Rule};
+\node[lbl] at (325,80) {A: R / S};
+\node[lbl] at (382,80) {C: R / S};
+\node[lbl] at (438,80) {CGR};
+\node[lbl] at (200,66) {History-sensitive};
+\node[lbl] at (325,66) {A / B};
+\node[lbl] at (382,66) {C / B};
+\node[lbl] at (438,66) {+100 pp};
+\node[lbl] at (200,52) {Cue-only};
+\node[lbl] at (325,52) {C / B};
+\node[lbl] at (382,52) {C / B};
+\node[lbl] at (438,52) {0 pp};
+\draw[grid] (200,74)--(473,74);
+\node[lbl] at (7,32) {R and S denote reveal and sham. Open circles mark STOP. Squares mark object centers.};
+\node[lbl] at (7,16) {The A-versus-C STOP gave partial success 0 and SPL 0 in both runs. Distance to B differed by 7.02 mm.};
+\end{tikzpicture}\end{document}

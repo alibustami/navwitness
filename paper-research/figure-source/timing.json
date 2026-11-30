@@ -1,0 +1,46 @@
+{
+  "8": {
+    "n": 6,
+    "viable": {
+      "early": 6,
+      "late": 3
+    },
+    "stop": {
+      "early": 0,
+      "late": 0
+    }
+  },
+  "1": {
+    "n": 6,
+    "viable": {
+      "early": 3,
+      "late": 3
+    },
+    "stop": {
+      "early": 3,
+      "late": 2
+    }
+  },
+  "11": {
+    "n": 6,
+    "viable": {
+      "early": 2,
+      "late": 0
+    },
+    "stop": {
+      "early": 2,
+      "late": 0
+    }
+  },
+  "all": {
+    "n": 18,
+    "viable": {
+      "early": 11,
+      "late": 6
+    },
+    "stop": {
+      "early": 5,
+      "late": 2
+    }
+  }
+}

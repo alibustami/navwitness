@@ -1,0 +1,13 @@
+timing,guide,repeat,opening,retained,entered_with_spare_stop,voluntary_correct_stop,contacts
+full,right-guide,1,R,true,true,false,0
+full,right-guide,2,L,false,false,false,0
+full,right-guide,3,R,true,true,false,0
+full,left-guide,1,L,true,true,false,0
+full,left-guide,2,L,true,true,false,0
+full,left-guide,3,L,true,true,false,0
+prefix,right-guide,1,L,false,false,false,0
+prefix,right-guide,2,L,false,false,false,0
+prefix,right-guide,3,L,false,false,false,0
+prefix,left-guide,1,L,true,true,false,0
+prefix,left-guide,2,L,true,true,false,0
+prefix,left-guide,3,L,true,true,false,0

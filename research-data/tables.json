@@ -1,0 +1,84 @@
+{
+  "checkpoint_openings": {
+    "file": "checkpoint-openings.csv",
+    "source_group": "mp3d",
+    "rights": "Original numerical measurements, CC BY 4.0 subject to Matterport3D academic terms; see RESEARCH-NOTICE.md.",
+    "unit": "One physical first motor and future at one common reset and deadline",
+    "rows": 24,
+    "features": {
+      "deadline": "int64",
+      "opening": "string",
+      "guide": "string",
+      "reachable": "bool"
+    },
+    "source_sha256": "a0a4a6d8198208f514052ffe5e31ad40b1f57d6a9dee4da6a75164cec4c8e8b9",
+    "sha256": "2144871c3ef111f996070d4b573c7f3fde298a3febd469348985d2230d902e92"
+  },
+  "checkpoint_drives": {
+    "file": "checkpoint-drives.csv",
+    "source_group": "mp3d",
+    "rights": "Original numerical measurements, CC BY 4.0 subject to Matterport3D academic terms; see RESEARCH-NOTICE.md.",
+    "unit": "One live Uni-NaVid drive at the selected eight-command fork",
+    "rows": 12,
+    "features": {
+      "timing": "string",
+      "guide": "string",
+      "repeat": "int64",
+      "opening": "string",
+      "retained": "bool",
+      "entered_with_spare_stop": "bool",
+      "voluntary_correct_stop": "bool",
+      "contacts": "int64"
+    },
+    "source_sha256": "1e7c642aed06fb397fe228f29b200fc0a214c32aa8ba581dd751e324545fc146",
+    "sha256": "335773592d3bfe979ddb9228384c3d6344e5a89d216facd97a2acc6aa083f3c7"
+  },
+  "early_goal_drives": {
+    "file": "early-goal-drives.csv",
+    "source_group": "mp3d",
+    "rights": "Original numerical measurements, CC BY 4.0 subject to Matterport3D academic terms; see RESEARCH-NOTICE.md.",
+    "unit": "One enrolled scanned-home and disclosure condition, six original drives",
+    "rows": 6,
+    "features": {
+      "study_home": "int64",
+      "timing": "string",
+      "assigned": "int64",
+      "viable_h20": "int64",
+      "clean_correct_stop_h40": "int64"
+    },
+    "source_sha256": "be3662c59061877c595fecc8ba54c7c5ac16f74595671bac4fdcdd8b9fa371ee",
+    "sha256": "bd20e7b2c66046d61957a74fe91a0e48567b230f5c8bd6b7d2b9a52955f66d49"
+  },
+  "oblique_enrollment": {
+    "file": "oblique-enrollment.csv",
+    "source_group": "mp3d",
+    "rights": "Original numerical measurements, CC BY 4.0 subject to Matterport3D academic terms; see RESEARCH-NOTICE.md.",
+    "unit": "Number of prospective chair pairs by enrollment disposition",
+    "rows": 4,
+    "features": {
+      "disposition": "string",
+      "pairs": "int64"
+    },
+    "source_sha256": "1e7c642aed06fb397fe228f29b200fc0a214c32aa8ba581dd751e324545fc146",
+    "sha256": "8f19eebee485301f6bc86fae7ebd17626f5039b6aee992b65ce2d1c75b1cce0d"
+  },
+  "oblique_encoder_choices": {
+    "file": "oblique-encoder-choices.csv",
+    "source_group": "mp3d",
+    "rights": "Original numerical measurements, CC BY 4.0 subject to Matterport3D academic terms; see RESEARCH-NOTICE.md.",
+    "unit": "One visual encoder, viewpoint change and temporal reference across all assigned chair pairs",
+    "rows": 8,
+    "features": {
+      "encoder": "string",
+      "view": "string",
+      "reference": "string",
+      "assigned": "int64",
+      "correct": "int64",
+      "rival": "int64",
+      "abstain": "int64",
+      "unobserved": "int64"
+    },
+    "source_sha256": "1e7c642aed06fb397fe228f29b200fc0a214c32aa8ba581dd751e324545fc146",
+    "sha256": "75af03551fed284d8cfc1cb687b9c4b20f0c00f2ec23c6a49a865b3214a5a158"
+  }
+}
