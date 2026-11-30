@@ -1,0 +1,13 @@
+{
+  "dataset": "alibustami/navwitness",
+  "revision": "2de271da524504f89f218814e7bc4e8051494a02",
+  "numerical_configurations": 39,
+  "table_rows_across_units": 18971,
+  "recording": {
+    "filename": "navwitness-lerobot-controls-v1.0.zip",
+    "episodes": 24,
+    "applied_actions": 304,
+    "rgb_observations": 608,
+    "sha256": "dcb34a30b114d8f174c90db8468e60044a50131bc19113caf38903d40b5e0fda"
+  }
+}

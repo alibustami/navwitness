@@ -147,7 +147,17 @@ video {
   margin-top: 20px;
   color: var(--muted);
 }
-.byline strong {
+.byline dl {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 24px;
+  margin: 0 0 4px;
+}
+.byline dt {
+  font-size: 0.8rem;
+}
+.byline dd {
+  margin: 0;
   font-weight: 620;
   color: var(--ink);
 }
@@ -513,15 +523,15 @@ footer p {
     letter-spacing: -0.036em;
   }
   .hero .hero-film {
-    order: 3;
+    order: 4;
     margin-top: 22px;
   }
   .hero .abstract {
-    order: 4;
+    order: 5;
     margin-top: 20px;
   }
   .hero .byline {
-    order: 5;
+    order: 3;
   }
   .hero .actions {
     order: 6;

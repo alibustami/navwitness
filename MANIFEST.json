@@ -3,8 +3,8 @@
   "version": "1.0.0",
   "files": {
     "CITATION.cff": {
-      "bytes": 441,
-      "sha256": "e6c7e6877074a5d2a03c251a83068f774e6bed7fa05c932f59cfb6fe28c4456d",
+      "bytes": 486,
+      "sha256": "cf6e8389e5eb1ceef2c4609431a79c315a0d52e86eb1ee0b7559e0c69a757715",
       "source": "NavWitness software or documentation"
     },
     "LICENSE": {
@@ -18,13 +18,13 @@
       "source": "NavWitness software or documentation"
     },
     "README.md": {
-      "bytes": 4286,
-      "sha256": "d7dc0f096873d442bfb8aa387a9b821c9026852581e2d3315978329bf89fa8b0",
+      "bytes": 4462,
+      "sha256": "b31e0b9bf4da89ef7dd74081cd35e93a694071850baef1c0f7bc99d1f97b4c45",
       "source": "NavWitness software or documentation"
     },
     "SOURCES.md": {
-      "bytes": 5322,
-      "sha256": "7b3f7f91198022132c70a077adc69738d6b8f6543c44ae513ab7f47062b66a91",
+      "bytes": 5496,
+      "sha256": "aa256277580db7625b906eef22ab8e8c72e0c9e1f62735823723a5a0c334fe6d",
       "source": "NavWitness software or documentation"
     },
     "examples/cgr-specialist.json": {

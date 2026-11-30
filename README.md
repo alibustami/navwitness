@@ -2,6 +2,8 @@
 
 Two navigation systems can both succeed with a perfect SPL and still leave different destinations within reach. NavWitness measures what a motor choice preserves, which object a referring expression tracks, and whether an old goal draws the robot back after a verified switch. Use it alongside your benchmark’s ordinary scores. [Paper and demonstrations](https://alibustami.github.io/navwitness/) · [Paper files](https://github.com/alibustami/navwitness/tree/main/paper) · [Numerical evidence](https://huggingface.co/datasets/alibustami/navwitness) · [Software citation](CITATION.cff)
 
+Ali Al-Bustami developed NavWitness at the University of Michigan–Dearborn. Prof. Jaerock Kwon served as his thesis advisor.
+
 ## Score a decision in one minute
 
 From the extracted directory, run the following with Python 3.11 or later. No installation or network connection is needed.
@@ -39,4 +41,4 @@ The commands above replay recorded measurements. For live commissioning, the rep
 
 ## Citation and reuse
 
-Ali Al-Bustami, *NavWitness: What Did the First Move Cost?*, 2026. Cite the benchmark and policy authors when using their experimental results. Original software and the example measurements have distinct terms. [Software license](LICENSE) · [Case attribution, measurement terms and upstream notices](SOURCES.md)
+For the software, cite Ali Al-Bustami, *NavWitness*, version 1.0.0 (2026). For the scientific findings, cite the accompanying paper and the benchmark and policy authors whose results you use. Original software and the example measurements have distinct terms. [Software license](LICENSE) · [Case attribution, measurement terms and upstream notices](SOURCES.md)

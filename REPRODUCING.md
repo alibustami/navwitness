@@ -25,6 +25,8 @@ python3 -ISB reproduce.py
 
 The paper reports simulation experiments. The released numerical tables have different units and reuse some placements, trajectories and treatments. Adding their row counts does not estimate a number of independent trials. New inference from hosted model products can change with the provider deployment. The release preserves what the agents actually did in the cases it publishes.
 
+The measurement notes reconstruct how the second goal was selected at all 1,609 starts, describe the supported motor settings and show how a change in the prior affects the attainable goal mass. [Goal selection, control granularity and sensitivity](MEASUREMENT-NOTES.md)
+
 ## Reuse
 
 Ali Al-Bustami's code is Apache 2.0 and his original numerical measurements are CC BY 4.0. Scanned-building derivatives, apartment imagery, papers, fonts and reconstructions have source-specific terms. Consult the row groups and media credits for the files you use. [Dataset and code sources](SOURCES.md) · [Manuscript and figure notice](paper/NOTICE.md) · [Website credits](https://alibustami.github.io/navwitness/#credits)
