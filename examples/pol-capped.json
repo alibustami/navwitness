@@ -1,0 +1,209 @@
+{
+  "action_menu": [
+    "L",
+    "R"
+  ],
+  "deadline_unit": "Native commands including the imposed opening and terminal STOP",
+  "endpoint_rule": "Stationary collision-free STOP within the guarded goal radius",
+  "metric": "pol",
+  "schema_version": 1,
+  "study": "Capped H32 native R2R search, six previously drawn buildings",
+  "units": [
+    {
+      "cells": [
+        {
+          "action": "L",
+          "evidence": "witnessed",
+          "source": "Independent native STOP replay",
+          "world": "goal-1"
+        },
+        {
+          "action": "L",
+          "evidence": "witnessed",
+          "source": "Independent native STOP replay",
+          "world": "goal-2"
+        },
+        {
+          "action": "R",
+          "evidence": "witnessed",
+          "source": "Independent native STOP replay",
+          "world": "goal-1"
+        },
+        {
+          "action": "R",
+          "evidence": "witnessed",
+          "source": "Independent native STOP replay",
+          "world": "goal-2"
+        }
+      ],
+      "common_observation": true,
+      "deadline": 32,
+      "id": "pol-capped-01",
+      "source": "Common official start and two goal-blind counterfactual turns"
+    },
+    {
+      "cells": [
+        {
+          "action": "L",
+          "evidence": "unresolved",
+          "source": "Witness-only search exhausted its budget",
+          "world": "goal-1"
+        },
+        {
+          "action": "L",
+          "evidence": "unresolved",
+          "source": "Witness-only search exhausted its budget",
+          "world": "goal-2"
+        },
+        {
+          "action": "R",
+          "evidence": "unresolved",
+          "source": "Witness-only search exhausted its budget",
+          "world": "goal-1"
+        },
+        {
+          "action": "R",
+          "evidence": "witnessed",
+          "source": "Independent native STOP replay",
+          "world": "goal-2"
+        }
+      ],
+      "common_observation": true,
+      "deadline": 32,
+      "id": "pol-capped-02",
+      "source": "Common official start and two goal-blind counterfactual turns"
+    },
+    {
+      "cells": [
+        {
+          "action": "L",
+          "evidence": "unresolved",
+          "source": "Witness-only search exhausted its budget",
+          "world": "goal-1"
+        },
+        {
+          "action": "L",
+          "evidence": "unresolved",
+          "source": "Witness-only search exhausted its budget",
+          "world": "goal-2"
+        },
+        {
+          "action": "R",
+          "evidence": "unresolved",
+          "source": "Witness-only search exhausted its budget",
+          "world": "goal-1"
+        },
+        {
+          "action": "R",
+          "evidence": "unresolved",
+          "source": "Witness-only search exhausted its budget",
+          "world": "goal-2"
+        }
+      ],
+      "common_observation": true,
+      "deadline": 32,
+      "id": "pol-capped-03",
+      "source": "Common official start and two goal-blind counterfactual turns"
+    },
+    {
+      "cells": [
+        {
+          "action": "L",
+          "evidence": "unresolved",
+          "source": "Witness-only search exhausted its budget",
+          "world": "goal-1"
+        },
+        {
+          "action": "L",
+          "evidence": "witnessed",
+          "source": "Independent native STOP replay",
+          "world": "goal-2"
+        },
+        {
+          "action": "R",
+          "evidence": "unresolved",
+          "source": "Witness-only search exhausted its budget",
+          "world": "goal-1"
+        },
+        {
+          "action": "R",
+          "evidence": "witnessed",
+          "source": "Independent native STOP replay",
+          "world": "goal-2"
+        }
+      ],
+      "common_observation": true,
+      "deadline": 32,
+      "id": "pol-capped-04",
+      "source": "Common official start and two goal-blind counterfactual turns"
+    },
+    {
+      "cells": [
+        {
+          "action": "L",
+          "evidence": "witnessed",
+          "source": "Independent native STOP replay",
+          "world": "goal-1"
+        },
+        {
+          "action": "L",
+          "evidence": "unresolved",
+          "source": "Witness-only search exhausted its budget",
+          "world": "goal-2"
+        },
+        {
+          "action": "R",
+          "evidence": "witnessed",
+          "source": "Independent native STOP replay",
+          "world": "goal-1"
+        },
+        {
+          "action": "R",
+          "evidence": "unresolved",
+          "source": "Witness-only search exhausted its budget",
+          "world": "goal-2"
+        }
+      ],
+      "common_observation": true,
+      "deadline": 32,
+      "id": "pol-capped-05",
+      "source": "Common official start and two goal-blind counterfactual turns"
+    },
+    {
+      "cells": [
+        {
+          "action": "L",
+          "evidence": "unresolved",
+          "source": "Witness-only search exhausted its budget",
+          "world": "goal-1"
+        },
+        {
+          "action": "L",
+          "evidence": "witnessed",
+          "source": "Independent native STOP replay",
+          "world": "goal-2"
+        },
+        {
+          "action": "R",
+          "evidence": "unresolved",
+          "source": "Witness-only search exhausted its budget",
+          "world": "goal-1"
+        },
+        {
+          "action": "R",
+          "evidence": "witnessed",
+          "source": "Independent native STOP replay",
+          "world": "goal-2"
+        }
+      ],
+      "common_observation": true,
+      "deadline": 32,
+      "id": "pol-capped-06",
+      "source": "Common official start and two goal-blind counterfactual turns"
+    }
+  ],
+  "world_weights": {
+    "goal-1": 0.5,
+    "goal-2": 0.5
+  }
+}

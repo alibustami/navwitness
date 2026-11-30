@@ -1,0 +1,78 @@
+\documentclass[10pt,conference,letterpaper]{IEEEtran}
+\usepackage[T1]{fontenc}
+\renewcommand{\rmdefault}{ptm}
+\IfFileExists{ptmbi8t.tfm}{}{\DeclareFontShape{T1}{ptm}{b}{it}{<->ssub*ptm/b/n}{}\DeclareFontShape{T1}{ptm}{bx}{it}{<->ssub*ptm/b/n}{}}
+\usepackage{graphicx,booktabs,amsmath,accsupp,capt-of}
+\usepackage[hidelinks]{hyperref}
+\graphicspath{{figures/}}
+\hypersetup{pdftitle={NavWitness: Three Diagnostic Tests for Robot Navigation},pdfauthor={Ali Al-Bustami},pdflang={en-US}}
+\title{NavWitness: Three Diagnostic Tests for Robot Navigation}
+\author{\IEEEauthorblockN{Ali Al-Bustami}\IEEEauthorblockA{University of Michigan--Dearborn}}
+\newcommand{\panel}[3]{\begin{center}\BeginAccSupp{method=pdfstringdef,Alt={#3}}\includegraphics[width=\columnwidth]{#1}\EndAccSupp{}\captionof{figure}{#2}\end{center}}
+\begin{document}
+\maketitle
+\begin{abstract}
+A robot's final distance and route efficiency can agree exactly while the destinations left within reach already differ. We study three distinct decisions in vision-and-language navigation: which alternative survived an early motion, which object received the final STOP after a viewpoint change, and whether a cancelled goal drew the robot back after it acquired a replacement. The transfer experiments cover R2R-CE and English RxR-CE. Controlled simulations expose the robot's original RGB, movement and STOP under paused and advancing physics. Four perfect-SPL instruction comparisons hide a definite opportunity difference, and a time-matched camera intervention changes the direction of the first turn. A full post-arrival generalist cancellation effect remains unmeasured. This two-column research report accompanies the NavWitness evidence release.
+\end{abstract}
+
+\section{What a route score retains}
+R2R introduced natural-language route following in indoor scans~\cite{r2r}. VLN-CE tests continuous navigation in scans~\cite{vlnce}; RxR broadens route and language coverage~\cite{rxr}. Success rate measures whether the agent reaches its assigned region. SPL multiplies success by shortest-path efficiency~\cite{spl}. nDTW measures fidelity to a reference path~\cite{ndtw}. Each consumes information useful for its intended task. None of those score definitions enumerates future tasks after an early move, changes an instruction's temporal reference, or randomizes a reminder after replacement-goal acquisition. Other benchmarks do study object grounding and moving environments~\cite{reverieaim,sparkvln}. We therefore test specific missing comparisons, with explicitly measured outcomes.
+
+\paragraph{One start, three descriptions}
+In English RxR episodes 9984, 9985 and 9986, the same policy followed different opening commands from the same reset. All three runs eventually stopped successfully. Under an additional ten-command test the robot had to preserve a clean STOP within 3 m of either of two possible goals. Changing only the first command preserved the named goal after FORWARD or LEFT. RIGHT lost it. The alternative was excluded after all four first commands. RIGHT had still beaten LEFT on ordinary SPL (Table~\ref{tab:worked}). Two additional commands removed this difference.
+
+\begin{center}\captionof{table}{Ordinary route and ten-command alternatives at one start.}\label{tab:worked}\small
+\begin{tabular}{@{}lccc@{}}\toprule
+Opening & Ordinary SPL & Named & Alternative\\\midrule
+FORWARD & 1.0000 & retained & excluded\\
+LEFT & 0.6387 & retained & excluded\\
+RIGHT & 0.8821 & excluded & excluded\\
+STOP control & --- & excluded & excluded\\\bottomrule
+\end{tabular}\end{center}
+
+\section{What the three diagnostics require}
+\paragraph{Premature option loss}
+For an opening $a$, registered horizon $H$ and discrete request distribution $p$, let $I(g,a,H)$ indicate that a legal continuation can stop at goal $g$ by $H$. The retained mass is $M(a)=\sum_g p(g) I(g,a,H)$. The diagnostic compares $M(a)$ with the best legal opening at the same reset. A contact-free executable witness establishes a positive cell. An exhaustive search or a certified physical bound can exclude a cell. An unresolved cell contributes a range. This distinction prevents a search timeout from becoming an apparent policy failure.
+
+\paragraph{Referential drift}
+After a camera reversal, an earlier left-hand chair appears on the right. Holding the placement and named identity fixed, compare the wrong-object STOP rate under earlier and current wording. Subtract that difference under a stationary view. The interaction isolates sensitivity to when the reference was established. Report correct, opposite, other and missing terminal states separately. An agent that never reaches either chair can have zero wrong STOPs.
+
+\paragraph{Cancelled-goal reactivation}
+One history pursues old object A; a matched control pursues C. Both switch to B. At an eligible replacement state, reveal A or supply a matched sham. The score is the difference between the two reveal effects on a verified voluntary STOP at A. Without independently earned equivalent states the design leaves the effect unidentified. Radius tests, a directed approach and a stationary STOP are distinct events.
+
+\section{Benchmark and clock measurements}
+We enrolled 386 R2R-CE and 1,223 English RxR-CE starts across eleven previously opened validation buildings. Each contributed three ordinary instruction drives. The registered future-goal pair contained two endpoints over 6.002 m apart in the same building, equally weighted. We compared four legal first motors at each start. The native replay used 0.25 m steps, $30^\circ$ turns and a ten-command budget including STOP. The public benchmark measurements are subject to the \href{https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf}{Matterport academic agreement}.
+
+Of 12,872 start--action--goal cells, 951 had a witnessed timely STOP, 11,387 were excluded and 534 remained unresolved. Of the 534, 531 lacked finite geodesic evidence and three fell within the 1 mm guard around 3 m. Among 2,064 successful English RxR drives, 16 demonstrably lost at least half the reachable goal probability, 98 could have, and 1,950 were outside that group. On R2R the analogous interval was 1--27 of 606 successful drives. These are finite counts. The three wordings at a start share the same physical search results.
+
+\paragraph{What identical scores concealed}
+A second analysis matched NavGPT-3 and Uni-NaVid on all 4,827 actual instructions~\cite{navgpt3}. In 145 R2R and 265 English RxR cases both reached their goal at a perfect SPL of one. At the first recorded metre under a 2 m extra travel allowance, four pairs differed definitely in the surviving goals. All four shared three physical starts in one building. Uni-NaVid retained both options while NavGPT-3 retained the instructed goal alone. Under the larger common remaining allowance, three differences persisted. Under the smaller allowance three became ties and one remained unresolved. Their different actuator interfaces prevent a causal comparison of model architectures.
+\panel{post-review-perfect-spl.pdf}{Four identical ordinary scores with a distinct remaining option. Travel credit changes which differences can be proven.}{Four paired cases at three start poses. Each pair had perfect success and SPL under both policies.}
+
+\paragraph{Which chair remained reachable?}
+A separate comparison held the native RGB, instructions, first application tick, low-level actuator and eight-command horizon fixed for StreamVLN and SimpleVLN. Every one of twelve pairs retained half the goal mass. Four pairs retained opposite chairs. StreamVLN made twelve RIGHT openings, whereas SimpleVLN made four LEFT and eight RIGHT. Thirty-six and 44 respective queued commands took effect after disclosure. Neither controller achieved a correct STOP. These counts describe three placements on one authored floor.
+
+\paragraph{A timed intervention}
+Four services saw two chairs in one furnished ReplicaCAD apartment. Across the same headings and wording schedule, helpful turns at execution numbered 92/96 with paused physics and 9/96 with advancing physics. At dispatch, 92/96 turns helped in each mode. A separate same-state intervention after an exchange changed useful turns from 1/24 with the earlier RGB to 21/24 with refreshed RGB. These are angular first-turn outcomes; no episode in this comparison measured a terminal object STOP.
+\panel{print-moving.pdf}{Original photographs and a fixed $15^\circ$ turn. The chair moves across the camera frame while inference is pending. ReplicaCAD, © Facebook, Inc. and affiliates, CC BY-NC 4.0.}{Two native views and a diagram of the chair's displacement.}
+
+\section{From a goal change to a qualified reminder}
+In a programmed identity control in NVIDIA Isaac Sim Office, the robot stopped at its originally named sled-base chair after a viewpoint reversal. A learned Uni-NaVid run stopped at the caster-base chair. On the independent authored chair panel each Qwen4-Max response ceiling and the NaVILA queue study assigned 48 drives. At a 2,048-token ceiling Qwen recorded 33 observed other endpoints and 15 technical losses. At 8,192 it produced one correct STOP, zero opposite and 47 other endpoints. NaVILA produced 48 other endpoints. Reporting the assigned denominators prevents abstention from appearing as reliable object memory.
+
+The matched specialist reactivation study observed eight terminal assignments, all at B, and a measured zero interaction. Four generalist deployments given a supplied prefix also stopped at B on all 48 assigned treatment drives. All eight independent positive controls failed to stop at the old object. These outcomes support conclusions about the supplied starting state. They leave strict generalist post-arrival reactivation open.
+
+\paragraph{A real choice from a furnished start}
+Astra independently approached the old source in 6/6 near and 5/6 far layouts in one ReplicaCAD apartment. On two near drives the changed request induced a selective lamp entry, with one exclusive voluntary STOP. There were no far entries. Eleven ordinary lamp controls failed to stop inside. A separate pre-arrival experiment crossed two histories with source-present or sham photographs at six physically matched camera poses. None of the 24 continuations made a directed return to the old object.
+
+Qwen4-Max was subsequently tested on all six of the same near starts. Three old-source approaches qualified. After the change Qwen made 59 turns and one forward in 60 commands. It entered the lamp region selectively on 0/6 assigned starts. Fresh-memory controls from Qwen's three attained poses entered twice; none stopped correctly. All 147 served commands were applied and reconstructed in nine stock LeRobot episodes. Where both policies earned a handoff, their starting views for the changed instruction differed. The design compares independently driven policies from six paired initial layouts. It supplies zero post-arrival reminder pairs.
+\panel{lamp-distances.png}{Distances from the three attained Qwen handoffs. At sofa 2, crossing the nominal radius gained less than the required 0.20 m. The other two fresh controls attained selective entry at commands 17 and 15.}{Six real motor sequences in one apartment showing changed and fresh requests.}
+
+\section{Coverage and reproducibility}
+The original panel requested 13 actors by three diagnostics by three placements by two clocks. Seventy-two of 234 combinations had complete observations; an independent first-turn design covered twelve additional combinations. The four named API deployments supplied original option-loss and chair-reference measurements at all three placements under both clocks. Four exact ranked releases remained inaccessible: Robostral Navigate 8B, Efficient-VLN 8B, AstraNav-World's ranked diffusion head and NavForesee. Published routes, weights from a different head and related systems carry their own labels in the expanded preprint.
+
+Log the native capture, instruction event, model return, action application, physical body and STOP. Distinguish an applied queue continuation from a new model decision. Aggregate by the independent placement or building and retain every assigned but unobserved endpoint. In a selector tested on held buildings, adding equal weight to witnessed option mass left all 4,827 policy choices unchanged; optimizing only for options lowered ordinary success by 16.23 points on R2R and 26.06 on English RxR. Generalization to new buildings, ordinary-navigation preservation under training and physical-robot replication remain open.
+
+\noindent\textbf{Release and credits.} \href{https://alibustami.github.io/navwitness/}{Project}, \href{https://github.com/alibustami/navwitness}{scorers} and \href{https://huggingface.co/datasets/alibustami/navwitness}{dataset}. This is an IEEE-formatted public companion to the thesis. Its scope includes the post-review Qwen cohort. The two automated reviews assessed an earlier 40-page conference working manuscript. ReplicaCAD images derive from Facebook, Inc. and its affiliates under \href{https://creativecommons.org/licenses/by-nc/4.0/}{CC BY-NC 4.0}. The research used changed lighting, camera poses, chair movements and reader annotations. Scanned measurements derive from \href{https://niessner.github.io/Matterport/}{Matterport3D} under its academic agreement cited above.
+
+\input{report-references}
+\end{document}

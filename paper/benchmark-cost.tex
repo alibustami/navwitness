@@ -1,0 +1,14 @@
+\clearpage
+\subsection{How did metre-based costs transfer to an independently released policy?}\label{app:cost-comparison}
+The authors of \texttt{Metacognition-AI/NavGPT3-8B} released ordinary trajectory positions for their four-camera waypoint policy~\citep{navgpt3}. All 4,827 instruction IDs, starts, goals and buildings matched the Uni-NaVid cohort. We compared each reset to the first logged boundary after at least one metre of travel. Each candidate destination carried half the request probability. The budget allowed free turns and 2\,m of slack beyond the longer initial approach to a 3\,m goal region. Unobserved boundaries remain in the denominators.
+\plot{\linewidth}{public-waypoints.pdf}{Definite and possible counts of successful drives losing at least half the available goal mass, reported at the first recorded metre for two independently run navigation policies.}{After one metre, at least ten successful four-view policy drives in each benchmark lost a reachable goal. The ten definite cases came from six R2R starts and five English RxR starts, spanning four buildings in each benchmark. The lower row includes SPL ties in each assigned denominator. The policy issued waypoints and the publisher's simulator teleported to accepted positions. Logged displacements do not establish contact-free wheel travel.}{fig:public-waypoints}
+\paragraph{Did the more efficient policy keep fewer options?} Among jointly successful instructions, 377 R2R and 1,581 English RxR pairs had different SPL values. At the primary 2\,m slack, the higher-SPL policy retained fewer goals in 0--72 and 0--307 pairs, respectively. At the registered 0.5\,m slack two R2R and five English RxR pairs definitely reversed. At 5\,m none did. The authors used a repaired mesh for 345 English RxR drives. All ten definite primary English RxR losses came from their original-mesh group.
+\paragraph{How much did the primary four-motor study cost?} The following measurements used one M5 Pro CPU worker. Ordinary scores replayed all 490,069 logged Uni-NaVid states with stored geodesics, recovering 4,728 finite SPL scores and 99 nonfinite English RxR scores. Both scoring times are three-run warm medians.
+\begin{center}\setlength{\tabcolsep}{7pt}\renewcommand{\arraystretch}{1.06}
+\begin{tabular}{@{}lr@{}}\toprule
+Read, hash and parse 4,827 original drives (230 MB) & 3.572 s\\
+Run conventional Habitat success and SPL & 7.291 s\\
+Read stored four-opening outcomes / aggregate opportunity bounds & 0.012 s / 0.140 s\\
+Generate turn outcomes / forward and immediate STOP outcomes & 74.31 / 31.93 min\\\bottomrule
+\end{tabular}\end{center}
+All three wordings, both tested deadlines and both priors reused the 106.23 minutes of native acquisition (3.962 seconds per start). The measurements exclude inference, rendering, fresh geodesics for conventional success, nDTW, repeat physics and transfer.

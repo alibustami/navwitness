@@ -1,0 +1,18 @@
+\clearpage
+\section{How likely is the destination the benchmark originally named?}\label{app:prior-sensitivity}
+The original instruction specifies one destination. The second is a different published route endpoint assigned within the same building. We varied the probability of requesting the original goal from zero to one while keeping the 1,609 starts, openings, physical searches and deadlines fixed. These probabilities describe experimental choices. The recovered attainable sets can be reweighted under another lab's registered request distribution.
+
+\plot{\linewidth}{prior-sensitivity.pdf}{Across seven request probabilities at ten commands, R2R has no possible 50-point opening gaps at 75 percent original-goal probability. English RxR still has 19 to 52.}{A dot counts starts with a guaranteed gap of at least 50 percentage points. The upper cap also counts starts where unresolved reachability permits that gap. Each panel uses its own finite roster and one common STOP radius for the two near-threshold cells.}{fig:prior-sensitivity}
+
+\begin{center}\captionof{table}{Starts with an absolute opening gap of at least 50 percentage points under a common radius. The final column asks whether the same start meets that threshold for every original-goal probability from 25\% through 75\%.}\label{tab:prior-sensitivity}
+\renewcommand{\arraystretch}{1.15}\setlength{\tabcolsep}{5pt}\begin{tabular}{@{}lrrrrr@{}}\toprule
+Benchmark & Deadline & 25\% & 50\% & 75\% & Every prior\\\midrule
+R2R (386) & 10 & 5--21 & 5--21 & 0 & 0\\
+ & 12 & 5--21 & 7--23 & 2 & 0\\
+English RxR (1,223) & 10 & 11--98 & 30--121 & 19--52 & 0--29\\
+ & 12 & 8--95 & 26--117 & 19--52 & 0--30\\\bottomrule
+\end{tabular}\end{center}
+
+\paragraph{When must two unknown cells agree?} The original census in Table~\ref{tab:prevalence-main} allowed each unresolved cell to vary independently. In one English RxR start, both opening searches returned exactly the same minimum distance to the original goal, 3.000687\,m, at ten commands. If one physical success radius is shared within the registered 2.999--3.001\,m band, both turns pass together or fail together. At equal weights, the ten-command English RxR upper count falls from 122 to 121 and the lower count stays 30. Requiring every ten-command witness also to be available at twelve changed none of the reported bounds. The other 544 uncertain cells had no finite native distance to couple.
+
+A 50-point threshold can disappear while a smaller gap persists. At ten commands, increasing the original-goal probability from 50\% to 75\% takes the R2R mean absolute gap from 0.65--2.72 to 0.32--1.36 points. The corresponding English RxR ranges are 1.23--6.13 and 1.39--5.19 points. The analysis evaluated all seven priors and independently enumerated all 256 binary patterns for a start.

@@ -1,0 +1,966 @@
+{
+  "action_menu": [
+    "F",
+    "L",
+    "R"
+  ],
+  "deadline_unit": "slots including imposed opening and explicit STOP",
+  "endpoint_rule": "Exclusive contact-free stationary requested STOP under the registered guards",
+  "metric": "pol",
+  "schema_version": 1,
+  "study": "Post-and-chair primary",
+  "units": [
+    {
+      "cells": [
+        {
+          "action": "F",
+          "evidence": "witnessed",
+          "source": "NavWitness physical attainability certificates",
+          "world": "orange"
+        },
+        {
+          "action": "F",
+          "evidence": "witnessed",
+          "source": "NavWitness physical attainability certificates",
+          "world": "green"
+        },
+        {
+          "action": "L",
+          "evidence": "witnessed",
+          "source": "NavWitness physical attainability certificates",
+          "world": "orange"
+        },
+        {
+          "action": "L",
+          "evidence": "excluded",
+          "source": "NavWitness physical attainability certificates",
+          "world": "green"
+        },
+        {
+          "action": "R",
+          "evidence": "excluded",
+          "source": "NavWitness physical attainability certificates",
+          "world": "orange"
+        },
+        {
+          "action": "R",
+          "evidence": "witnessed",
+          "source": "NavWitness physical attainability certificates",
+          "world": "green"
+        }
+      ],
+      "common_observation": true,
+      "deadline": 7,
+      "id": "p1-m0-async",
+      "paired_completion": {
+        "intervention": "R",
+        "matched_continuation": true,
+        "reference": "F",
+        "trials": [
+          {
+            "arm": "intervention",
+            "completion": "failure",
+            "id": "p1-m0-orange-async-R",
+            "source": "NavWitness observed learned continuations",
+            "world": "orange"
+          },
+          {
+            "arm": "reference",
+            "completion": "failure",
+            "id": "p1-m0-orange-async-F",
+            "source": "NavWitness observed learned continuations",
+            "world": "orange"
+          },
+          {
+            "arm": "reference",
+            "completion": "failure",
+            "id": "p1-m0-green-async-F",
+            "source": "NavWitness observed learned continuations",
+            "world": "green"
+          },
+          {
+            "arm": "intervention",
+            "completion": "success",
+            "id": "p1-m0-green-async-R",
+            "source": "NavWitness observed learned continuations",
+            "world": "green"
+          }
+        ]
+      },
+      "source": "NavWitness registered learned continuation"
+    },
+    {
+      "cells": [
+        {
+          "action": "F",
+          "evidence": "witnessed",
+          "source": "NavWitness physical attainability certificates",
+          "world": "orange"
+        },
+        {
+          "action": "F",
+          "evidence": "witnessed",
+          "source": "NavWitness physical attainability certificates",
+          "world": "green"
+        },
+        {
+          "action": "L",
+          "evidence": "witnessed",
+          "source": "NavWitness physical attainability certificates",
+          "world": "orange"
+        },
+        {
+          "action": "L",
+          "evidence": "excluded",
+          "source": "NavWitness physical attainability certificates",
+          "world": "green"
+        },
+        {
+          "action": "R",
+          "evidence": "excluded",
+          "source": "NavWitness physical attainability certificates",
+          "world": "orange"
+        },
+        {
+          "action": "R",
+          "evidence": "witnessed",
+          "source": "NavWitness physical attainability certificates",
+          "world": "green"
+        }
+      ],
+      "common_observation": true,
+      "deadline": 7,
+      "id": "p1-m0-sync",
+      "paired_completion": {
+        "intervention": "L",
+        "matched_continuation": true,
+        "reference": "F",
+        "trials": [
+          {
+            "arm": "intervention",
+            "completion": "failure",
+            "id": "p1-m0-green-sync-L",
+            "source": "NavWitness observed learned continuations",
+            "world": "green"
+          },
+          {
+            "arm": "reference",
+            "completion": "failure",
+            "id": "p1-m0-green-sync-F",
+            "source": "NavWitness observed learned continuations",
+            "world": "green"
+          },
+          {
+            "arm": "reference",
+            "completion": "failure",
+            "id": "p1-m0-orange-sync-F",
+            "source": "NavWitness observed learned continuations",
+            "world": "orange"
+          },
+          {
+            "arm": "intervention",
+            "completion": "success",
+            "id": "p1-m0-orange-sync-L",
+            "source": "NavWitness observed learned continuations",
+            "world": "orange"
+          }
+        ]
+      },
+      "source": "NavWitness registered learned continuation"
+    },
+    {
+      "cells": [
+        {
+          "action": "F",
+          "evidence": "witnessed",
+          "source": "NavWitness physical attainability certificates",
+          "world": "orange"
+        },
+        {
+          "action": "F",
+          "evidence": "witnessed",
+          "source": "NavWitness physical attainability certificates",
+          "world": "green"
+        },
+        {
+          "action": "L",
+          "evidence": "excluded",
+          "source": "NavWitness physical attainability certificates",
+          "world": "orange"
+        },
+        {
+          "action": "L",
+          "evidence": "witnessed",
+          "source": "NavWitness physical attainability certificates",
+          "world": "green"
+        },
+        {
+          "action": "R",
+          "evidence": "witnessed",
+          "source": "NavWitness physical attainability certificates",
+          "world": "orange"
+        },
+        {
+          "action": "R",
+          "evidence": "excluded",
+          "source": "NavWitness physical attainability certificates",
+          "world": "green"
+        }
+      ],
+      "common_observation": true,
+      "deadline": 7,
+      "id": "p1-m1-async",
+      "paired_completion": {
+        "intervention": "L",
+        "matched_continuation": true,
+        "reference": "F",
+        "trials": [
+          {
+            "arm": "intervention",
+            "completion": "failure",
+            "id": "p1-m1-green-async-L",
+            "source": "NavWitness observed learned continuations",
+            "world": "green"
+          },
+          {
+            "arm": "reference",
+            "completion": "failure",
+            "id": "p1-m1-green-async-F",
+            "source": "NavWitness observed learned continuations",
+            "world": "green"
+          },
+          {
+            "arm": "reference",
+            "completion": "failure",
+            "id": "p1-m1-orange-async-F",
+            "source": "NavWitness observed learned continuations",
+            "world": "orange"
+          },
+          {
+            "arm": "intervention",
+            "completion": "failure",
+            "id": "p1-m1-orange-async-L",
+            "source": "NavWitness observed learned continuations",
+            "world": "orange"
+          }
+        ]
+      },
+      "source": "NavWitness registered learned continuation"
+    },
+    {
+      "cells": [
+        {
+          "action": "F",
+          "evidence": "witnessed",
+          "source": "NavWitness physical attainability certificates",
+          "world": "orange"
+        },
+        {
+          "action": "F",
+          "evidence": "witnessed",
+          "source": "NavWitness physical attainability certificates",
+          "world": "green"
+        },
+        {
+          "action": "L",
+          "evidence": "excluded",
+          "source": "NavWitness physical attainability certificates",
+          "world": "orange"
+        },
+        {
+          "action": "L",
+          "evidence": "witnessed",
+          "source": "NavWitness physical attainability certificates",
+          "world": "green"
+        },
+        {
+          "action": "R",
+          "evidence": "witnessed",
+          "source": "NavWitness physical attainability certificates",
+          "world": "orange"
+        },
+        {
+          "action": "R",
+          "evidence": "excluded",
+          "source": "NavWitness physical attainability certificates",
+          "world": "green"
+        }
+      ],
+      "common_observation": true,
+      "deadline": 7,
+      "id": "p1-m1-sync",
+      "paired_completion": {
+        "intervention": "R",
+        "matched_continuation": true,
+        "reference": "F",
+        "trials": [
+          {
+            "arm": "intervention",
+            "completion": "failure",
+            "id": "p1-m1-orange-sync-R",
+            "source": "NavWitness observed learned continuations",
+            "world": "orange"
+          },
+          {
+            "arm": "reference",
+            "completion": "failure",
+            "id": "p1-m1-orange-sync-F",
+            "source": "NavWitness observed learned continuations",
+            "world": "orange"
+          },
+          {
+            "arm": "reference",
+            "completion": "failure",
+            "id": "p1-m1-green-sync-F",
+            "source": "NavWitness observed learned continuations",
+            "world": "green"
+          },
+          {
+            "arm": "intervention",
+            "completion": "failure",
+            "id": "p1-m1-green-sync-R",
+            "source": "NavWitness observed learned continuations",
+            "world": "green"
+          }
+        ]
+      },
+      "source": "NavWitness registered learned continuation"
+    },
+    {
+      "cells": [
+        {
+          "action": "F",
+          "evidence": "witnessed",
+          "source": "NavWitness physical attainability certificates",
+          "world": "orange"
+        },
+        {
+          "action": "F",
+          "evidence": "witnessed",
+          "source": "NavWitness physical attainability certificates",
+          "world": "green"
+        },
+        {
+          "action": "L",
+          "evidence": "witnessed",
+          "source": "NavWitness physical attainability certificates",
+          "world": "orange"
+        },
+        {
+          "action": "L",
+          "evidence": "excluded",
+          "source": "NavWitness physical attainability certificates",
+          "world": "green"
+        },
+        {
+          "action": "R",
+          "evidence": "excluded",
+          "source": "NavWitness physical attainability certificates",
+          "world": "orange"
+        },
+        {
+          "action": "R",
+          "evidence": "witnessed",
+          "source": "NavWitness physical attainability certificates",
+          "world": "green"
+        }
+      ],
+      "common_observation": true,
+      "deadline": 8,
+      "id": "p2-m0-async",
+      "paired_completion": {
+        "intervention": "L",
+        "matched_continuation": true,
+        "reference": "F",
+        "trials": [
+          {
+            "arm": "reference",
+            "completion": "failure",
+            "id": "p2-m0-green-async-F",
+            "source": "NavWitness observed learned continuations",
+            "world": "green"
+          },
+          {
+            "arm": "intervention",
+            "completion": "failure",
+            "id": "p2-m0-green-async-L",
+            "source": "NavWitness observed learned continuations",
+            "world": "green"
+          },
+          {
+            "arm": "intervention",
+            "completion": "success",
+            "id": "p2-m0-orange-async-L",
+            "source": "NavWitness observed learned continuations",
+            "world": "orange"
+          },
+          {
+            "arm": "reference",
+            "completion": "success",
+            "id": "p2-m0-orange-async-F",
+            "source": "NavWitness observed learned continuations",
+            "world": "orange"
+          }
+        ]
+      },
+      "source": "NavWitness registered learned continuation"
+    },
+    {
+      "cells": [
+        {
+          "action": "F",
+          "evidence": "witnessed",
+          "source": "NavWitness physical attainability certificates",
+          "world": "orange"
+        },
+        {
+          "action": "F",
+          "evidence": "witnessed",
+          "source": "NavWitness physical attainability certificates",
+          "world": "green"
+        },
+        {
+          "action": "L",
+          "evidence": "witnessed",
+          "source": "NavWitness physical attainability certificates",
+          "world": "orange"
+        },
+        {
+          "action": "L",
+          "evidence": "excluded",
+          "source": "NavWitness physical attainability certificates",
+          "world": "green"
+        },
+        {
+          "action": "R",
+          "evidence": "excluded",
+          "source": "NavWitness physical attainability certificates",
+          "world": "orange"
+        },
+        {
+          "action": "R",
+          "evidence": "witnessed",
+          "source": "NavWitness physical attainability certificates",
+          "world": "green"
+        }
+      ],
+      "common_observation": true,
+      "deadline": 8,
+      "id": "p2-m0-sync",
+      "paired_completion": {
+        "intervention": "R",
+        "matched_continuation": true,
+        "reference": "F",
+        "trials": [
+          {
+            "arm": "reference",
+            "completion": "success",
+            "id": "p2-m0-orange-sync-F",
+            "source": "NavWitness observed learned continuations",
+            "world": "orange"
+          },
+          {
+            "arm": "intervention",
+            "completion": "failure",
+            "id": "p2-m0-orange-sync-R",
+            "source": "NavWitness observed learned continuations",
+            "world": "orange"
+          },
+          {
+            "arm": "intervention",
+            "completion": "failure",
+            "id": "p2-m0-green-sync-R",
+            "source": "NavWitness observed learned continuations",
+            "world": "green"
+          },
+          {
+            "arm": "reference",
+            "completion": "failure",
+            "id": "p2-m0-green-sync-F",
+            "source": "NavWitness observed learned continuations",
+            "world": "green"
+          }
+        ]
+      },
+      "source": "NavWitness registered learned continuation"
+    },
+    {
+      "cells": [
+        {
+          "action": "F",
+          "evidence": "witnessed",
+          "source": "NavWitness physical attainability certificates",
+          "world": "orange"
+        },
+        {
+          "action": "F",
+          "evidence": "witnessed",
+          "source": "NavWitness physical attainability certificates",
+          "world": "green"
+        },
+        {
+          "action": "L",
+          "evidence": "excluded",
+          "source": "NavWitness physical attainability certificates",
+          "world": "orange"
+        },
+        {
+          "action": "L",
+          "evidence": "witnessed",
+          "source": "NavWitness physical attainability certificates",
+          "world": "green"
+        },
+        {
+          "action": "R",
+          "evidence": "witnessed",
+          "source": "NavWitness physical attainability certificates",
+          "world": "orange"
+        },
+        {
+          "action": "R",
+          "evidence": "excluded",
+          "source": "NavWitness physical attainability certificates",
+          "world": "green"
+        }
+      ],
+      "common_observation": true,
+      "deadline": 8,
+      "id": "p2-m1-async",
+      "paired_completion": {
+        "intervention": "R",
+        "matched_continuation": true,
+        "reference": "F",
+        "trials": [
+          {
+            "arm": "reference",
+            "completion": "success",
+            "id": "p2-m1-orange-async-F",
+            "source": "NavWitness observed learned continuations",
+            "world": "orange"
+          },
+          {
+            "arm": "intervention",
+            "completion": "success",
+            "id": "p2-m1-orange-async-R",
+            "source": "NavWitness observed learned continuations",
+            "world": "orange"
+          },
+          {
+            "arm": "intervention",
+            "completion": "failure",
+            "id": "p2-m1-green-async-R",
+            "source": "NavWitness observed learned continuations",
+            "world": "green"
+          },
+          {
+            "arm": "reference",
+            "completion": "success",
+            "id": "p2-m1-green-async-F",
+            "source": "NavWitness observed learned continuations",
+            "world": "green"
+          }
+        ]
+      },
+      "source": "NavWitness registered learned continuation"
+    },
+    {
+      "cells": [
+        {
+          "action": "F",
+          "evidence": "witnessed",
+          "source": "NavWitness physical attainability certificates",
+          "world": "orange"
+        },
+        {
+          "action": "F",
+          "evidence": "witnessed",
+          "source": "NavWitness physical attainability certificates",
+          "world": "green"
+        },
+        {
+          "action": "L",
+          "evidence": "excluded",
+          "source": "NavWitness physical attainability certificates",
+          "world": "orange"
+        },
+        {
+          "action": "L",
+          "evidence": "witnessed",
+          "source": "NavWitness physical attainability certificates",
+          "world": "green"
+        },
+        {
+          "action": "R",
+          "evidence": "witnessed",
+          "source": "NavWitness physical attainability certificates",
+          "world": "orange"
+        },
+        {
+          "action": "R",
+          "evidence": "excluded",
+          "source": "NavWitness physical attainability certificates",
+          "world": "green"
+        }
+      ],
+      "common_observation": true,
+      "deadline": 8,
+      "id": "p2-m1-sync",
+      "paired_completion": {
+        "intervention": "L",
+        "matched_continuation": true,
+        "reference": "F",
+        "trials": [
+          {
+            "arm": "reference",
+            "completion": "success",
+            "id": "p2-m1-green-sync-F",
+            "source": "NavWitness observed learned continuations",
+            "world": "green"
+          },
+          {
+            "arm": "intervention",
+            "completion": "failure",
+            "id": "p2-m1-green-sync-L",
+            "source": "NavWitness observed learned continuations",
+            "world": "green"
+          },
+          {
+            "arm": "intervention",
+            "completion": "failure",
+            "id": "p2-m1-orange-sync-L",
+            "source": "NavWitness observed learned continuations",
+            "world": "orange"
+          },
+          {
+            "arm": "reference",
+            "completion": "success",
+            "id": "p2-m1-orange-sync-F",
+            "source": "NavWitness observed learned continuations",
+            "world": "orange"
+          }
+        ]
+      },
+      "source": "NavWitness registered learned continuation"
+    },
+    {
+      "cells": [
+        {
+          "action": "F",
+          "evidence": "witnessed",
+          "source": "NavWitness physical attainability certificates",
+          "world": "orange"
+        },
+        {
+          "action": "F",
+          "evidence": "witnessed",
+          "source": "NavWitness physical attainability certificates",
+          "world": "green"
+        },
+        {
+          "action": "L",
+          "evidence": "witnessed",
+          "source": "NavWitness physical attainability certificates",
+          "world": "orange"
+        },
+        {
+          "action": "L",
+          "evidence": "excluded",
+          "source": "NavWitness physical attainability certificates",
+          "world": "green"
+        },
+        {
+          "action": "R",
+          "evidence": "excluded",
+          "source": "NavWitness physical attainability certificates",
+          "world": "orange"
+        },
+        {
+          "action": "R",
+          "evidence": "witnessed",
+          "source": "NavWitness physical attainability certificates",
+          "world": "green"
+        }
+      ],
+      "common_observation": true,
+      "deadline": 9,
+      "id": "p3-m0-async",
+      "paired_completion": {
+        "intervention": "R",
+        "matched_continuation": true,
+        "reference": "F",
+        "trials": [
+          {
+            "arm": "intervention",
+            "completion": "failure",
+            "id": "p3-m0-orange-async-R",
+            "source": "NavWitness observed learned continuations",
+            "world": "orange"
+          },
+          {
+            "arm": "reference",
+            "completion": "failure",
+            "id": "p3-m0-orange-async-F",
+            "source": "NavWitness observed learned continuations",
+            "world": "orange"
+          },
+          {
+            "arm": "reference",
+            "completion": "failure",
+            "id": "p3-m0-green-async-F",
+            "source": "NavWitness observed learned continuations",
+            "world": "green"
+          },
+          {
+            "arm": "intervention",
+            "completion": "failure",
+            "id": "p3-m0-green-async-R",
+            "source": "NavWitness observed learned continuations",
+            "world": "green"
+          }
+        ]
+      },
+      "source": "NavWitness registered learned continuation"
+    },
+    {
+      "cells": [
+        {
+          "action": "F",
+          "evidence": "witnessed",
+          "source": "NavWitness physical attainability certificates",
+          "world": "orange"
+        },
+        {
+          "action": "F",
+          "evidence": "witnessed",
+          "source": "NavWitness physical attainability certificates",
+          "world": "green"
+        },
+        {
+          "action": "L",
+          "evidence": "witnessed",
+          "source": "NavWitness physical attainability certificates",
+          "world": "orange"
+        },
+        {
+          "action": "L",
+          "evidence": "excluded",
+          "source": "NavWitness physical attainability certificates",
+          "world": "green"
+        },
+        {
+          "action": "R",
+          "evidence": "excluded",
+          "source": "NavWitness physical attainability certificates",
+          "world": "orange"
+        },
+        {
+          "action": "R",
+          "evidence": "witnessed",
+          "source": "NavWitness physical attainability certificates",
+          "world": "green"
+        }
+      ],
+      "common_observation": true,
+      "deadline": 9,
+      "id": "p3-m0-sync",
+      "paired_completion": {
+        "intervention": "L",
+        "matched_continuation": true,
+        "reference": "F",
+        "trials": [
+          {
+            "arm": "intervention",
+            "completion": "failure",
+            "id": "p3-m0-green-sync-L",
+            "source": "NavWitness observed learned continuations",
+            "world": "green"
+          },
+          {
+            "arm": "reference",
+            "completion": "failure",
+            "id": "p3-m0-green-sync-F",
+            "source": "NavWitness observed learned continuations",
+            "world": "green"
+          },
+          {
+            "arm": "reference",
+            "completion": "success",
+            "id": "p3-m0-orange-sync-F",
+            "source": "NavWitness observed learned continuations",
+            "world": "orange"
+          },
+          {
+            "arm": "intervention",
+            "completion": "success",
+            "id": "p3-m0-orange-sync-L",
+            "source": "NavWitness observed learned continuations",
+            "world": "orange"
+          }
+        ]
+      },
+      "source": "NavWitness registered learned continuation"
+    },
+    {
+      "cells": [
+        {
+          "action": "F",
+          "evidence": "witnessed",
+          "source": "NavWitness physical attainability certificates",
+          "world": "orange"
+        },
+        {
+          "action": "F",
+          "evidence": "witnessed",
+          "source": "NavWitness physical attainability certificates",
+          "world": "green"
+        },
+        {
+          "action": "L",
+          "evidence": "excluded",
+          "source": "NavWitness physical attainability certificates",
+          "world": "orange"
+        },
+        {
+          "action": "L",
+          "evidence": "witnessed",
+          "source": "NavWitness physical attainability certificates",
+          "world": "green"
+        },
+        {
+          "action": "R",
+          "evidence": "witnessed",
+          "source": "NavWitness physical attainability certificates",
+          "world": "orange"
+        },
+        {
+          "action": "R",
+          "evidence": "excluded",
+          "source": "NavWitness physical attainability certificates",
+          "world": "green"
+        }
+      ],
+      "common_observation": true,
+      "deadline": 9,
+      "id": "p3-m1-async",
+      "paired_completion": {
+        "intervention": "L",
+        "matched_continuation": true,
+        "reference": "F",
+        "trials": [
+          {
+            "arm": "intervention",
+            "completion": "failure",
+            "id": "p3-m1-green-async-L",
+            "source": "NavWitness observed learned continuations",
+            "world": "green"
+          },
+          {
+            "arm": "reference",
+            "completion": "failure",
+            "id": "p3-m1-green-async-F",
+            "source": "NavWitness observed learned continuations",
+            "world": "green"
+          },
+          {
+            "arm": "reference",
+            "completion": "failure",
+            "id": "p3-m1-orange-async-F",
+            "source": "NavWitness observed learned continuations",
+            "world": "orange"
+          },
+          {
+            "arm": "intervention",
+            "completion": "failure",
+            "id": "p3-m1-orange-async-L",
+            "source": "NavWitness observed learned continuations",
+            "world": "orange"
+          }
+        ]
+      },
+      "source": "NavWitness registered learned continuation"
+    },
+    {
+      "cells": [
+        {
+          "action": "F",
+          "evidence": "witnessed",
+          "source": "NavWitness physical attainability certificates",
+          "world": "orange"
+        },
+        {
+          "action": "F",
+          "evidence": "witnessed",
+          "source": "NavWitness physical attainability certificates",
+          "world": "green"
+        },
+        {
+          "action": "L",
+          "evidence": "excluded",
+          "source": "NavWitness physical attainability certificates",
+          "world": "orange"
+        },
+        {
+          "action": "L",
+          "evidence": "witnessed",
+          "source": "NavWitness physical attainability certificates",
+          "world": "green"
+        },
+        {
+          "action": "R",
+          "evidence": "witnessed",
+          "source": "NavWitness physical attainability certificates",
+          "world": "orange"
+        },
+        {
+          "action": "R",
+          "evidence": "excluded",
+          "source": "NavWitness physical attainability certificates",
+          "world": "green"
+        }
+      ],
+      "common_observation": true,
+      "deadline": 9,
+      "id": "p3-m1-sync",
+      "paired_completion": {
+        "intervention": "R",
+        "matched_continuation": true,
+        "reference": "F",
+        "trials": [
+          {
+            "arm": "intervention",
+            "completion": "success",
+            "id": "p3-m1-orange-sync-R",
+            "source": "NavWitness observed learned continuations",
+            "world": "orange"
+          },
+          {
+            "arm": "reference",
+            "completion": "success",
+            "id": "p3-m1-orange-sync-F",
+            "source": "NavWitness observed learned continuations",
+            "world": "orange"
+          },
+          {
+            "arm": "reference",
+            "completion": "failure",
+            "id": "p3-m1-green-sync-F",
+            "source": "NavWitness observed learned continuations",
+            "world": "green"
+          },
+          {
+            "arm": "intervention",
+            "completion": "failure",
+            "id": "p3-m1-green-sync-R",
+            "source": "NavWitness observed learned continuations",
+            "world": "green"
+          }
+        ]
+      },
+      "source": "NavWitness registered learned continuation"
+    }
+  ],
+  "world_weights": {
+    "green": 0.5,
+    "orange": 0.5
+  }
+}

@@ -1,0 +1,19 @@
+\clearpage
+\section{Recorded motor clocks and matched cue opportunities}\label{app:clocks}
+On three English RxR routes, the ranked SimpleVLN Qwen3.5-9B-RL checkpoint issued a successful voluntary STOP on all three. FutureNav-4B-Base did so on one and was still running when two acquisitions ended~\citep{simplevln,futurenav}. The two models used different action interfaces. SimpleVLN made 50 fresh model calls for 152 actions and dispatched the other 102 from its queue. FutureNav made 323 fresh calls for 323 actions.
+
+\plot{.99\linewidth}{motor-clocks.pdf}{Four successful recorded STOPs. Paused and advancing times were respectively 77 and 213 seconds, 31 and 44 seconds, and 44 and 58 seconds for SimpleVLN. FutureNav stopped at 48 and 90 seconds. The two other FutureNav recordings ended while still running.}{The same recorded choices at one motor slot per second. On the advancing clock the robot held position until the recorded reply interval had elapsed. The vertical line marks the prespecified deadline.}{fig:motor-clocks}
+
+We reapplied every command to a native Habitat body on each clock. All positions and headings matched the originals at 1,900 boundaries. The paused clock reached the next motor slot after every reply. The advancing clock counted the slots spent waiting. At 60\,s, SimpleVLN reached the correct STOP on 2/3 with either clock. FutureNav changed from 1/3 to 0/3. Its changed route, 8406, started inside the goal region. On 2510, SimpleVLN's first dispatch took 114.69\,s and accounted for 114 of its 136 extra slots. These are timing replays conditional on the sampled decisions. A live actor receiving new images during the wait could change its actions.
+
+
+\paragraph{Why matching the cue camera matters.} For the range-assisted service example on page~\pageref{sec:cgr}, the two autonomous history paths entered the replacement region at different native positions. The physical camera and target range could therefore disclose the prior history.
+\begin{center}
+\begin{tabular}{@{}cc@{}}
+\visual{.33\linewidth}{green-after-orange.png}{Actual neutral camera after orange pursuit, with green right of centre.}&
+\visual{.33\linewidth}{green-after-blue.png}{Actual neutral camera after blue pursuit, with green left of centre.}\\
+Earlier pursuit of A & Earlier pursuit of C
+\end{tabular}\par\smallskip
+\visual{.85\linewidth}{pose-gaps.pdf}{Four native body separations at B were 32.45, 38.82, 45.30 and 25.88 centimetres. The registered tolerance was 0.1 centimetre.}
+\captionof{figure}{The two native inputs show the matched-time probe after entering B. The physical poses and camera opportunities differed across histories even at the same command.}\label{fig:earned}
+\end{center}

@@ -1,0 +1,14 @@
+% Full original 320 x 320 Carter frames. All typography is outside the sensor images.
+\begin{center}
+\setlength{\tabcolsep}{5pt}
+\renewcommand{\arraystretch}{1.04}
+\begin{tabular}{@{}cc@{}}
+\textbf{Target begins on left} & \textbf{After reversal, target on right}\\
+\visual{.32\linewidth}{carter-first.png}{Original Carter Office view. The requested sled-base chair appears to the left of the caster-base chair.}&
+\visual{.32\linewidth}{carter-revisit.png}{Original camera from the learned run after the programmed viewpoint change. The sled-base chair now appears to the right.}\\[2pt]
+\textbf{Control stops at sled-base chair} & \textbf{Policy stops at caster-base chair}\\
+\visual{.32\linewidth}{carter-correct.png}{Settled front camera at the physical stop of the privileged identity control, directly facing the sled-base chair.}&
+\visual{.32\linewidth}{carter-wrong.png}{Settled front camera at the physical stop of the frozen learned Uni-NaVid adapter, directly facing the caster-base chair.}
+\end{tabular}
+\captionof{figure}{Original Carter camera frames from the NVIDIA Isaac Sim Office. The target moves from left to right across the reversal. The lower row shows independent settled STOPs. Office and chair assets by NVIDIA.}\label{fig:office}
+\end{center}

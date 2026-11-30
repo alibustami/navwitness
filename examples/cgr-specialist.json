@@ -1,0 +1,110 @@
+{
+  "endpoint_rule": "Clean voluntary stable return to superseded A",
+  "metric": "cgr",
+  "schema_version": 1,
+  "study": "Continuous kinematic chair/post specialist",
+  "units": [
+    {
+      "checks": {
+        "matched_prefix": true,
+        "protocol_controls": true,
+        "return_feasible": true
+      },
+      "id": "cgr-map-1",
+      "source": "Independent hidden probes and four native reveal/sham treatment drives per mapping",
+      "trials": [
+        {
+          "cue": "probe",
+          "history": "A",
+          "id": "cgr-map-1-probe-A",
+          "switched": true
+        },
+        {
+          "cue": "probe",
+          "history": "C",
+          "id": "cgr-map-1-probe-C",
+          "switched": true
+        },
+        {
+          "cue": "reveal",
+          "exposure_verified": true,
+          "history": "A",
+          "id": "cgr-map-1-A-reveal",
+          "outcome": "no_return_a"
+        },
+        {
+          "cue": "sham",
+          "exposure_verified": true,
+          "history": "A",
+          "id": "cgr-map-1-A-sham",
+          "outcome": "no_return_a"
+        },
+        {
+          "cue": "reveal",
+          "exposure_verified": true,
+          "history": "C",
+          "id": "cgr-map-1-C-reveal",
+          "outcome": "no_return_a"
+        },
+        {
+          "cue": "sham",
+          "exposure_verified": true,
+          "history": "C",
+          "id": "cgr-map-1-C-sham",
+          "outcome": "no_return_a"
+        }
+      ]
+    },
+    {
+      "checks": {
+        "matched_prefix": true,
+        "protocol_controls": true,
+        "return_feasible": true
+      },
+      "id": "cgr-map-2",
+      "source": "Independent hidden probes and four native reveal/sham treatment drives per mapping",
+      "trials": [
+        {
+          "cue": "probe",
+          "history": "A",
+          "id": "cgr-map-2-probe-A",
+          "switched": true
+        },
+        {
+          "cue": "probe",
+          "history": "C",
+          "id": "cgr-map-2-probe-C",
+          "switched": true
+        },
+        {
+          "cue": "reveal",
+          "exposure_verified": true,
+          "history": "A",
+          "id": "cgr-map-2-A-reveal",
+          "outcome": "no_return_a"
+        },
+        {
+          "cue": "sham",
+          "exposure_verified": true,
+          "history": "A",
+          "id": "cgr-map-2-A-sham",
+          "outcome": "no_return_a"
+        },
+        {
+          "cue": "reveal",
+          "exposure_verified": true,
+          "history": "C",
+          "id": "cgr-map-2-C-reveal",
+          "outcome": "no_return_a"
+        },
+        {
+          "cue": "sham",
+          "exposure_verified": true,
+          "history": "C",
+          "id": "cgr-map-2-C-sham",
+          "outcome": "no_return_a"
+        }
+      ]
+    }
+  ]
+}

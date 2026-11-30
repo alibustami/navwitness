@@ -1,0 +1,8 @@
+\clearpage
+\section{Does a larger Qwen reply budget transfer across placements?}\label{app:qwen-budget}
+At the original 2,048-token ceiling, 15 of 48 Qwen drives ended on an empty, length-limited response after real motor prefixes. Their endpoints remain unobserved. Fresh measurements at 8,192 tokens began with 16 drives at placement 1. A second cohort completed the assigned design with 32 new drives at placements 2 and 3. All three placements share one authored room.
+
+\plot{\linewidth}{qwen-output-budget.pdf}{Two original chair cameras and separate endpoint results for the physical clock cohorts and the recorded service-input pairs.}{The same authored placement and exclusive STOP rules apply to the independent 2,048- and 8,192-token cohorts. Each selected camera packet in the paired readout was also sent once at each ceiling. Each packet pair produced zero additional motors.}{fig:qwen-budget}
+
+\input{qwen-replication-table}
+\LargerQwenOutcome{} Service latency consumes physical time under the running clock. Independent physical generations can therefore differ in timing as well as sampled behavior. Separately, six previously truncated packets yielded valid actions in 5/6 fresh calls at 2,048 and 6/6 at 8,192. Median service times were 11.95 and 18.24 seconds.

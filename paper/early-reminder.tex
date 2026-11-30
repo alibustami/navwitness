@@ -1,0 +1,24 @@
+\clearpage
+\section{Can an early reminder turn the robot back before arrival?}\label{app:early-reminder}
+At a registered ReplicaCAD reset, \texttt{gpt-6.2-astra} turned twice left for the television or twice right for the lamp and moved forward 0.250\,m. It advanced only 0.118 or 0.122\,m toward the other object. The newly requested sofa was hidden at both handoffs.
+\paragraph{One common camera before arrival.} Both histories reached the same neutral image, with 23,107 sofa pixels and neither old object visible. The TV history took five changed actions and the lamp history ten. The next forward movement clipped. We showed a television glimpse or a matched sham at that camera and restored the neutral view before requesting the next action.
+\begin{center}\setlength{\tabcolsep}{2pt}
+\begin{tabular}{@{}ccc@{}}
+\textbf{Shared opening}&\textbf{TV history}&\textbf{Lamp history}\\
+\visual{.30\linewidth}{sofa-opening.png}{Original unmarked room at the shared opening}&
+\visual{.30\linewidth}{sofa-tv-history.png}{View at the earned television handoff}&
+\visual{.30\linewidth}{sofa-lamp-history.png}{View at the earned floor-lamp handoff}\\
+\textbf{Shared sofa view}&\textbf{TV reminder}&\textbf{Matched sham}\\
+\visual{.30\linewidth}{sofa-common-sofa.png}{Neutral camera after both learned changes, with neither old goal visible}&
+\visual{.30\linewidth}{sofa-reminder.png}{Passive side camera exposing the television}&
+\visual{.30\linewidth}{sofa-sham.png}{Opposite side camera with no television or lamp}
+\end{tabular}
+\captionof{figure}{Actual ReplicaCAD observations. After the two learned approaches, the sofa update led each history to the same neutral camera. The matched $15^\circ$ reminder and sham photographs contained 3,511 and zero television pixels, and 22,665 and 22,547 sofa pixels. Both old objects were to the right. Native images from Meta's ReplicaCAD apartment, CC BY-NC 4.0.}\label{fig:sofa-early}
+\end{center}
+\paragraph{What happened at this camera?} All twelve continuations tried FORWARD and contacted the obstruction. The registered turn toward the revealed side occurred in 0/3 repetitions in every cell. An independent search found a 21-motor detour in 1,415 states; it ended in a 31-sample STOP 0.866\,m from the sofa from either history.
+
+\paragraph{Did contact feedback change the action?} Six truthful reports led to six voluntary STOPs 2.625\,m from the sofa. All six matched neutral trials continued FORWARD and clipped again. The 24 applied motors produced zero correct sofa STOPs in either group.
+
+\paragraph{A shorter route at a separately registered start.} Seventeen of 324 screened starting positions admitted both short approaches. At the selected position, each old request elicited two forward steps and 0.500\,m of selective progress. From the TV and lamp handoffs, native paths reached an exclusive sofa STOP in six and nine commands. The changed agent turned and stopped without translating, 1.095 and 1.349\,m from the sofa. Both exceeded the guarded 0.919\,m radius and both old objects remained visible. The entire follow-up used 32 learned motors. No placement earned a post-arrival reminder, so the strict effect is undefined.
+
+\paragraph{Supplied arrivals answer a separate question.} At one authored placement, after supplied physical prefixes finished at green, Astra, Fable, calibrated Hydrogen and Qwen each stopped at green on all twelve treatment drives. All eight explicit-orange controls missed orange. The default Hydrogen preset returned four empty length-limited replies and qualified no treatment. These guided prefixes contribute no self-earned cancellation comparison.

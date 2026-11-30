@@ -1,0 +1,18 @@
+\clearpage
+\section{How frequently did the opening turn change an option?}\label{app:prevalence}
+The six successful wording pairs on page~\pageref{tab:factual} were selected for an observed gap. This separate study enrolled every complete validation start in eleven ordinary buildings. There were 393 R2R poses (613 routes) and 1,223 English RxR poses. A seeded rule assigned each pose one of its own published goals and one other published goal in the same building more than 6.002\,m away. Seven R2R starts lacked a second goal. All other starts entered the census. The ordinary instruction names one destination. This experiment assigns equal probability to both.
+
+Two native methods independently tested LEFT and RIGHT, each with a limit of 60,000 motor operations per opening. All 6,436 searches finished within that limit. Of 546 unresolved cells, both readers returned no finite geodesic in 544. The remaining two, at one English RxR start, measured 3.000687\,m, inside the 1\,mm band around the 3\,m STOP threshold. The readers agreed throughout. At each deadline, we compared reachable goal probability after the two turns under every completion of those cells. Only gaps of 0, 50 and 100 points are possible, so the 20-, 30- and 50-point thresholds coincide.
+
+\plot{\linewidth}{prevalence.pdf}{Definite and possible proportions of eligible ordinary starts where the first-turn gap reached 50 percentage points, shown for two benchmarks and two command limits.}{Each row covers every eligible start. Its lower end counts established gaps. Its upper end adds starts where unresolved distances still permit the gap. The two readers agreed on every cell, including which distances remained unresolved. These identification bounds contain no sampling error for this fixed frame.}{fig:prevalence}
+
+\begin{center}\captionof{table}{First eight starts per benchmark and building, or all when fewer were available. Counts span definite to possible cases with a gap of at least 50 points. Percentages weight each building by its share of eligible starts.}\label{tab:prevalence-sample}
+\renewcommand{\arraystretch}{1.15}\setlength{\tabcolsep}{5pt}\begin{tabular}{@{}lrrrr@{}}\toprule
+Benchmark & Commands & Cases / sampled & Weighted (\%) & 95\% envelope (\%)\\\midrule
+R2R & 10 & 2--6 / 82 & 1.4--8.6 & 0.5--54.1\\
+R2R & 12 & 1--5 / 82 & 0.3--7.5 & 0.3--53.1\\
+English RxR & 10 & 3--8 / 82 & 3.4--9.1 & 0.2--60.7\\
+English RxR & 12 & 2--7 / 82 & 1.5--7.2 & 0.2--58.3\\\bottomrule
+\end{tabular}\end{center}
+
+The weighted estimates give each building its eligible share. We inverted the hypergeometric sampling law within each building and combined the bounds with simultaneous 95\% Bonferroni coverage, retaining unresolved sampled cases. The reader also reports per-building counts, mean gaps and the 100-point threshold. These intervals cover the eleven registered buildings. Peak worker memory was 144.96\,MiB on an Apple M5 Pro. The acquisition time on page~\pageref{tab:prevalence-main} runs from the first to the last native simulator log entry and excludes grading and archival. The installed evaluator separately reproduced all four thresholds from 12,872 move--goal--deadline cells (3,218 start--deadline pairs).

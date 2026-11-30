@@ -1,0 +1,212 @@
+{
+  "figures/carter-correct.png": {
+    "bytes": 112630,
+    "origin": "NVIDIA Isaac Sim Office rendered output",
+    "sha256": "5d85ef9fab824cb3aaecd06b2ede21372066325476f2903588e6c95cdd44dbae"
+  },
+  "figures/carter-first.png": {
+    "bytes": 110205,
+    "origin": "NVIDIA Isaac Sim Office rendered output",
+    "sha256": "64d22848c4be9753a8f984a3363840af25e9c27c9f9de1c9a2c9ae870ae34394"
+  },
+  "figures/carter-revisit.png": {
+    "bytes": 125457,
+    "origin": "NVIDIA Isaac Sim Office rendered output",
+    "sha256": "94f1076050d03a4cc40cd95c9f51c3a18879c61c0f449a4774835fa8e7ced6b9"
+  },
+  "figures/carter-wrong.png": {
+    "bytes": 107762,
+    "origin": "NVIDIA Isaac Sim Office rendered output",
+    "sha256": "c117997d1734d955f800c111713d27888bdbb52cde8bb023c6a829cf4caad288"
+  },
+  "figures/continued-waypoint.pdf": {
+    "bytes": 12125,
+    "origin": "NavWitness authored scene and recorded camera",
+    "sha256": "c0652263163284e2b7cf5c5391d73e1b28cefe13d8f4d79f6716164b06b06b0a"
+  },
+  "figures/goal-prior-transfer.pdf": {
+    "bytes": 21180,
+    "origin": "NavWitness graphic from scanned-building numerical measurements; Matterport academic EULA; no photographs",
+    "sha256": "d94ee4169302fa4e4d0ccf44025645daab94afa3a0c8e21e8af96c5e41350342"
+  },
+  "figures/green-after-blue.png": {
+    "bytes": 1427,
+    "origin": "NavWitness authored scene and recorded camera",
+    "sha256": "c2482d78410367c0db3ae7967a3f9c72c3c80d8368248c39e8aa2b210ac11536"
+  },
+  "figures/green-after-orange.png": {
+    "bytes": 1411,
+    "origin": "NavWitness authored scene and recorded camera",
+    "sha256": "723374967c0999906ff9a606577124f5f578efee5467cd33f7c6ade15d8f14e7"
+  },
+  "figures/heading-visibility.pdf": {
+    "bytes": 13543,
+    "origin": "NavWitness study graphics from numerical ReplicaCAD apartment measurements; no photographs",
+    "sha256": "2c380842803c02062b47e6950483b7946afb08f9e77e6d990ce26209425a9ee0"
+  },
+  "figures/lamp-distances.png": {
+    "bytes": 88645,
+    "origin": "NavWitness numerical plot from measured Qwen movements in ReplicaCAD",
+    "sha256": "fbb4d3fd911ce2faf23efb42852ed560b2e76351993710ab6e9db06c63da0354"
+  },
+  "figures/motor-clocks.pdf": {
+    "bytes": 21309,
+    "origin": "NavWitness graphic from scanned-building numerical measurements; Matterport academic EULA; no photographs",
+    "sha256": "3e7f7f8fc5df224ebd05556595b306fd1f370e095d016a0d6bab800dee55a83d"
+  },
+  "figures/navila-turn-cycles.pdf": {
+    "bytes": 14550,
+    "origin": "NavWitness authored scene and recorded camera",
+    "sha256": "d5d16238c519ed128c0dfcdc721ed2734b380d9ef42e3f49a12c9f50fa88b924"
+  },
+  "figures/ordinary-rxr-match.pdf": {
+    "bytes": 21000,
+    "origin": "NavWitness graphic from scanned-building numerical measurements; Matterport academic EULA; no photographs",
+    "sha256": "27920838108e92cb77c5687d0f75e22ab9046998ce77cf2d487d8a9d7508cbc0"
+  },
+  "figures/physical-chair-stops.pdf": {
+    "bytes": 22015,
+    "origin": "NavWitness graphic from scanned-building numerical measurements; Matterport academic EULA; no photographs",
+    "sha256": "8c805437b2be25900839f49d2613f9718c5175760412592a8ab8fa54289416bb"
+  },
+  "figures/policy-openings.pdf": {
+    "bytes": 12393,
+    "origin": "NavWitness graphic from scanned-building numerical measurements; Matterport academic EULA; no photographs",
+    "sha256": "2f038dcafc55954f8e6be0585a588f3d08275a0fe7741e41b3f9289f67751f4c"
+  },
+  "figures/pose-gaps.pdf": {
+    "bytes": 20921,
+    "origin": "NavWitness study graphics from authored fixtures; no photographs",
+    "sha256": "992bee26610c1e4128038878ad7c3485fffd82b3aa63ba3ad5fbc143d7d2d42a"
+  },
+  "figures/post-review-first-turn-angle.pdf": {
+    "bytes": 11817,
+    "origin": "NavWitness graphic from scanned-building numerical measurements; Matterport academic EULA; no photographs",
+    "sha256": "ee84e57706d6fc3c7ae43082568413cad951f596fb30d933816f7fe29f7ce4f0"
+  },
+  "figures/post-review-perfect-spl.pdf": {
+    "bytes": 12334,
+    "origin": "NavWitness graphic from scanned-building numerical measurements; Matterport academic EULA; no photographs",
+    "sha256": "d34fd8d6ae12d3c1b10f9e4aecaf0b0b8caf88de163ddaddaf43b93e0dabdac4"
+  },
+  "figures/post-review-qwen-controls.pdf": {
+    "bytes": 11687,
+    "origin": "NavWitness study graphics from authored fixtures; no photographs",
+    "sha256": "ec574c15bba5a4e60c551a5b92ed5c89caedd3fb60bb08eb3231b0516b4a83f5"
+  },
+  "figures/prefix-choices.pdf": {
+    "bytes": 20619,
+    "origin": "NavWitness graphic from scanned-building numerical measurements; Matterport academic EULA; no photographs",
+    "sha256": "ba908ac9b6311afabd0429005a58589613d4df2d173e34c333ba5881291cbd5d"
+  },
+  "figures/prevalence.pdf": {
+    "bytes": 11218,
+    "origin": "NavWitness graphic from scanned-building numerical measurements; Matterport academic EULA; no photographs",
+    "sha256": "a9abeea800cddc1d57b2b2a55f39584b72b1145b48143d3cde0d00e32ba81b24"
+  },
+  "figures/print-budget.pdf": {
+    "bytes": 9881,
+    "origin": "NavWitness study graphics from authored fixtures; no photographs",
+    "sha256": "6a74047b59061a0ff866f9bbc40087c01965832fa87208e5c401dc00bd901d76"
+  },
+  "figures/print-moving.pdf": {
+    "bytes": 128110,
+    "origin": "ReplicaCAD camera output, Facebook Inc. and affiliates, CC BY-NC 4.0",
+    "sha256": "c3e06cde0365ddaa42273b08d1b5b654adc91b143a4693ed4b63ae5b2a088d15"
+  },
+  "figures/print-queue.pdf": {
+    "bytes": 11308,
+    "origin": "NavWitness study graphics from authored fixtures; no photographs",
+    "sha256": "c093ff7f353302167dd3d8c71784a3cc905850d1025745f654ae7646512068f3"
+  },
+  "figures/print-reminder.pdf": {
+    "bytes": 12680,
+    "origin": "NavWitness authored scene and recorded camera",
+    "sha256": "f5f03a799d7d53c48d095063aacdaf64f7de873dedce4af04ba097fbf09f6b83"
+  },
+  "figures/prior-sensitivity.pdf": {
+    "bytes": 13405,
+    "origin": "NavWitness graphic from scanned-building numerical measurements; Matterport academic EULA; no photographs",
+    "sha256": "44ebe76d2f7bac6fc135ff5348280f21b72b424a13898ad2ad06c7c42568c1ef"
+  },
+  "figures/public-waypoints.pdf": {
+    "bytes": 12912,
+    "origin": "NavWitness graphic from scanned-building numerical measurements; Matterport academic EULA; no photographs",
+    "sha256": "3944f9a93b4b5e27f5ea205174f913cd3b8f3b975e2a9567a7fc2570fa864257"
+  },
+  "figures/queue-interruption.pdf": {
+    "bytes": 12912,
+    "origin": "NavWitness study graphics from authored fixtures; no photographs",
+    "sha256": "02bb6db4116e1f34f4eb97355afc48b14cab50bdad6d65d54d7d551cb634c1d7"
+  },
+  "figures/qwen-output-budget.pdf": {
+    "bytes": 14712,
+    "origin": "NavWitness authored scene and recorded camera",
+    "sha256": "43984ec67006459fda44c663d649df329d0850c4d435cca89697943335cc5e2c"
+  },
+  "figures/reference-outcomes.pdf": {
+    "bytes": 12316,
+    "origin": "NavWitness study graphics from authored fixtures; no photographs",
+    "sha256": "f37fc72532834e56e2a97d9f87ad7817bc43e940ebbba48bf60f96ed272d7303"
+  },
+  "figures/scorer-information.pdf": {
+    "bytes": 25430,
+    "origin": "Schematic comparison of measured RxR route scores and constructed REVERIE submissions; Matterport academic EULA applies to scanned measurements",
+    "sha256": "fcade8dd9fe8473667a11d4b3113e94353bad19ad2c3eb508ab693116a6ae2e3"
+  },
+  "figures/sofa-common-sofa.png": {
+    "bytes": 60274,
+    "origin": "ReplicaCAD camera output, Facebook Inc. and affiliates, CC BY-NC 4.0",
+    "sha256": "38993b37156d38866c780ce8c988f4c38311e9bec05ca0d26302296e943be45d"
+  },
+  "figures/sofa-lamp-history.png": {
+    "bytes": 56647,
+    "origin": "ReplicaCAD camera output, Facebook Inc. and affiliates, CC BY-NC 4.0",
+    "sha256": "d943f2b159b811353ed35604bbedb4116291d3511737c6b48e88384bd5bbd1af"
+  },
+  "figures/sofa-opening.png": {
+    "bytes": 67087,
+    "origin": "ReplicaCAD camera output, Facebook Inc. and affiliates, CC BY-NC 4.0",
+    "sha256": "39164ed060be0b83c88446eab0552c65fcb8c5a13b3c120930d769e437af59c1"
+  },
+  "figures/sofa-reminder.png": {
+    "bytes": 62780,
+    "origin": "ReplicaCAD camera output, Facebook Inc. and affiliates, CC BY-NC 4.0",
+    "sha256": "8f195bb81aabfb6fabe05029f5a77a42a6fa86d3cc0d25eed4055d23cb937bcc"
+  },
+  "figures/sofa-sham.png": {
+    "bytes": 60802,
+    "origin": "ReplicaCAD camera output, Facebook Inc. and affiliates, CC BY-NC 4.0",
+    "sha256": "c5d1d3fd3c0a7588fb7f090a66ab6ca3166cd4d90383796fc5f4eaaf81c28bfc"
+  },
+  "figures/sofa-tv-history.png": {
+    "bytes": 64950,
+    "origin": "ReplicaCAD camera output, Facebook Inc. and affiliates, CC BY-NC 4.0",
+    "sha256": "15f2e3a09d4057a844362b4a35d325ad8c3f24ea1e52e5e342d0b82c3b79adf6"
+  },
+  "figures/stop-opportunities.pdf": {
+    "bytes": 22198,
+    "origin": "NavWitness study graphics from numerical ReplicaCAD apartment measurements; no photographs",
+    "sha256": "5237dfed381816c30477129f5c43ff4158d63ead288690e4ac66649cfaeba182"
+  },
+  "figures/straight-or-turn.pdf": {
+    "bytes": 20662,
+    "origin": "NavWitness graphic from scanned-building numerical measurements; Matterport academic EULA; no photographs",
+    "sha256": "71e9a7e28a3bd76a2269d389e3652c3413d3c75b575b9c35bcc2f0a88e4870cd"
+  },
+  "figures/travel-budgets.pdf": {
+    "bytes": 11459,
+    "origin": "NavWitness graphic from scanned-building numerical measurements; Matterport academic EULA; no photographs",
+    "sha256": "ab003eee7a69fec060cba62f6ab58232fccd9fe8197d64d6bb9fc4a9dceb39dc"
+  },
+  "figures/two-turns-one-route.pdf": {
+    "bytes": 21894,
+    "origin": "NavWitness graphic from scanned-building numerical measurements; Matterport academic EULA; no photographs",
+    "sha256": "2a7899a57983b08ff368c456c823e3667951859d920cad4264da90782fb8f6ed"
+  },
+  "figures/uninavid-opportunities.pdf": {
+    "bytes": 22673,
+    "origin": "NavWitness graphic from scanned-building numerical measurements; Matterport academic EULA; no photographs",
+    "sha256": "3cd44b99a946cc43d10f755ae878ed4d9a6ef6053c10a59171ea09b7f5fba65b"
+  }
+}

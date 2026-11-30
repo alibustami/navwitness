@@ -1,0 +1,31 @@
+[build-system]
+requires = ["hatchling>=1.26,<2"]
+build-backend = "hatchling.build"
+
+[project]
+name = "navwitness-metrics"
+version = "1.0.0"
+description = "Audit what a navigation decision preserves, refers to or reactivates"
+requires-python = ">=3.11"
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+authors = [{name = "Ali Al-Bustami"}]
+dependencies = []
+
+[project.urls]
+Homepage = "https://alibustami.github.io/navwitness/"
+Repository = "https://github.com/alibustami/navwitness"
+Dataset = "https://huggingface.co/datasets/alibustami/navwitness"
+
+[project.scripts]
+navwitness-evaluate = "navwitness_metrics.evaluate:main"
+navwitness-goals = "navwitness_metrics.goals:main"
+navwitness-witnesses = "navwitness_metrics.rollouts:main"
+navwitness-inverse-turns = "navwitness_metrics.inverse_turns:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["navwitness_metrics"]
+
+[tool.hatch.build.targets.sdist]
+include = ["/navwitness_metrics", "/pyproject.toml", "/README.md", "/LICENSE", "/NOTICE", "/CITATION.cff", "/SOURCES.md", "/examples", "/verify_examples.py", "/licenses", "/MANIFEST.json", "/SHA256SUMS"]

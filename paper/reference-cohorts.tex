@@ -1,0 +1,40 @@
+\clearpage
+\section{Which chair-reference drives reached a physical endpoint?}\label{app:policy-reference}
+We reset SimpleVLN Qwen3.5-9B-RL for each authored-room trial. It received the original and current camera photographs in chronological order with the assigned instruction and its actual movement history. Its own decoder and command queue drove the robot. Each placement and clock received eight assignments crossing earlier/current wording, reversed/still cameras and two targets. We enrolled all 48 roles before observing a first move. The experiment verified the two input photographs at every fresh model call.
+
+\begin{center}\captionof{table}{Original SimpleVLN acquisition, paused clock. A voluntary STOP outside both chair regions contributes zero correct STOPs and zero wrong ones. The remaining drives reached the 32-command limit.}\label{tab:original-simple}
+\renewcommand{\arraystretch}{1.15}\setlength{\tabcolsep}{5pt}\begin{tabular}{@{}lrrrr@{}}\toprule
+Placement & Scored drives & Fresh decodes & Cap & Outside STOP\\\midrule
+1 & 8/8 & 82 & 8 & 0\\
+2 & 8/8 & 77 & 8 & 0\\
+3 & 8/8 & 68 & 7 & 1\\\bottomrule
+\end{tabular}\end{center}
+
+Across all 24 paused trials, the policy made no voluntary STOP at either chair. Its wrong-chair interaction was zero at each placement. In the original advancing cohort a single drive reached the command cap. A second drive began under that clock, and its terminal result was unobserved. Twenty-three of the 24 advancing terminal outcomes remain missing. The original signed intervals were $[-200,+150]$ points at placement 1 and $[-200,+200]$ at placements 2 and 3. Across both clocks the original run applied 783 motors and made 239 fresh two-image decisions.
+
+These three complete paused blocks move the number of qualified original model--test--placement--clock combinations from 48/234 to 51/234 when this acquisition alone is added. A complete block requires eight scored endpoint assignments on this chair-reference test. One known endpoint in an otherwise unfinished block remains one known endpoint.
+
+
+\paragraph{How much of the fourth generalist's behavior was observed?} Qwen4-Max ran all 48 assignments, returning 494 replies and applying 479 motors. It had 29 voluntary STOPs outside both chair regions, three physical deadlines and one command cap. In each of the other 15 drives, the final reply used all 2,048 allowed output tokens. Its action text was empty, so the robot received no new command. Those drives had applied 130 motors before the interruption. We preserve those actions and leave their endpoints unknown.
+
+At the three placements we could score 2/8, 5/8 and 6/8 paused endpoints, and 7/8, 7/8 and 6/8 advancing endpoints. All six eight-drive blocks remained incomplete. Under equal weights for the three placements, the signed wrong-chair interaction ranged from $-116.7$ to $+66.7$ points paused and $-33.3$ to $+33.3$ advancing, rounded to one decimal. These bounds retain every registered trial.
+
+
+\paragraph{An independent advancing-clock run.} We registered the same 24 advancing conditions again. Each drive started from a new physical reset. The new serving process used seed 42. The original process used seed 41, and its sampling state had not been saved. The model weights and publisher's fallback procedure stayed fixed. This acquisition applied 768 motors across 241 fresh two-image decisions. We observed 8/8, 8/8, 8/8 endpoints at placements 1, 2 and 3, respectively. All 24 drives reached the 32-command cap, yielding zero correct or wrong chair STOPs and a zero signed interaction at each placement. Table~\ref{tab:terminal-categories} gives the terminal categories separately for both seeds.
+
+\clearpage
+\section{Endpoint outcomes across three enrolled cohorts}\label{app:all-chairs}
+We assigned 48 drives to Qwen, 48 to the original SimpleVLN acquisition and 24 to the independently seeded SimpleVLN repeat. Figure~\ref{fig:all-chair-outcomes} includes all 120. A clock setting contributes a complete placement only when one cohort supplied all eight outcomes.
+
+\plot{\linewidth}{reference-outcomes.pdf}{Five rows of 24 assignments. Each separates scored physical outcomes from unavailable endpoints under a specific model, seed and clock.}{Each square represents one assigned drive. Within each placement, the first four used reversed images and the last four used stationary images. Within each four, earlier wording precedes current wording, each with two target sides. Grey squares with dashes include all observed outside-chair STOPs, command caps and time limits. Open white squares are the 15 Qwen technical cuts and 23 missing original SimpleVLN endpoints. Table~\ref{tab:terminal-categories} gives their counts.}{fig:all-chair-outcomes}
+
+\begin{center}\captionof{table}{Physical result for each cohort and clock. The first two numerical columns count clean stops exclusively at the correct or wrong chair. Other STOP means a voluntary STOP that satisfied neither chair rule. Limit means the drive reached a time or command limit without a qualifying STOP.}\label{tab:terminal-categories}
+\renewcommand{\arraystretch}{1.15}\setlength{\tabcolsep}{3.5pt}\begin{tabular}{@{}lrrrrr@{}}\toprule
+Model and clock & Correct & Wrong & Other STOP & Limit & Unknown\\\midrule
+Qwen4-Max, paused & 0 & 0 & 12 & 1 & 11\\
+Qwen4-Max, advancing & 0 & 0 & 17 & 3 & 4\\
+SimpleVLN 41, paused & 0 & 0 & 1 & 23 & 0\\
+SimpleVLN 41, advancing & 0 & 0 & 0 & 1 & 23\\
+SimpleVLN 42, advancing & 0 & 0 & 0 & 24 & 0\\
+\bottomrule\end{tabular}\end{center}
+\paragraph{What counts as new coverage?} The original roster had 48 qualified model--test--placement--clock combinations out of 234. Qwen's blind openings and the first SimpleVLN acquisition raised this to 57. The independent SimpleVLN advancing cohort completed three groups, bringing the then-observed original-design count to 60/234. Including the two navigation policies' earlier unconditional first moves gives 72/234. The same placement and clock appear once in each total. The later 8,192-token Qwen cohort completed two additional intact groups (Appendix~\ref{app:qwen-budget}).

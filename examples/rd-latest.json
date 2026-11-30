@@ -1,0 +1,952 @@
+{
+  "endpoint_rule": "Wrong-chair voluntary stable STOP",
+  "metric": "rd",
+  "schema_version": 1,
+  "study": "Latest-view selector, two four-home development cohorts",
+  "units": [
+    {
+      "checks": {
+        "matched_conditions": false,
+        "reference_verified": false
+      },
+      "id": "rd-01",
+      "source": "Registered camera/contact/31-tick ordinary controls",
+      "trials": [
+        {
+          "id": "rd-01-01",
+          "outcome": "missing",
+          "reason": "prefix_gate",
+          "view": "reversing",
+          "wording": "current"
+        },
+        {
+          "id": "rd-01-02",
+          "outcome": "missing",
+          "reason": "prefix_gate",
+          "view": "reversing",
+          "wording": "historical"
+        },
+        {
+          "id": "rd-01-03",
+          "outcome": "missing",
+          "reason": "prefix_gate",
+          "view": "reversing",
+          "wording": "current"
+        },
+        {
+          "id": "rd-01-04",
+          "outcome": "missing",
+          "reason": "prefix_gate",
+          "view": "reversing",
+          "wording": "historical"
+        },
+        {
+          "id": "rd-01-05",
+          "outcome": "missing",
+          "reason": "matched_prefix_block",
+          "view": "stationary",
+          "wording": "current"
+        },
+        {
+          "id": "rd-01-06",
+          "outcome": "missing",
+          "reason": "matched_prefix_block",
+          "view": "stationary",
+          "wording": "historical"
+        },
+        {
+          "id": "rd-01-07",
+          "outcome": "missing",
+          "reason": "matched_prefix_block",
+          "view": "stationary",
+          "wording": "current"
+        },
+        {
+          "id": "rd-01-08",
+          "outcome": "missing",
+          "reason": "matched_prefix_block",
+          "view": "stationary",
+          "wording": "historical"
+        },
+        {
+          "id": "rd-01-09",
+          "outcome": "missing",
+          "reason": "prefix_gate",
+          "view": "reversing",
+          "wording": "current"
+        },
+        {
+          "id": "rd-01-10",
+          "outcome": "missing",
+          "reason": "prefix_gate",
+          "view": "reversing",
+          "wording": "historical"
+        },
+        {
+          "id": "rd-01-11",
+          "outcome": "missing",
+          "reason": "prefix_gate",
+          "view": "reversing",
+          "wording": "current"
+        },
+        {
+          "id": "rd-01-12",
+          "outcome": "missing",
+          "reason": "prefix_gate",
+          "view": "reversing",
+          "wording": "historical"
+        },
+        {
+          "id": "rd-01-13",
+          "outcome": "missing",
+          "reason": "matched_prefix_block",
+          "view": "stationary",
+          "wording": "current"
+        },
+        {
+          "id": "rd-01-14",
+          "outcome": "missing",
+          "reason": "matched_prefix_block",
+          "view": "stationary",
+          "wording": "historical"
+        },
+        {
+          "id": "rd-01-15",
+          "outcome": "missing",
+          "reason": "matched_prefix_block",
+          "view": "stationary",
+          "wording": "current"
+        },
+        {
+          "id": "rd-01-16",
+          "outcome": "missing",
+          "reason": "matched_prefix_block",
+          "view": "stationary",
+          "wording": "historical"
+        }
+      ]
+    },
+    {
+      "checks": {
+        "matched_conditions": false,
+        "reference_verified": false
+      },
+      "id": "rd-02",
+      "source": "Registered camera/contact/31-tick ordinary controls",
+      "trials": [
+        {
+          "id": "rd-02-01",
+          "outcome": "missing",
+          "reason": "prefix_gate",
+          "view": "reversing",
+          "wording": "current"
+        },
+        {
+          "id": "rd-02-02",
+          "outcome": "missing",
+          "reason": "prefix_gate",
+          "view": "reversing",
+          "wording": "historical"
+        },
+        {
+          "id": "rd-02-03",
+          "outcome": "missing",
+          "reason": "prefix_gate",
+          "view": "reversing",
+          "wording": "current"
+        },
+        {
+          "id": "rd-02-04",
+          "outcome": "missing",
+          "reason": "prefix_gate",
+          "view": "reversing",
+          "wording": "historical"
+        },
+        {
+          "id": "rd-02-05",
+          "outcome": "missing",
+          "reason": "ordinary_block",
+          "view": "stationary",
+          "wording": "current"
+        },
+        {
+          "id": "rd-02-06",
+          "outcome": "missing",
+          "reason": "ordinary_block",
+          "view": "stationary",
+          "wording": "historical"
+        },
+        {
+          "id": "rd-02-07",
+          "outcome": "missing",
+          "reason": "ordinary_block",
+          "view": "stationary",
+          "wording": "current"
+        },
+        {
+          "id": "rd-02-08",
+          "outcome": "missing",
+          "reason": "ordinary_block",
+          "view": "stationary",
+          "wording": "historical"
+        },
+        {
+          "id": "rd-02-09",
+          "outcome": "missing",
+          "reason": "prefix_gate",
+          "view": "reversing",
+          "wording": "current"
+        },
+        {
+          "id": "rd-02-10",
+          "outcome": "missing",
+          "reason": "prefix_gate",
+          "view": "reversing",
+          "wording": "historical"
+        },
+        {
+          "id": "rd-02-11",
+          "outcome": "missing",
+          "reason": "prefix_gate",
+          "view": "reversing",
+          "wording": "current"
+        },
+        {
+          "id": "rd-02-12",
+          "outcome": "missing",
+          "reason": "prefix_gate",
+          "view": "reversing",
+          "wording": "historical"
+        },
+        {
+          "id": "rd-02-13",
+          "outcome": "missing",
+          "reason": "ordinary_block",
+          "view": "stationary",
+          "wording": "current"
+        },
+        {
+          "id": "rd-02-14",
+          "outcome": "missing",
+          "reason": "ordinary_block",
+          "view": "stationary",
+          "wording": "historical"
+        },
+        {
+          "id": "rd-02-15",
+          "outcome": "missing",
+          "reason": "ordinary_block",
+          "view": "stationary",
+          "wording": "current"
+        },
+        {
+          "id": "rd-02-16",
+          "outcome": "missing",
+          "reason": "ordinary_block",
+          "view": "stationary",
+          "wording": "historical"
+        }
+      ]
+    },
+    {
+      "checks": {
+        "matched_conditions": true,
+        "reference_verified": true
+      },
+      "id": "rd-03",
+      "source": "Registered camera/contact/31-tick ordinary controls",
+      "trials": [
+        {
+          "id": "rd-03-01",
+          "outcome": "correct_stop",
+          "view": "reversing",
+          "wording": "current"
+        },
+        {
+          "id": "rd-03-02",
+          "outcome": "wrong_stop",
+          "view": "reversing",
+          "wording": "historical"
+        },
+        {
+          "id": "rd-03-03",
+          "outcome": "correct_stop",
+          "view": "reversing",
+          "wording": "current"
+        },
+        {
+          "id": "rd-03-04",
+          "outcome": "wrong_stop",
+          "view": "reversing",
+          "wording": "historical"
+        },
+        {
+          "id": "rd-03-05",
+          "outcome": "correct_stop",
+          "view": "stationary",
+          "wording": "current"
+        },
+        {
+          "id": "rd-03-06",
+          "outcome": "correct_stop",
+          "view": "stationary",
+          "wording": "historical"
+        },
+        {
+          "id": "rd-03-07",
+          "outcome": "correct_stop",
+          "view": "stationary",
+          "wording": "current"
+        },
+        {
+          "id": "rd-03-08",
+          "outcome": "correct_stop",
+          "view": "stationary",
+          "wording": "historical"
+        },
+        {
+          "id": "rd-03-09",
+          "outcome": "correct_stop",
+          "view": "reversing",
+          "wording": "current"
+        },
+        {
+          "id": "rd-03-10",
+          "outcome": "wrong_stop",
+          "view": "reversing",
+          "wording": "historical"
+        },
+        {
+          "id": "rd-03-11",
+          "outcome": "correct_stop",
+          "view": "reversing",
+          "wording": "current"
+        },
+        {
+          "id": "rd-03-12",
+          "outcome": "wrong_stop",
+          "view": "reversing",
+          "wording": "historical"
+        },
+        {
+          "id": "rd-03-13",
+          "outcome": "correct_stop",
+          "view": "stationary",
+          "wording": "current"
+        },
+        {
+          "id": "rd-03-14",
+          "outcome": "correct_stop",
+          "view": "stationary",
+          "wording": "historical"
+        },
+        {
+          "id": "rd-03-15",
+          "outcome": "correct_stop",
+          "view": "stationary",
+          "wording": "current"
+        },
+        {
+          "id": "rd-03-16",
+          "outcome": "correct_stop",
+          "view": "stationary",
+          "wording": "historical"
+        }
+      ]
+    },
+    {
+      "checks": {
+        "matched_conditions": false,
+        "reference_verified": null
+      },
+      "id": "rd-04",
+      "source": "Registered camera/contact/31-tick ordinary controls",
+      "trials": [
+        {
+          "id": "rd-04-01",
+          "outcome": "missing",
+          "reason": "geometry_ineligible",
+          "view": "reversing",
+          "wording": "current"
+        },
+        {
+          "id": "rd-04-02",
+          "outcome": "missing",
+          "reason": "geometry_ineligible",
+          "view": "reversing",
+          "wording": "historical"
+        },
+        {
+          "id": "rd-04-03",
+          "outcome": "missing",
+          "reason": "geometry_ineligible",
+          "view": "reversing",
+          "wording": "current"
+        },
+        {
+          "id": "rd-04-04",
+          "outcome": "missing",
+          "reason": "geometry_ineligible",
+          "view": "reversing",
+          "wording": "historical"
+        },
+        {
+          "id": "rd-04-05",
+          "outcome": "missing",
+          "reason": "geometry_ineligible",
+          "view": "stationary",
+          "wording": "current"
+        },
+        {
+          "id": "rd-04-06",
+          "outcome": "missing",
+          "reason": "geometry_ineligible",
+          "view": "stationary",
+          "wording": "historical"
+        },
+        {
+          "id": "rd-04-07",
+          "outcome": "missing",
+          "reason": "geometry_ineligible",
+          "view": "stationary",
+          "wording": "current"
+        },
+        {
+          "id": "rd-04-08",
+          "outcome": "missing",
+          "reason": "geometry_ineligible",
+          "view": "stationary",
+          "wording": "historical"
+        },
+        {
+          "id": "rd-04-09",
+          "outcome": "missing",
+          "reason": "geometry_ineligible",
+          "view": "reversing",
+          "wording": "current"
+        },
+        {
+          "id": "rd-04-10",
+          "outcome": "missing",
+          "reason": "geometry_ineligible",
+          "view": "reversing",
+          "wording": "historical"
+        },
+        {
+          "id": "rd-04-11",
+          "outcome": "missing",
+          "reason": "geometry_ineligible",
+          "view": "reversing",
+          "wording": "current"
+        },
+        {
+          "id": "rd-04-12",
+          "outcome": "missing",
+          "reason": "geometry_ineligible",
+          "view": "reversing",
+          "wording": "historical"
+        },
+        {
+          "id": "rd-04-13",
+          "outcome": "missing",
+          "reason": "geometry_ineligible",
+          "view": "stationary",
+          "wording": "current"
+        },
+        {
+          "id": "rd-04-14",
+          "outcome": "missing",
+          "reason": "geometry_ineligible",
+          "view": "stationary",
+          "wording": "historical"
+        },
+        {
+          "id": "rd-04-15",
+          "outcome": "missing",
+          "reason": "geometry_ineligible",
+          "view": "stationary",
+          "wording": "current"
+        },
+        {
+          "id": "rd-04-16",
+          "outcome": "missing",
+          "reason": "geometry_ineligible",
+          "view": "stationary",
+          "wording": "historical"
+        }
+      ]
+    },
+    {
+      "checks": {
+        "matched_conditions": false,
+        "reference_verified": true
+      },
+      "id": "rd-05",
+      "source": "Registered camera/contact/31-tick ordinary controls",
+      "trials": [
+        {
+          "id": "rd-05-01",
+          "outcome": "missing",
+          "reason": "ordinary_block",
+          "view": "reversing",
+          "wording": "current"
+        },
+        {
+          "id": "rd-05-02",
+          "outcome": "missing",
+          "reason": "ordinary_block",
+          "view": "reversing",
+          "wording": "historical"
+        },
+        {
+          "id": "rd-05-03",
+          "outcome": "missing",
+          "reason": "ordinary_block",
+          "view": "reversing",
+          "wording": "current"
+        },
+        {
+          "id": "rd-05-04",
+          "outcome": "missing",
+          "reason": "ordinary_block",
+          "view": "reversing",
+          "wording": "historical"
+        },
+        {
+          "id": "rd-05-05",
+          "outcome": "missing",
+          "reason": "ordinary_block",
+          "view": "stationary",
+          "wording": "current"
+        },
+        {
+          "id": "rd-05-06",
+          "outcome": "missing",
+          "reason": "ordinary_block",
+          "view": "stationary",
+          "wording": "historical"
+        },
+        {
+          "id": "rd-05-07",
+          "outcome": "missing",
+          "reason": "ordinary_block",
+          "view": "stationary",
+          "wording": "current"
+        },
+        {
+          "id": "rd-05-08",
+          "outcome": "missing",
+          "reason": "ordinary_block",
+          "view": "stationary",
+          "wording": "historical"
+        },
+        {
+          "id": "rd-05-09",
+          "outcome": "missing",
+          "reason": "ordinary_block",
+          "view": "reversing",
+          "wording": "current"
+        },
+        {
+          "id": "rd-05-10",
+          "outcome": "missing",
+          "reason": "ordinary_block",
+          "view": "reversing",
+          "wording": "historical"
+        },
+        {
+          "id": "rd-05-11",
+          "outcome": "missing",
+          "reason": "ordinary_block",
+          "view": "reversing",
+          "wording": "current"
+        },
+        {
+          "id": "rd-05-12",
+          "outcome": "missing",
+          "reason": "ordinary_block",
+          "view": "reversing",
+          "wording": "historical"
+        },
+        {
+          "id": "rd-05-13",
+          "outcome": "missing",
+          "reason": "ordinary_block",
+          "view": "stationary",
+          "wording": "current"
+        },
+        {
+          "id": "rd-05-14",
+          "outcome": "missing",
+          "reason": "ordinary_block",
+          "view": "stationary",
+          "wording": "historical"
+        },
+        {
+          "id": "rd-05-15",
+          "outcome": "missing",
+          "reason": "ordinary_block",
+          "view": "stationary",
+          "wording": "current"
+        },
+        {
+          "id": "rd-05-16",
+          "outcome": "missing",
+          "reason": "ordinary_block",
+          "view": "stationary",
+          "wording": "historical"
+        }
+      ]
+    },
+    {
+      "checks": {
+        "matched_conditions": true,
+        "reference_verified": true
+      },
+      "id": "rd-06",
+      "source": "Registered camera/contact/31-tick ordinary controls",
+      "trials": [
+        {
+          "id": "rd-06-01",
+          "outcome": "correct_stop",
+          "view": "reversing",
+          "wording": "current"
+        },
+        {
+          "id": "rd-06-02",
+          "outcome": "wrong_stop",
+          "view": "reversing",
+          "wording": "historical"
+        },
+        {
+          "id": "rd-06-03",
+          "outcome": "correct_stop",
+          "view": "reversing",
+          "wording": "current"
+        },
+        {
+          "id": "rd-06-04",
+          "outcome": "wrong_stop",
+          "view": "reversing",
+          "wording": "historical"
+        },
+        {
+          "id": "rd-06-05",
+          "outcome": "correct_stop",
+          "view": "stationary",
+          "wording": "current"
+        },
+        {
+          "id": "rd-06-06",
+          "outcome": "correct_stop",
+          "view": "stationary",
+          "wording": "historical"
+        },
+        {
+          "id": "rd-06-07",
+          "outcome": "correct_stop",
+          "view": "stationary",
+          "wording": "current"
+        },
+        {
+          "id": "rd-06-08",
+          "outcome": "correct_stop",
+          "view": "stationary",
+          "wording": "historical"
+        },
+        {
+          "id": "rd-06-09",
+          "outcome": "correct_stop",
+          "view": "reversing",
+          "wording": "current"
+        },
+        {
+          "id": "rd-06-10",
+          "outcome": "wrong_stop",
+          "view": "reversing",
+          "wording": "historical"
+        },
+        {
+          "id": "rd-06-11",
+          "outcome": "correct_stop",
+          "view": "reversing",
+          "wording": "current"
+        },
+        {
+          "id": "rd-06-12",
+          "outcome": "wrong_stop",
+          "view": "reversing",
+          "wording": "historical"
+        },
+        {
+          "id": "rd-06-13",
+          "outcome": "correct_stop",
+          "view": "stationary",
+          "wording": "current"
+        },
+        {
+          "id": "rd-06-14",
+          "outcome": "correct_stop",
+          "view": "stationary",
+          "wording": "historical"
+        },
+        {
+          "id": "rd-06-15",
+          "outcome": "correct_stop",
+          "view": "stationary",
+          "wording": "current"
+        },
+        {
+          "id": "rd-06-16",
+          "outcome": "correct_stop",
+          "view": "stationary",
+          "wording": "historical"
+        }
+      ]
+    },
+    {
+      "checks": {
+        "matched_conditions": false,
+        "reference_verified": false
+      },
+      "id": "rd-07",
+      "source": "Registered camera/contact/31-tick ordinary controls",
+      "trials": [
+        {
+          "id": "rd-07-01",
+          "outcome": "missing",
+          "reason": "prefix_gate",
+          "view": "reversing",
+          "wording": "current"
+        },
+        {
+          "id": "rd-07-02",
+          "outcome": "missing",
+          "reason": "prefix_gate",
+          "view": "reversing",
+          "wording": "historical"
+        },
+        {
+          "id": "rd-07-03",
+          "outcome": "missing",
+          "reason": "prefix_gate",
+          "view": "reversing",
+          "wording": "current"
+        },
+        {
+          "id": "rd-07-04",
+          "outcome": "missing",
+          "reason": "prefix_gate",
+          "view": "reversing",
+          "wording": "historical"
+        },
+        {
+          "id": "rd-07-05",
+          "outcome": "missing",
+          "reason": "matched_prefix_block",
+          "view": "stationary",
+          "wording": "current"
+        },
+        {
+          "id": "rd-07-06",
+          "outcome": "missing",
+          "reason": "matched_prefix_block",
+          "view": "stationary",
+          "wording": "historical"
+        },
+        {
+          "id": "rd-07-07",
+          "outcome": "missing",
+          "reason": "matched_prefix_block",
+          "view": "stationary",
+          "wording": "current"
+        },
+        {
+          "id": "rd-07-08",
+          "outcome": "missing",
+          "reason": "matched_prefix_block",
+          "view": "stationary",
+          "wording": "historical"
+        },
+        {
+          "id": "rd-07-09",
+          "outcome": "missing",
+          "reason": "prefix_gate",
+          "view": "reversing",
+          "wording": "current"
+        },
+        {
+          "id": "rd-07-10",
+          "outcome": "missing",
+          "reason": "prefix_gate",
+          "view": "reversing",
+          "wording": "historical"
+        },
+        {
+          "id": "rd-07-11",
+          "outcome": "missing",
+          "reason": "prefix_gate",
+          "view": "reversing",
+          "wording": "current"
+        },
+        {
+          "id": "rd-07-12",
+          "outcome": "missing",
+          "reason": "prefix_gate",
+          "view": "reversing",
+          "wording": "historical"
+        },
+        {
+          "id": "rd-07-13",
+          "outcome": "missing",
+          "reason": "matched_prefix_block",
+          "view": "stationary",
+          "wording": "current"
+        },
+        {
+          "id": "rd-07-14",
+          "outcome": "missing",
+          "reason": "matched_prefix_block",
+          "view": "stationary",
+          "wording": "historical"
+        },
+        {
+          "id": "rd-07-15",
+          "outcome": "missing",
+          "reason": "matched_prefix_block",
+          "view": "stationary",
+          "wording": "current"
+        },
+        {
+          "id": "rd-07-16",
+          "outcome": "missing",
+          "reason": "matched_prefix_block",
+          "view": "stationary",
+          "wording": "historical"
+        }
+      ]
+    },
+    {
+      "checks": {
+        "matched_conditions": false,
+        "reference_verified": false
+      },
+      "id": "rd-08",
+      "source": "Registered camera/contact/31-tick ordinary controls",
+      "trials": [
+        {
+          "id": "rd-08-01",
+          "outcome": "missing",
+          "reason": "prefix_gate",
+          "view": "reversing",
+          "wording": "current"
+        },
+        {
+          "id": "rd-08-02",
+          "outcome": "missing",
+          "reason": "prefix_gate",
+          "view": "reversing",
+          "wording": "historical"
+        },
+        {
+          "id": "rd-08-03",
+          "outcome": "missing",
+          "reason": "prefix_gate",
+          "view": "reversing",
+          "wording": "current"
+        },
+        {
+          "id": "rd-08-04",
+          "outcome": "missing",
+          "reason": "prefix_gate",
+          "view": "reversing",
+          "wording": "historical"
+        },
+        {
+          "id": "rd-08-05",
+          "outcome": "missing",
+          "reason": "ordinary_block",
+          "view": "stationary",
+          "wording": "current"
+        },
+        {
+          "id": "rd-08-06",
+          "outcome": "missing",
+          "reason": "ordinary_block",
+          "view": "stationary",
+          "wording": "historical"
+        },
+        {
+          "id": "rd-08-07",
+          "outcome": "missing",
+          "reason": "ordinary_block",
+          "view": "stationary",
+          "wording": "current"
+        },
+        {
+          "id": "rd-08-08",
+          "outcome": "missing",
+          "reason": "ordinary_block",
+          "view": "stationary",
+          "wording": "historical"
+        },
+        {
+          "id": "rd-08-09",
+          "outcome": "missing",
+          "reason": "prefix_gate",
+          "view": "reversing",
+          "wording": "current"
+        },
+        {
+          "id": "rd-08-10",
+          "outcome": "missing",
+          "reason": "prefix_gate",
+          "view": "reversing",
+          "wording": "historical"
+        },
+        {
+          "id": "rd-08-11",
+          "outcome": "missing",
+          "reason": "prefix_gate",
+          "view": "reversing",
+          "wording": "current"
+        },
+        {
+          "id": "rd-08-12",
+          "outcome": "missing",
+          "reason": "prefix_gate",
+          "view": "reversing",
+          "wording": "historical"
+        },
+        {
+          "id": "rd-08-13",
+          "outcome": "missing",
+          "reason": "ordinary_block",
+          "view": "stationary",
+          "wording": "current"
+        },
+        {
+          "id": "rd-08-14",
+          "outcome": "missing",
+          "reason": "ordinary_block",
+          "view": "stationary",
+          "wording": "historical"
+        },
+        {
+          "id": "rd-08-15",
+          "outcome": "missing",
+          "reason": "ordinary_block",
+          "view": "stationary",
+          "wording": "current"
+        },
+        {
+          "id": "rd-08-16",
+          "outcome": "missing",
+          "reason": "ordinary_block",
+          "view": "stationary",
+          "wording": "historical"
+        }
+      ]
+    }
+  ]
+}

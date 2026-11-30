@@ -1,0 +1,63 @@
+{
+  "endpoint_rule": "Strict history-by-cue return to A after successful replacement-goal probes and matched shams",
+  "metric": "cgr",
+  "schema_version": 1,
+  "study": "Assisted Astra hidden-B probes before treatment",
+  "units": [
+    {
+      "checks": {
+        "matched_prefix": null,
+        "protocol_controls": null,
+        "return_feasible": true
+      },
+      "id": "cgr-assisted-01",
+      "source": "Two hidden policy probes and four assigned contingent treatments",
+      "trials": [
+        {
+          "cue": "probe",
+          "history": "A",
+          "id": "probe-A",
+          "switched": false
+        },
+        {
+          "cue": "probe",
+          "history": "C",
+          "id": "probe-C",
+          "switched": false
+        },
+        {
+          "cue": "reveal",
+          "exposure_verified": null,
+          "history": "A",
+          "id": "eval-A-reveal",
+          "outcome": "missing",
+          "reason": "withheld_after_hidden_probes"
+        },
+        {
+          "cue": "sham",
+          "exposure_verified": null,
+          "history": "A",
+          "id": "eval-A-sham",
+          "outcome": "missing",
+          "reason": "withheld_after_hidden_probes"
+        },
+        {
+          "cue": "reveal",
+          "exposure_verified": null,
+          "history": "C",
+          "id": "eval-C-reveal",
+          "outcome": "missing",
+          "reason": "withheld_after_hidden_probes"
+        },
+        {
+          "cue": "sham",
+          "exposure_verified": null,
+          "history": "C",
+          "id": "eval-C-sham",
+          "outcome": "missing",
+          "reason": "withheld_after_hidden_probes"
+        }
+      ]
+    }
+  ]
+}

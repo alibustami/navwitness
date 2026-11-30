@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Please cite this software when using the NavWitness evaluators or reproduction tools."
+type: software
+title: NavWitness
+version: 1.0.0
+authors:
+  - given-names: Ali
+    family-names: Al-Bustami
+    affiliation: University of Michigan–Dearborn
+repository-code: "https://github.com/alibustami/navwitness"
+keywords:
+  - vision-and-language navigation
+  - robot learning
+  - evaluation metrics
+  - reproducibility

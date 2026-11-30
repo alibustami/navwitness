@@ -1,0 +1,426 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>NavWitness · Measuring the decisions behind robot navigation</title>
+    <meta
+      name="description"
+      content="Three navigation experiments distinguish a lost reference, a reactivated goal, and a lost opportunity. Inspect measured controls and native simulator recordings."
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script type="module" src="reader.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to the study</a>
+    <header class="mast">
+      <a href="./" class="wordmark">NavWitness</a>
+      <nav aria-label="Project navigation">
+        <a href="#experiments">Experiments</a><a href="#materials">Materials</a
+        ><a href="#credits">Credits</a>
+      </nav>
+    </header>
+    <main id="main">
+      <section class="hero wrap">
+        <div class="intro">
+          <p class="eyebrow">Robot navigation research</p>
+          <h1>NavWitness</h1>
+          <p class="headline">What did the robot lose along the way?</p>
+          <p class="abstract">
+            A final STOP can hide three different failures. NavWitness tests
+            whether an agent loses track of a reference, returns to a cancelled
+            goal, or rules out a destination before it knows which one to reach.
+          </p>
+          <p class="byline">
+            <strong>Ali Al-Bustami</strong><br />University of Michigan–Dearborn
+          </p>
+          <div class="actions">
+            <a class="primary" href="papers/navwitness-paper.pdf"
+              >Read the paper <span aria-hidden="true">↗</span></a
+            ><a class="plain" href="#experiments"
+              >Explore the experiments <span aria-hidden="true">↓</span></a
+            >
+          </div>
+        </div>
+        <figure class="hero-film">
+          <video
+            id="apartment"
+            controls
+            playsinline
+            preload="metadata"
+            poster="media/apartment.png"
+            aria-label="Two chairs exchange sides in the furnished apartment"
+            aria-describedby="apartment-caption"
+          >
+            <source src="media/apartment.mp4" type="video/mp4" />
+            <track
+              default
+              kind="captions"
+              srclang="en"
+              label="English"
+              src="media/apartment.vtt"
+            />
+          </video>
+          <figcaption id="apartment-caption">
+            <strong>When left becomes right.</strong> Two native ReplicaCAD
+            chairs exchange sides while the camera stays still. This
+            furnished-scene recording illustrates the change of reference. The
+            scored controls below use a separate authored floor.
+            <a href="#credits">Scene credit</a>.
+          </figcaption>
+        </figure>
+      </section>
+      <section
+        class="experiments wrap"
+        id="experiments"
+        aria-labelledby="studies"
+      >
+        <div class="rule"></div>
+        <h2 id="studies">Three decisions to inspect</h2>
+        <nav class="jump" aria-label="Choose a diagnostic">
+          <a href="#reference">Referential drift <span>↓</span></a
+          ><a href="#cancellation">Cancelled-goal reactivation <span>↓</span></a
+          ><a href="#options">Premature option loss <span>↓</span></a>
+        </nav>
+      </section>
+      <section class="study wrap" id="reference">
+        <div class="explain">
+          <p class="eyebrow">Referential drift · RD</p>
+          <h2>Which chair did “left” refer to?</h2>
+          <p>
+            The robot sees two fixed chairs. After a camera reversal, the chair
+            that started on the left appears on the right. The instruction can
+            identify it by its earlier or current position.
+          </p>
+          <p>
+            We compare exclusive wrong-chair STOP rates for the two wordings
+            after reversal, then subtract the same wording difference when the
+            view stays still. Twenty-four physical expert drives supplied the
+            endpoint controls across three placements and two clocks.
+          </p>
+          <div class="result">
+            <strong id="rd-score">+100 pp</strong
+            ><span>signed drift for the selected rule</span>
+          </div>
+          <p class="scope">
+            The two programmed reference rules select among those verified
+            physical continuations. Their scores calibrate the diagnostic.
+          </p>
+        </div>
+        <div class="panel">
+          <div class="selects">
+            <label
+              >Placement<select id="rd-placement">
+                <option value="1">Placement 1</option>
+                <option value="2">Placement 2</option>
+                <option value="3">Placement 3</option>
+              </select></label
+            ><label
+              >Camera history<select id="rd-view">
+                <option value="reverse">Reversal</option>
+                <option value="stationary">Stationary</option>
+              </select></label
+            >
+          </div>
+          <div class="pair">
+            <figure>
+              <img
+                id="first"
+                src="media/chairs-1-earlier.png"
+                width="640"
+                height="480"
+                alt="Earlier robot camera with two procedural chairs"
+              />
+              <figcaption>Earlier camera</figcaption>
+            </figure>
+            <figure>
+              <img
+                id="current"
+                src="media/chairs-1-later.png"
+                width="640"
+                height="480"
+                alt="Current robot camera with two procedural chairs"
+              />
+              <figcaption>Current camera</figcaption>
+            </figure>
+          </div>
+          <label
+            >Reference rule<select id="rd-rule">
+              <option value="use_current_side">
+                Use current screen position
+              </option>
+              <option value="identity_preserving">
+                Preserve physical identity
+              </option>
+            </select></label
+          >
+          <p class="readout" id="rd-observed" aria-live="polite">
+            On the reversing history, the current-position rule gives 100% wrong
+            STOPs under earlier wording and 0% under current wording.
+          </p>
+        </div>
+      </section>
+      <section class="wrap deployments" aria-labelledby="models-title">
+        <div>
+          <p class="eyebrow">Two model deployments</p>
+          <h2 id="models-title">
+            A zero drift score can hide a failed approach.
+          </h2>
+          <p>
+            In separate autonomous trials, both models received the true
+            starting and current cameras and wording. Each completed all 48
+            assignments on the three-placement authored floor, split evenly
+            between paused and advancing clocks. Neither produced an exclusive
+            correct or wrong-chair STOP within 0.92 m. Their signed drift was
+            zero in every placement and clock.
+          </p>
+        </div>
+        <div>
+          <table id="model-table">
+            <caption>
+              Observed endpoints · 48 assignments per model
+            </caption>
+            <thead>
+              <tr>
+                <th scope="col">Deployment</th>
+                <th scope="col">Correct chair</th>
+                <th scope="col">Wrong chair</th>
+                <th scope="col">Outside both</th>
+                <th scope="col">Command cap</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">GPT-6.2 Astra</th>
+                <td>0</td>
+                <td>0</td>
+                <td>47</td>
+                <td>1</td>
+              </tr>
+              <tr>
+                <th scope="row">Gemini 4 Hydrogen</th>
+                <td>0</td>
+                <td>0</td>
+                <td>48</td>
+                <td>0</td>
+              </tr>
+            </tbody>
+          </table>
+          <p class="scope">
+            The separate 24 expert continuations all reached their assigned
+            chairs. This comparison concerns the measured development floor.
+          </p>
+        </div>
+      </section>
+      <section class="study wrap" id="cancellation">
+        <div class="explain">
+          <p class="eyebrow">Cancelled-goal reactivation · CGR</p>
+          <h2>Would the old goal pull the robot back?</h2>
+          <p>
+            A fitted specialist pursued orange or blue, then switched to the
+            green chair. At the same verified camera pose, orange either
+            reappeared or stayed covered. Both orange and green remained
+            reachable.
+          </p>
+          <p>
+            The contrast subtracts the reveal-versus-covered return difference
+            under blue history from the same difference under orange history.
+            All eight treatments stopped at green across two color mappings in
+            one authored room.
+          </p>
+          <div class="result">
+            <strong>0 pp</strong
+            ><span>strict reactivation in each color mapping</span>
+          </div>
+        </div>
+        <div class="panel">
+          <div class="selects">
+            <label
+              >Earlier goal<select id="cgr-history">
+                <option value="A">Orange post</option>
+                <option value="C">Blue post</option>
+              </select></label
+            ><label
+              >Reminder<select id="cgr-cue">
+                <option value="reveal">Orange present</option>
+                <option value="sham">Orange covered</option>
+              </select></label
+            >
+          </div>
+          <figure class="camera">
+            <img
+              id="cue-image"
+              src="media/source-present.png"
+              width="640"
+              height="480"
+              alt="The orange post is visible at the matched decision point"
+            />
+            <figcaption>
+              Original camera at the cue · first color mapping
+            </figcaption>
+          </figure>
+          <p class="readout" id="cgr-observed" aria-live="polite">
+            The specialist stopped at green and held for 31 samples.
+          </p>
+        </div>
+      </section>
+      <section class="study wrap" id="options">
+        <div class="explain">
+          <p class="eyebrow">Premature option loss · POL</p>
+          <h2>What could still be reached?</h2>
+          <p>
+            The goal is disclosed after the robot’s first move. We search the
+            allowed motor sequences for a clean STOP at either destination
+            within eight action slots. Each destination has equal weight.
+          </p>
+          <p>
+            Across 12 assigned cases, moving forward kept all 12 requested
+            destinations reachable. Imposing a balanced left or right turn kept
+            six reachable. The camera controller completed four of those six.
+          </p>
+          <div class="result">
+            <strong>50 pp</strong
+            ><span>reachable goal probability lost after the imposed turn</span>
+          </div>
+          <p class="scope">
+            Six turning assignments were physically infeasible by the deadline
+            and were never driven. Their collision outcome is unobserved.
+          </p>
+        </div>
+        <div class="panel">
+          <div class="selects">
+            <label
+              >Placement<select id="pol-placement">
+                <option value="1">Placement 1</option>
+                <option value="2">Placement 2</option>
+                <option value="3">Placement 3</option>
+              </select></label
+            ><label
+              >Simulator clock<select id="pol-clock">
+                <option value="sync">Paused during inference</option>
+                <option value="async">Advancing during inference</option>
+              </select></label
+            >
+          </div>
+          <table>
+            <caption>
+              Two possible destinations after the assigned turn
+            </caption>
+            <thead>
+              <tr>
+                <th scope="col">Destination</th>
+                <th scope="col">Reachable</th>
+                <th scope="col">Observed STOP</th>
+              </tr>
+            </thead>
+            <tbody id="pol-table"></tbody>
+          </table>
+          <p id="pol-readout" class="readout" aria-live="polite"></p>
+          <details>
+            <summary>Read the measured final ranges</summary>
+            <a href="media/opening-and-final-stop.webp"
+              ><img
+                src="media/opening-and-final-stop.webp"
+                alt="Across three placements both clocks reproduced the 0.649, 0.469 and 0.511 metre turn-then-STOP ranges, respectively. The acceptance radius was 0.60 metres."
+            /></a>
+          </details>
+        </div>
+      </section>
+      <section class="film-block" id="recording">
+        <div class="wrap film-inner">
+          <div>
+            <p class="eyebrow">Recorded control</p>
+            <h2>Two exits from the same checkpoint.</h2>
+            <p>
+              From one achieved state, a programmed 13-command path returned to
+              orange. A two-command path continued to green. Both ended in
+              clean, exclusive STOPs. This separate physical control shows that
+              either route was available.
+            </p>
+          </div>
+          <figure>
+            <video
+              id="two-goals"
+              controls
+              playsinline
+              preload="metadata"
+              poster="media/two-goals.webp"
+              aria-label="Two recorded programmed continuations"
+              aria-describedby="route-caption"
+            >
+              <source src="media/two-goals.mp4" type="video/mp4" />
+              <track
+                default
+                kind="captions"
+                srclang="en"
+                label="English"
+                src="media/two-goals.vtt"
+              />
+            </video>
+            <figcaption id="route-caption">
+              Native Habitat/Bullet camera at each decision. The finished route
+              holds its final frame. <a href="#credits">Film credit</a>.
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+      <section class="wrap materials" id="materials">
+        <h2>Research materials</h2>
+        <div class="resource-list">
+          <a href="papers/navwitness-paper.pdf"
+            >Working paper <span>PDF ↗</span></a
+          ><a href="papers/navwitness-ieee-report.pdf"
+            >IEEE research report <span>PDF ↗</span></a
+          ><a href="https://github.com/alibustami/navwitness"
+            >Code and reproduction <span>GitHub ↗</span></a
+          ><a href="https://huggingface.co/datasets/alibustami/navwitness"
+            >Benchmark measurements <span>Hugging Face ↗</span></a
+          >
+        </div>
+      </section>
+      <footer class="wrap" id="credits">
+        <h2>Credits and reuse</h2>
+        <p>
+          <strong>Apartment film and poster.</strong> ReplicaCAD, © Facebook,
+          Inc. and its affiliates. NavWitness moved two existing chair
+          instances, added a fixed camera light and sampled a 360-tick
+          revolution for the six-second edit. Shared for noncommercial academic
+          use.
+          <a
+            href="https://huggingface.co/datasets/ai-habitat/ReplicaCAD_dataset/blob/3e8c7fe5759f64bfcbc3882f9cdf6de97f82a06d/LICENSE.txt"
+            >Original asset notice</a
+          >
+          · <a href="notices/ReplicaCAD.txt">Included notice</a> ·
+          <a href="https://creativecommons.org/licenses/by-nc/4.0/"
+            >CC BY-NC 4.0</a
+          >.
+        </p>
+        <p>
+          <strong>Authored experiments.</strong> Ali Al-Bustami, NavWitness. The
+          procedural chair views, matched cue stills, two programmed route
+          recordings, captions and measured range chart come from the project’s
+          authored floors. The route film places the two original camera streams
+          side by side with command labels rasterized in Nimbus Sans, URW Base
+          35. <a href="Nimbus-Sans.txt">Type credit and source</a>. Separate
+          paper and media rights apply.
+        </p>
+        <p>
+          <a href="papers/NOTICE.md">Paper figure and source notices</a>.
+          <strong>Code and measurements.</strong> Site code © Ali Al-Bustami,
+          Apache License 2.0. The original numerical measurements are available
+          under CC BY 4.0. Inter Tight © 2022 The Inter Project Authors, SIL
+          Open Font License 1.1. <a href="LICENSE-code.txt">Code license</a> ·
+          <a href="https://creativecommons.org/licenses/by/4.0/"
+            >Data license</a
+          >
+          · <a href="measurements.json" download>Page measurements</a> ·
+          <a href="notices/Inter-Tight.txt">Font license</a>.
+        </p>
+      </footer>
+    </main>
+    <p id="load-error" hidden>
+      The interactive measurements could not be loaded. The descriptions and
+      films remain available.
+    </p>
+  </body>
+</html>

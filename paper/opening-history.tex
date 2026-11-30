@@ -1,0 +1,24 @@
+\clearpage
+\section{Which selected wording pairs concealed a different opening?}\label{app:earlier-pairs}
+\paragraph{Earlier selected wording pairs.} Uni-NaVid received one of three English descriptions of the same published route before moving. We compared its actual first moves in pairs, holding the start, heading and two possible goals fixed. The ordinary scores use the full observed drives. Only the physical search for alternative destinations ends at ten or twelve commands.
+\begin{center}\captionof{table}{First moves on 1,050 genuine policy drives. Each row counts wording pairs. The last two columns count different-mass pairs in which both drives succeeded or all nine scores tied.}\label{tab:factual}
+\renewcommand{\arraystretch}{1.15}\setlength{\tabcolsep}{4pt}\begin{tabular}{@{}lrrrrr@{}}\toprule
+Dataset, command limit & Pairs & Different move & Different mass & Both succeed & All nine tie\\\midrule
+R2R, 10 & 822 & 180 & 0 & 0 & 0\\
+English RxR, 10 & 522 & 88 & 6 & 6 & 0\\
+English RxR, 12 & 522 & 88 & 12 & 2 & 0\\\bottomrule
+\end{tabular}\end{center}
+In RxR episodes 3874 and 3876, LEFT kept neither destination within reach at ten commands and RIGHT kept one. Both robots later stopped voluntarily at the instructed goal. SPL distinguished these complete routes (0.375 and 0.973). Of the six ten-command success pairs, five had two policy-issued STOPs. One included an evaluator-issued STOP after repeated rotations. Their complete score vectors all differed. Figure~\ref{fig:matched} establishes the stronger nine-score tie using imposed turns.
+
+\paragraph{Would finer turns preserve the gap?} We kept the genuine first action, 0.25\,m forward step and ten-command limit. Each subsequent $15^\circ$ turn cost the same one command as the original $30^\circ$ turn. The 50-point gap survived in \textbf{2/6} successful pairs, drawn from \textbf{1/3} starting contexts. In the other contexts neither opening could reach either goal in time. We selected the pairs for their original gaps. Two native search methods completed 24 traversals on one CPU thread in 14.566\,s with rendering off. At six other starts, increasing search from 1,501 to 18,001 attempted motors per opening raised runtime from 1.56 to 17.95\,s. Both found routes for 11 of 24 cells. The other 13 remained unknown (Appendix~\ref{app:external}).
+
+
+\paragraph{How common is a large opening gap?} Each original instruction names one goal. We assigned each eligible starting pose a second, disjoint published destination in its building. Table~\ref{tab:prevalence-main} gives both goals equal weight. Counts span definite to possible cases when route distances were unavailable or within 1\,mm of the STOP radius.
+\begin{center}\captionof{table}{Every eligible validation start. Entries give the definite--possible count and percentage with an attainable-goal gap of at least 50 points. Equal goal weights give the same counts at the 20- and 30-point thresholds.}\label{tab:prevalence-main}
+\renewcommand{\arraystretch}{1.1}\setlength{\tabcolsep}{5pt}\begin{tabular}{@{}lrrr@{}}\toprule
+Benchmark & Eligible starts & Ten commands & Twelve commands\\\midrule
+R2R & 386 & 5--21 (1.30--5.44\%) & 7--23 (1.81--5.96\%)\\
+English RxR & 1,223 & 30--122 (2.45--9.98\%) & 26--117 (2.13--9.57\%)\\\bottomrule
+\end{tabular}\end{center}
+\paragraph{Changing the test.} With a 75\% chance of requesting the original goal, no R2R start can have a 50-point gap at ten commands. English RxR still has 19--52 such starts. A turn that loses only the added goal now costs 25 points. These are answers to a constructed two-goal task; the distribution of human requests was unmeasured (Appendix~\ref{app:prior-sensitivity}). One CPU worker searched all 1,609 starts in 74\,min 18\,s (2.77\,s/start). Appendix~\ref{app:travel} tests travel distance on four original drives.
+

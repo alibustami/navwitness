@@ -1,0 +1,18 @@
+\clearpage
+\section{Which destinations remained reachable after a real waypoint?}\label{app:travel}
+AstraNav Action Former issued continuous waypoints. Uni-NaVid issued discrete commands. Both ran the same two R2R-CE instructions in two scanned homes. We measured the first recorded pose after one metre of travel and asked which published destinations remained reachable from there. The ordinary instruction named one goal throughout. We added each other eligible goal in the building during retrospective scoring. The four original drives therefore contribute no new pre-disclosure POL blocks.
+
+For each pair we allowed the larger initial geodesic distance to either goal, less the 3\,m arrival radius (floored at zero), plus a preregistered 2\,m of slack. We subtracted the policy's actual prefix travel from that budget. A witness requires a path on the native navigation mesh to a verified point inside the arrival region. A distance lower bound can exclude a return. Other cells stay unresolved. This idealized cost counts translation and permits cost-free turning. Reaching a mesh point does not establish a later voluntary policy STOP.
+
+\plot{\linewidth}{travel-budgets.pdf}{At one metre the two agents retain different goals under the four budgets on route 1078. At two metres the Action Former has definitely lost the published goal in two budgets; Uni-NaVid can still reach it in all four.}{Each column pairs the original destination with another goal in episode 1078. All four columns for an actor reuse its one genuine trajectory. Colors distinguish a verified path, a distance-based exclusion and an open case. The first native samples beyond one metre were 1.124\,m for Action Former and 1.250\,m for Uni-NaVid.}{fig:travel}
+
+\begin{center}\captionof{table}{Equal-weight goal assignments at the one-metre landmark. For each actor, the count interval includes the verified paths and the remaining possible paths. Published-goal columns count pair-specific budgets, each tied to a different alternative.}\label{tab:travel}
+\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.12}\begin{tabular}{@{}llrrr@{}}\toprule
+Episode & Agent & Published paths & Alternative paths & Total bounds\\\midrule
+265 & Action Former & 41/41 & 35/41 & 76--82 of 82\\
+ & Uni-NaVid & 41/41 & 35/41 & 76--82 of 82\\
+1078 & Action Former & 2/4 & 4/4 & 6--8 of 8\\
+ & Uni-NaVid & 4/4 & 2/4 & 6--8 of 8\\\bottomrule
+\end{tabular}\end{center}
+
+The total intervals agreed for the two policies in both homes. On route 1078 their destination identities differed. At two metres, the two uncertain published-goal returns for Action Former became exclusions. Uni-NaVid still had verified routes to the published goal under all four budgets. These comparisons describe the four available trajectories. No independent model-action assignment or room-level frequency estimate was made.

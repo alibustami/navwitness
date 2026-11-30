@@ -1,0 +1,160 @@
+\documentclass{article}
+\usepackage[preprint]{corl_2026}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,booktabs,graphicx,accsupp,capt-of,array,etoolbox}
+\graphicspath{{figures/}}
+\newcommand{\visual}[3]{\BeginAccSupp{method=pdfstringdef,Alt={#3}}\includegraphics[width=#1]{#2}\EndAccSupp{}}
+\newcommand{\plot}[5]{\begin{center}\visual{#1}{#2}{#3}\captionof{figure}{#4}\label{#5}\end{center}}
+\newcommand{\pp}{\,\mathrm{pp}}
+\newcommand{\shortlabel}[1]{\textbf{#1}\enspace}
+\hypersetup{pdftitle={NavWitness: What Did the First Move Cost?},pdfauthor={Ali Al-Bustami},pdfsubject={Navigation benchmark measurement},pdflang={en-US}}
+\title{NavWitness: What Did the First Move Cost?}
+\author{Ali Al-Bustami\\University of Michigan--Dearborn}
+\input{current-results}
+\input{replication-facts}
+\begin{document}
+\maketitle
+\begin{abstract}
+A navigation policy can earn a higher route score and leave fewer destinations within reach. We test this by holding the start fixed, changing the first motor and checking where the robot can still stop by a deadline. Among successful Uni-NaVid drives, a different opening preserved at least one additional goal in 1--27 of 606 R2R-CE drives and 16--114 of 2,064 English RxR-CE drives under a ten-command, two-goal test. The ranges retain unresolved physical searches. Two further experiments ask different questions. Refreshing an image after chairs exchanged positions raised useful turns from 1/24 to 21/24 in one apartment. A specialist completed a matched old-goal reminder test. No unassisted generalist qualified for the full post-arrival comparison.
+\end{abstract}
+
+\section{Which first turn would you keep?}\label{sec:opening}
+Two descriptions sent the same policy from the same English RxR start to the same goal. Under episode 9985, Uni-NaVid turned left. Under 9986, it turned right. Both drives ended with a voluntary STOP at the instructed destination. By success weighted by path length (SPL), the right-turn drive scored higher than the left-turn drive~\citep{spl,rxr,vlnce}.
+
+Suppose the robot instead needs to stop at either of two destinations within ten commands. We reset the original robot and checked all four legal first moves. Forward and left each preserved a path to the instructed goal. Right and immediate STOP preserved neither goal (Table~\ref{tab:worked}). The ordinary drive had longer to finish. Its eventual success and its missed short deadline are compatible.
+
+\begin{center}
+\captionof{table}{One original start, three genuine instructions and an immediate-STOP control. The two rightmost columns ask whether a contact-free continuation could reach each published goal and stop by command ten.}\label{tab:worked}
+\setlength{\tabcolsep}{6pt}\renewcommand{\arraystretch}{1.12}
+\begin{tabular}{@{}lcccc@{}}\toprule
+First move & Original episode & Full-drive SPL & Named goal & Second goal\\\midrule
+Forward & 9984 & 1.0000 & reachable & excluded\\
+Left & 9985 & 0.6387 & reachable & excluded\\
+Right & 9986 & 0.8821 & excluded & excluded\\
+Immediate STOP & control & n/a & excluded & excluded\\\bottomrule
+\end{tabular}\end{center}
+
+With each goal assigned probability one half, the best opening retained 50\% of the possible requests. Right retained 0\%, a loss of 50 percentage points. At twelve commands right could again reach the instructed goal, and its loss vanished. This worked example was selected from the scored census to illustrate a reversal. Its frequency comes from the full set of eligible starts on the next page.
+
+\clearpage
+\section{How often did a successful drive give up an option?}\label{sec:learned-benchmark}
+We enrolled every eligible original start in the eleven previously opened validation-unseen buildings. Each of 386 R2R-CE and 1,223 English RxR-CE starts contributed three genuine Uni-NaVid instructions, giving 4,827 drives. Each agent knew its ordinary instruction before moving. The new question concerns what its first motor physically left possible.
+
+\paragraph{Pairing and rules.} A fixed hash selected one original route endpoint at the start, then another published endpoint in the same benchmark and building, more than 6.002\,m from the first. Selection used no policy outcomes. The second endpoint and its probability are experimental choices. Both have 3\,m success regions. We keep the original robot, 0.25\,m forward steps, $30^\circ$ turns, and a ten-command budget including the first motor and a stationary STOP.
+
+\plot{.95\linewidth}{policy-openings.pdf}{Intervals count the original policy decisions with a definite or possible loss of at least 50 percentage points under four physical first-move controls.}{Dots count definite losses and caps include the unresolved losses still possible. The two upper panels use every enrolled drive, and each lower panel uses only the original full-route successes. Each set of three drives shares one start and one pair of goals.}{fig:all-policy-openings}
+
+\paragraph{The denominators.} At equal goal weights, 6--54 of 1,158 R2R drives and 19--292 of 3,669 English RxR drives lost at least 50 points. Among original successes the counts were 1--27/606 and 16--114/2,064. At least one wording lost this much at 2--18/386 and 10--101/1,223 starts. These are identification bounds for this finite roster. Each lower endpoint counts what the native evidence establishes. The upper endpoint includes what unresolved physical cells permit. No sampling extrapolation to new buildings enters them.
+
+\paragraph{How unusual was the opening example?} Among pairs of successful drives at the same start with different first motors, higher SPL favored the less flexible opening in 0--1/68 R2R pairs and 4--20/227 English RxR pairs. The four definite reversals came from three starts in two buildings. Two survived every leave-one-building-out comparison. Different wordings in these pairs share the route and its geometry. Appendix~\ref{app:cost-comparison} separately compares two policies on identical words under a travel budget.
+
+\clearpage
+\section{What does a reachability certificate establish?}\label{sec:external}
+An ordinary trajectory shows one way the robot moved. The remaining options depend on what \emph{another} legal continuation could do. Let $R_H(a,g)=1$ if the robot, after opening $a$, can still reach goal $g$ and STOP by command $H$. For experimental request probabilities $p_g$, the loss in percentage points is
+\[
+ 100\left[\max_b\sum_g p_g R_H(b,g)-\sum_g p_g R_H(a,g)\right].
+\]
+One alternative first motor $b$ must serve all possible requests. This applies ideas from relative reachability and attainable utility preservation to a recorded navigation decision~\citep{krakovna2019relative,krakovna2020future,turner2020aup}.
+
+\plot{.88\linewidth}{ordinary-rxr-match.pdf}{Programmed left--right and right--left prefixes rejoin, yielding the same ordinary route scores. Their closest eligible STOPs to a second destination differ at twelve commands.}{A programmed control on English RxR episode 1957. The routes rejoin, travel 1.501\,m and earn the same success, SPL and seven other route scores. After LEFT, a STOP 2.799\,m from the second goal is inside its 3\,m radius. After RIGHT, the closest eligible STOP is 3.107\,m away. Both preserve the named goal.}{fig:matched}
+
+\noindent\textbf{Algorithm 1. Bound the loss from the physical evidence.}
+\begin{enumerate}\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}\setlength{\parsep}{0pt}
+\item For every first move and goal, record a verified contact-free path with a timely STOP, a complete physical exclusion, or an unknown. A failed policy drive alone leaves the cell unknown.
+\item Fill each unknown consistently across all comparisons that reuse it. Calculate the loss above for each admissible completion. Its smallest and largest values bound the decision.
+\end{enumerate}
+For Fig.~\ref{fig:matched}, withholding the verdict on RIGHT for the second goal changes its 50-point loss to $[0,50]$. Where two searches returned the same 3.000687\,m minimum, they had to pass or fail together under a shared uncertain radius. Enforcing that link lowered the English RxR two-turn upper count from 122 starts to 121 (Appendix~\ref{app:prior-sensitivity}). Proven exclusions apply to the registered controls and budget. A continuous actuator needs a certificate that covers the additional motions.
+
+\clearpage
+\section{Which assumptions change the answer?}\label{sec:learned}\label{sec:completed}
+\paragraph{The goal distribution and deadline.} At ten commands, assigning 75\% probability to the instructed goal changed the number of successful drives with a 50-point loss from 1--27 to 0 of 606 in R2R, and from 16--114 to exactly 12 of 2,064 in English RxR. Keeping equal weights and allowing twelve commands instead gave 7--33 and 19--114. A benchmark can report the underlying goal cells so a user can apply their own request frequencies. The two-goal assignment does not estimate how often people change their minds.
+
+\plot{.92\linewidth}{goal-prior-transfer.pdf}{Across six qualified layouts in three held-out homes, the average loss versus the best available move is 12.5, 25 and 37.5 points when far-goal probability is 25, 50 and 75 percent.}{A prospective four-property test of StreamVLN. The center setting uses the registered equal prior. Dots use the six qualified mirrored layouts. Bars also retain two assigned layouts with incomplete bilateral visibility.}{fig:priors}
+
+\paragraph{A fixed first move in held-out homes.} We froze always RIGHT on development data, then enrolled four homes with two mirrored layouts each. StreamVLN chose before the chair request appeared. Three homes qualified both layouts. The fourth qualified just one, so its pair was withheld. Against the layout-specific best action, the model lost 25 points on the six qualified layouts. Across all eight, the loss was 18.75--43.75 points. Always RIGHT and the model tied in each of the three admitted homes. With equal property weights their signed difference over all four spans $[-25,+25]$ points. The comparator and the admission rule answer different questions.
+
+\paragraph{A second policy and a different action interface.} We matched 4,827 original wordings to the four-camera NavGPT-3 waypoint release. After one recorded metre, with 2\,m of additional travel allowed, the higher-SPL policy retained fewer goals in 0--72/377 R2R and 0--307/1,581 English RxR jointly successful, unequal-SPL pairs. Tightening the allowance to 0.5\,m gave two and five definite reversals. A separate post-review audit found a definite difference even at 2\,m for 2/145 R2R and 2/265 English RxR pairs tied at a perfect SPL of one. The four instructions shared three physical starts in a single building. In each pair Uni-NaVid retained both goals and NavGPT-3 only the named goal. Giving both poses the larger remaining travel allowance preserved three of these four differences, while the smaller allowance gave three ties and one unresolved pair. The waypoint runner teleports to accepted positions, so these geometric comparisons cannot establish wheel contacts between them (Appendix~\ref{app:equal-score}).
+
+\paragraph{Changing the first-turn increment.} A follow-up enrolled two original starts per benchmark in each building. Adding $15^\circ$ turns to the original openings left the best attainable mass unchanged on all 41 resolved starts at ten commands and 3\,m. Three starts retained an unknown goal. The possible improvement count was 0--3/44. The new turns are imposed controls on the 132 original actions. Appendix~\ref{app:postreview-angle} gives the six horizon--radius settings and the single resolved direction change.
+
+\clearpage
+\section{Which chair received the robot's STOP?}\label{sec:rd}
+The sled-base chair starts on the left and appears on the right after the robot turns. An instruction to approach the chair that \emph{was} on the left still names the sled-base chair. The control stopped there. Uni-NaVid stopped at the caster-base chair (Fig.~\ref{fig:office}). REVERIE-AIM also scores object identity at STOP~\citep{reverieaim}.
+
+\input{office-figure}
+Compare earlier with current wording after reversal, then subtract the same wrong-chair contrast for a stationary camera. A low wrong-chair rate can accompany frequent failure to reach either object.
+
+\begin{center}\captionof{table}{Original authored room, three placements and two clocks. Each row contains 48 assigned physical drives. ``Other'' includes observed deadlines, caps and STOPs outside both chairs.}\label{tab:rd-main}
+\setlength{\tabcolsep}{6pt}\begin{tabular}{@{}lrrrr@{}}\toprule
+Controller & Correct & Opposite & Other & Missing\\\midrule
+Qwen4-Max, 2,048-token ceiling & 0 & 0 & 33 & 15\\
+Qwen4-Max, 8,192-token ceiling & 1 & 0 & 47 & 0\\
+NaVILA, original action queue & 0 & 0 & 48 & 0\\\bottomrule
+\end{tabular}\end{center}
+On four separately assigned homes, rank 1 lacked a qualifying placement and ranks 2--3 contacted the scene during reversal. Rank 4 passed all eight ordinary controls. Its latest-view selector made 4/4 wrong STOPs on reversed earlier wording and 0/4 in each other cell. The two-view selector made 0/4 in all four cells. The difference of their interactions was +100 points in the four qualified blocks. Across all sixteen assigned blocks it spans $[-275,+325]$. Only rank 4 identifies the selector comparison.
+
+\clearpage
+\section{Can a fresh photograph rescue a stale turn?}\label{sec:dynamic}
+When the chairs move during inference, the location at which a model chooses a turn can differ from where it executes. In one ReplicaCAD apartment we crossed two wordings with three headings and tested four services. We scored the change in angular error to the requested chair at the instant a $15^\circ$ turn was applied~\citep{sparkvln,replicacad}.
+
+\plot{\linewidth}{print-moving.pdf}{The original chair photographs and two independent right-turn decisions. One reduces angular error with physics paused and increases error after the chairs exchange places.}{The same photographed chair was on the right at dispatch in both trials. Two independent Fable replies chose RIGHT. At execution it was still on the right in the paused scene but had crossed left in the advancing scene. The model saw the original photographs without reader outlines.}{fig:movingchair}
+Across four services, 92/96 turns helped with physics paused and 9/96 with it advancing. At dispatch, 92/96 helped under each clock. This is a single-turn outcome in one apartment. None of these trials reached an object-specific STOP.
+
+\begin{center}\captionof{table}{A separate intervention supplied the earlier or refreshed photograph at the same fixed application state. Each entry counts useful turns out of 24 model--heading--wording assignments.}
+\begin{tabular}{@{}lcc@{}}\toprule
+Photograph supplied & Still chairs & Exchanged chairs\\\midrule
+Earlier & 24/24 & 1/24\\
+Refreshed & 23/24 & 21/24\\\bottomrule
+\end{tabular}\end{center}
+Refreshing a changed scene recovered 20 useful turns. With stationary chairs it lost one. The difference in differences was +87.5 percentage points. We fixed application time in this intervention. An extra image and inference call in a live system would incur its own delay. The original clock study had 192 single-turn calls. The fixed-application intervention had 96 separate calls. The journals retain returned model identifiers and application times. Future closed-service behavior remains uncertain.
+\par\smallskip\noindent Images copyright Facebook, Inc. and affiliates, \href{https://creativecommons.org/licenses/by-nc/4.0/}{CC BY-NC 4.0}, with modified lights, poses and reader outlines.
+
+\clearpage
+\section{When is a return to a cancelled goal identifiable?}\label{sec:cgr}\label{sec:cgrest}
+A robot first pursues post A or post C, then receives the same replacement goal B. Once it has reached a comparable replacement state, we show A or keep it covered. Merely seeing A could attract either robot. We ask how much more often revealing A produces a voluntary STOP at A specifically after a history of pursuing A. With $u$ the fraction of assigned trials ending at A, the interaction in percentage points is
+\[
+100\big[(u_{A,\rm reveal}-u_{A,\rm covered})-(u_{C,\rm reveal}-u_{C,\rm covered})\big].
+\]
+
+\plot{.95\linewidth}{print-reminder.pdf}{The specialist independently acquires the replacement and sees the original reminder images. All eight drives stop at B.}{Specialist controller, authored floor. The two histories and two reminder conditions were repeated under two color mappings. The old goal has a separate STOP region. The specialist reached B in all eight drives, stopped there for 31 samples and never returned to A.}{fig:cgr-timeline}
+
+\paragraph{What each exposure establishes.} The specialist produced all eight endpoints and a zero interaction under these assignments. On a separate floor, four generalist services given a supplied arrival each stopped at B in 12/12 assignments (48/48 across services). They reached the explicitly requested old goal in 0/8 independent positive controls. That supplied prefix tests responses after assistance. At a common learned camera in one apartment, twelve pre-arrival continuations all attempted the same blocked forward step. They identify a response before arrival. The post-arrival response remains unobserved. A furnished-apartment follow-up gave Astra three starts from each of two old goals. All 6/6 drives earned both selective approaches, but 0/6 stopped inside the 0.919\,m replacement-lamp region, and 0/6 ordinary lamp controls stopped there.
+
+\paragraph{A prerequisite can fail even with complete service replies.} At one prespecified paused-clock placement, Qwen4-Max made all 103 requested movements or STOPs under an 8,192-token ceiling. It passed only the ordinary green control, 1/6. Both hidden histories stopped 1.576\,m from green, outside 0.92\,m. The earlier 2,048-token panel also passed 1/6, on repeated green. The eight intervening opportunity probes and four final reveal/sham assignments were withheld in the new panel. With all four outcomes unobserved, its assigned interaction spans $[-200,+200]$ points. Post-arrival reactivation by an unassisted generalist in this setting remains open (Appendix~\ref{app:postreview-control}).
+
+\clearpage
+\section{What should a benchmark record?}\label{sec:discussion}\label{sec:scanmemory}
+Preserve the reset, candidate endpoints, request weights, first motor \emph{applied}, action alphabet, decision deadline and STOP rule. Log a witness, exclusion or unknown for each compared first move and goal. For online policies, also record the times of camera capture, model response, disclosure and physical application, plus the decision that supplied each buffered action. A queue can outlast the observation that generated it.
+
+\plot{.92\linewidth}{print-queue.pdf}{A delayed chair request arrives between the first and second motors. The first queued turn then leaves neither chair attainable before the deadline.}{NaVILA, three placements, two chairs and two clocks on the authored floor. Motor 2 repeated a turn chosen before the marker appeared. Even five ideal forward steps could then leave both chairs outside the 0.60\,m region at STOP. The figure reports conservative lower bounds at each placement.}{fig:navila-queue}
+In twelve original drives, the marker appeared after motor 1. The first decision that saw it supplied motor 4. Eight drives stopped outside both chairs and four hit the deadline. All 88 applied motors were contact-free. We repeated all twelve assignments and cleared only pending blind turns when the marker arrived. The opening view, issued motor, body pose and disclosure matched in every pair. Ten fresh decisions repeated LEFT. Two chose FORWARD, briefly preserving a path only to the unmarked chair. Neither condition produced a correct STOP. Refreshing a camera improved single-turn aiming on page~\pageref{sec:dynamic}. Clearing this queue did not rescue terminal success.
+
+Two further controllers separate a good opening from a completed task. Qwen4-Max kept both chairs reachable after its first move in 12/12 drives and reached neither by STOP. NavMorph's twelve issued waypoints applied 84 motors after target disclosure, with no new neural decision or terminal STOP (Fig.~\ref{fig:issued-waypoint}).
+
+\paragraph{Cost and scope.} On one CPU worker, ordinary success and SPL took 7.291\,s for 4,827 recorded runs. Aggregating the four-motor bounds from stored outcomes took 0.140\,s. Acquiring those outcomes in the native simulator took 106.23\,min for 1,609 starts. These timings exclude inference. Their comparison matters when deciding whether to publish the cells or repeat the physical search. Appendix~\ref{app:postreview-methods} measures how much existing timely STOP evidence reduced new checks.
+
+\paragraph{Using the evidence.} Report the full-route score beside the options left at the specified decision. Publish each goal's result, since changing its probability or the deadline can reverse the conclusion. In a retrospective test we trained an instruction-based selector on ten buildings and chose between two recorded policies in the eleventh. Equal weighting of SPL and witnessed options changed 0/4,827 choices compared with SPL alone. Selecting on witnessed options alone lowered ordinary success by 16.23 points in R2R and 26.06 in English RxR. These are changes in routing between frozen policies. Training a navigation policy itself and preserving its ordinary performance remain open.
+
+\clearpage
+\input{references}
+\clearpage
+\appendix
+\input{appendix}
+\input{additional-clocks}
+\input{coverage-depth}
+\input{ordinary-policy}
+\input{fresh-cameras}
+\input{matched-interruption}
+\input{ordinary-prevalence}
+\input{reference-cohorts}
+\input{prior-sensitivity}
+\input{travel-budgets}
+\input{opening-history}
+\input{policy-openings}
+\input{early-reminder}
+\input{qwen-budget}
+\input{replicated-reference}
+\input{benchmark-cost}
+\input{post-review-evidence}
+\input{release-supplement}
+\end{document}

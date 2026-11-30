@@ -1,0 +1,106 @@
+{
+  "project": "NavWitness",
+  "version": "1.0.0",
+  "files": {
+    "CITATION.cff": {
+      "bytes": 441,
+      "sha256": "e6c7e6877074a5d2a03c251a83068f774e6bed7fa05c932f59cfb6fe28c4456d",
+      "source": "NavWitness software or documentation"
+    },
+    "LICENSE": {
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "source": "Apache License 2.0 official legal text"
+    },
+    "NOTICE": {
+      "bytes": 125,
+      "sha256": "4461e85be9741b28309ae646a7fed5881e34e59f5f40637a2ffa320d9a2db39b",
+      "source": "NavWitness software or documentation"
+    },
+    "README.md": {
+      "bytes": 4286,
+      "sha256": "d7dc0f096873d442bfb8aa387a9b821c9026852581e2d3315978329bf89fa8b0",
+      "source": "NavWitness software or documentation"
+    },
+    "SOURCES.md": {
+      "bytes": 5322,
+      "sha256": "7b3f7f91198022132c70a077adc69738d6b8f6543c44ae513ab7f47062b66a91",
+      "source": "NavWitness software or documentation"
+    },
+    "examples/cgr-specialist.json": {
+      "bytes": 2773,
+      "sha256": "12438e38b24842142cd5bfaaa5520a033696a8935b24790947e2544dfc6be56a",
+      "source": "Author's original numerical contribution: CC BY 4.0"
+    },
+    "examples/cgr-withheld.json": {
+      "bytes": 1674,
+      "sha256": "23aaad4c337453f37a2c3a67e51ddfb63c66072f68aeae2acf403d5eec6ba2f8",
+      "source": "Author's original numerical contribution: CC BY 4.0"
+    },
+    "examples/pol-capped.json": {
+      "bytes": 5684,
+      "sha256": "23558af57748f079c87460c0ee1b6eaa6c1e0b02cb54aa9e2842ec21c53fe0c3",
+      "source": "Original measurements: CC BY 4.0 within the Matterport3D academic terms; see SOURCES.md"
+    },
+    "examples/pol-earlier.json": {
+      "bytes": 28463,
+      "sha256": "e67314bb7e49426fec4d4ae1cc6e3474b97195e4a7ac6a5324931e128589911a",
+      "source": "Author's original numerical contribution: CC BY 4.0"
+    },
+    "examples/pol-registered.json": {
+      "bytes": 28480,
+      "sha256": "3353dda6be79399ad4499b01af9de6feb3faf3364f7382432dce49c5b7becff9",
+      "source": "Author's original numerical contribution: CC BY 4.0"
+    },
+    "examples/rd-latest.json": {
+      "bytes": 24453,
+      "sha256": "78901926c2cef9aabc79e8de3ffac79738ec00582c5b578a7041695df32a52a3",
+      "source": "Original measurements: CC BY 4.0 within the Matterport3D academic terms; see SOURCES.md"
+    },
+    "licenses/Apache-2.0.txt": {
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "source": "Apache-2.0 official legal text"
+    },
+    "licenses/CC-BY-4.0.txt": {
+      "bytes": 18657,
+      "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "source": "CC-BY-4.0 official legal text"
+    },
+    "navwitness_metrics/__init__.py": {
+      "bytes": 90,
+      "sha256": "14dae33695992b4a22bf1bbab88d3e28f176ab4e3d0dcc66c5d6e456f149dd28",
+      "source": "NavWitness software or documentation"
+    },
+    "navwitness_metrics/evaluate.py": {
+      "bytes": 17453,
+      "sha256": "f6fbaa097d556c7cd2463cb60c34b639b76da6094b84dc88ae6446494cc7e4d1",
+      "source": "NavWitness software or documentation"
+    },
+    "navwitness_metrics/goals.py": {
+      "bytes": 7987,
+      "sha256": "6d4a418b5bd8c3e4fe1b2980ce8df5e87221ef8af382612fcc09d72063d6d796",
+      "source": "NavWitness software or documentation"
+    },
+    "navwitness_metrics/inverse_turns.py": {
+      "bytes": 7462,
+      "sha256": "e95ad94f457eb05ed2a09f036c6e87e7fd0141a673d47b2573e0a56c89345451",
+      "source": "NavWitness software or documentation"
+    },
+    "navwitness_metrics/rollouts.py": {
+      "bytes": 3717,
+      "sha256": "d73ed12311401b793bf2ff510192c829009294784257d50511603e0f00ece573",
+      "source": "NavWitness software or documentation"
+    },
+    "pyproject.toml": {
+      "bytes": 1130,
+      "sha256": "89b9d3681b0d46a5f69f8b29756f19e837cd49004814ed419db0e5ec3911b235",
+      "source": "NavWitness software or documentation"
+    },
+    "verify_examples.py": {
+      "bytes": 2470,
+      "sha256": "efb16601e8df96ee21f303356ef07ebe3b70cda2fb13ea19fabd89c3b2acdad0",
+      "source": "NavWitness software or documentation"
+    }
+  }
+}
