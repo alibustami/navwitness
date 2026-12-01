@@ -1,0 +1,12 @@
+\documentclass{article}\usepackage[T1]{fontenc}\renewcommand{\rmdefault}{ptm}
+\usepackage[paperwidth=250bp,paperheight=114bp,margin=0bp]{geometry}
+\usepackage{graphicx,tikz}\pagestyle{empty}
+\begin{document}\noindent\begin{tikzpicture}[x=1bp,y=1bp,inner sep=0pt,outer sep=0pt,font=\fontsize{8bp}{10bp}\selectfont]
+\path[use as bounding box](0,0)rectangle(249,113);
+\node[anchor=west,font=\bfseries] at (1,106){At model input};
+\node[anchor=west,font=\bfseries] at (128,106){At motor application};
+\node[anchor=north west] at (1,98){\includegraphics[width=120bp]{replica-dispatch.png}};
+\node[anchor=north west] at (128,98){\includegraphics[width=120bp]{replica-application.png}};
+\node[anchor=west] at (1,7){Target 19.3 degrees left};
+\node[anchor=west] at (128,7){Target 19.3 degrees right};
+\end{tikzpicture}\end{document}

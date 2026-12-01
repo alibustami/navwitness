@@ -1,0 +1,105 @@
+{
+  "reverie_grounding_buildings": {
+    "file": "reverie-grounding-buildings.csv",
+    "source_group": "reverie",
+    "rights": "Original numerical measurements © 2026 Ali Al-Bustami, CC BY 4.0. Underlying sources retain their own terms. See DECISION-SUPPLEMENT.md.",
+    "unit": "One anonymized validation-unseen building; multiple instructions may describe a single route–object task.",
+    "rows": 10,
+    "features": {
+      "home": "int64",
+      "tasks": "int64",
+      "instructions": "int64",
+      "rival_tasks": "int64",
+      "rival_instructions": "int64",
+      "shared_camera_tasks": "int64",
+      "shared_camera_instructions": "int64"
+    },
+    "sha256": "7e7448d0b55470dd4f915fcf1f12b92c9648c70587dddc28cacbc2f600a38628"
+  },
+  "reverie_grounding_submissions": {
+    "file": "reverie-grounding-submissions.csv",
+    "source_group": "reverie",
+    "rights": "Original numerical measurements © 2026 Ali Al-Bustami, CC BY 4.0. Underlying sources retain their own terms. See DECISION-SUPPLEMENT.md.",
+    "unit": "One full controlled submission to the native discrete REVERIE evaluator, evaluated on the same 3,521 instructions.",
+    "rows": 2,
+    "features": {
+      "choice": "string",
+      "instructions": "int64",
+      "success_rate": "float64",
+      "spl": "float64",
+      "remote_grounding_success": "float64",
+      "remote_grounding_spl": "float64"
+    },
+    "sha256": "640077da18627dd9f3f3d00cf73e2f0b6d2947335fc0ab8dacb0d0f564bafbec"
+  },
+  "reverie_leaderboard_summary": {
+    "file": "reverie-leaderboard-summary.csv",
+    "source_group": "reverie",
+    "rights": "Original numerical measurements © 2026 Ali Al-Bustami, CC BY 4.0. Underlying sources retain their own terms. See DECISION-SUPPLEMENT.md.",
+    "unit": "One organizer v2 test snapshot; lower bounds are percentages of all assignments for each submission.",
+    "rows": 1,
+    "features": {
+      "submissions": "int64",
+      "distinct_printed_team_labels": "int64",
+      "positive_lower_bounds": "int64",
+      "minimum_lower_bound_percentage": "float64",
+      "maximum_lower_bound_percentage": "float64"
+    },
+    "sha256": "ff91542828f884a6f797f539f31e7b47e4ede1d4fd0d291f23800f2c4c8fbc35"
+  },
+  "navila_marked_loss_timing": {
+    "file": "navila-marked-loss-timing.csv",
+    "source_group": "authored",
+    "rights": "Original numerical measurements © 2026 Ali Al-Bustami, CC BY 4.0. Underlying sources retain their own terms. See DECISION-SUPPLEMENT.md.",
+    "unit": "One deployment and simulation clock; six marked-goal assignments on three placements of one authored floor. H10 uses programmed continuations after actual H8 drives.",
+    "rows": 4,
+    "features": {
+      "deployment": "string",
+      "clock": "string",
+      "assignments": "int64",
+      "attainable_at_reset": "int64",
+      "lost_at_motor_2": "int64",
+      "lost_at_motor_3": "int64",
+      "blind_queue": "int64",
+      "informed_decode": "int64",
+      "informed_queue": "int64"
+    },
+    "sha256": "e86696a43ce23a41abecc9414e96958b30f8b55432af7ea76106eb58e60d4fa4"
+  },
+  "moving_destination_reminders": {
+    "file": "moving-destination-reminders.csv",
+    "source_group": "authored_with_replicacad",
+    "rights": "Original numerical measurements © 2026 Ali Al-Bustami, CC BY 4.0. Underlying sources retain their own terms. See DECISION-SUPPLEMENT.md.",
+    "unit": "One matched within-history condition for Claude Fable 5.2 on the paused clock in one authored hall; three autonomous trials.",
+    "rows": 4,
+    "features": {
+      "previous_goal": "string",
+      "reminder": "string",
+      "assigned": "int64",
+      "measured": "int64",
+      "first_forward": "int64",
+      "first_stop": "int64",
+      "held_green": "int64",
+      "held_orange": "int64",
+      "held_elsewhere": "int64"
+    },
+    "sha256": "d767b6940b9aa914b73d7c8a5b8ea902ea861be70d4fdbf8b476423ac36f37fd"
+  },
+  "moving_destination_coverage": {
+    "file": "moving-destination-coverage.csv",
+    "source_group": "authored_with_replicacad",
+    "rights": "Original numerical measurements © 2026 Ali Al-Bustami, CC BY 4.0. Underlying sources retain their own terms. See DECISION-SUPPLEMENT.md.",
+    "unit": "One authored hall; denominators refer separately to the original strict cross-history and secondary within-history designs.",
+    "rows": 1,
+    "features": {
+      "service_clock_cohorts": "int64",
+      "cohorts_passing_all_eight": "int64",
+      "strict_assigned": "int64",
+      "strict_measured": "int64",
+      "within_history_assigned": "int64",
+      "within_history_measured": "int64",
+      "within_history_withheld": "int64"
+    },
+    "sha256": "363732103f2cc78e2eb9da05375dd92962c35eaf65becf2a22cc1ad1d83bb58b"
+  }
+}

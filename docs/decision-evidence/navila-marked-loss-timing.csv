@@ -1,0 +1,5 @@
+deployment,clock,assignments,attainable_at_reset,lost_at_motor_2,lost_at_motor_3,blind_queue,informed_decode,informed_queue
+fifo,advancing,6,6,3,3,6,0,0
+fifo,paused,6,6,3,3,6,0,0
+interrupt,advancing,6,6,3,3,0,3,3
+interrupt,paused,6,6,3,3,0,3,3

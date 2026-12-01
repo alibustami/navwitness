@@ -12,3 +12,5 @@ jobs:
           persist-credentials: false
       - name: Replay scorers, numerical results and figure checks
         run: python3 -ISB reproduce.py
+      - name: Recompute decision evidence supplement
+        run: python3 -IB decision-supplement/verify_decision.py

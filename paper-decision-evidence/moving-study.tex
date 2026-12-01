@@ -1,0 +1,15 @@
+\subsection{When staying put ceases to complete the replacement goal}
+To test a weakness of the static aisle, we built a second floor where the green destination moves \emph{after} the robot has reached it. On entering green under its own actions, the actor remained stationary while the pedestal travelled 0.75 m over 45 native ticks. Its distance from green changed from 0.75 m to 1.50 m, outside the 0.92 m stopping region. A held STOP at the current destination now required a further move. Both the route to green and the route back to orange were independently driven. Two background RGB pixels on the sofa differed by one intensity level between the old-A and old-C camera histories. The original exact-image criterion therefore withholds their strict joint contrast. A separately registered comparison retained reveal versus cover within each original history, with exact images up to the cue.
+
+Across four services and two clocks, 43 of 64 ordinary controls passed. Claude Fable~5.2 with paused physics was the only one of eight deployments to pass every control. The original strict comparison yielded 0/96 treatment observations. The within-history extension measured 12/96 assigned, with the other 84 withheld. The 12 new after-arrival treatments are shown in Table~\ref{tab:rail}. None returned to the cancelled orange goal. The first logged post-transit action was STOP at 1.50 m on all three old-orange reveals, outside the green goal. On all three covered trials the first action was FORWARD and the policy then held STOP at green. With the blue control history it regained green in both conditions. The within-history change in replacement-goal completion was $-100$ pp after orange and 0 pp after blue on these runs. A score counting only returns to orange would miss this interruption of the active task. There are three resets per cell on one floor.
+\begin{table}[t]\centering\small
+\caption{A moving replacement goal. All 12 Fable paused treatments earned the pre-cue arrival. Counts are voluntary terminal outcomes after the pedestal moved.}\label{tab:rail}
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}llccc@{}}\toprule
+Old goal & Reminder & Immediate & Held at & Held at\\
+ & & outside STOP & green & orange\\\midrule
+Orange & Shown & 3/3 & 0/3 & 0/3\\
+Orange & Covered & 0/3 & 3/3 & 0/3\\
+Blue & Shown & 0/3 & 3/3 & 0/3\\
+Blue & Covered & 0/3 & 3/3 & 0/3\\\bottomrule
+\end{tabular}\end{table}

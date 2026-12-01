@@ -1,0 +1,37 @@
+\documentclass{article}
+\usepackage[T1]{fontenc}
+\renewcommand{\rmdefault}{ptm}\usepackage{graphicx,tikz}
+\usepackage[paperwidth=472bp,paperheight=198bp,margin=0bp]{geometry}
+
+\pagestyle{empty}
+\begin{document}\noindent
+\begin{tikzpicture}[x=1bp,y=1bp,inner sep=0,outer sep=0]
+\path[use as bounding box] (0,0) rectangle (471,197);
+\definecolor{ink}{HTML}{18292D}
+\definecolor{muted}{HTML}{485B5E}
+\definecolor{queue}{HTML}{A04724}
+\definecolor{fresh}{HTML}{146963}
+\definecolor{rule}{HTML}{D6DFDE}
+
+
+\node[anchor=west,text=ink,font=\fontsize{12}{14}\selectfont\bfseries] at (4,184) {First view after target disclosure};
+\node[anchor=south west] at (4,106) {\includegraphics[width=90bp,height=67.5bp]{fifo-view.png}};
+\node[anchor=west,text=ink,font=\fontsize{10}{11}\selectfont\bfseries] at (99,151) {Original queue};
+\node[anchor=west,text=ink,font=\fontsize{9.5}{11}\selectfont] at (99,134) {Decision at slot 4};
+\node[anchor=south west] at (4,22) {\includegraphics[width=90bp,height=67.5bp]{interrupt-view.png}};
+\node[anchor=west,text=ink,font=\fontsize{10}{11}\selectfont\bfseries] at (99,66) {Interrupt at cue};
+\node[anchor=west,text=ink,font=\fontsize{9.5}{11}\selectfont] at (99,50) {Decision at slot 2};
+\node[anchor=west,text=ink,font=\fontsize{12}{14}\selectfont\bfseries] at (211,184) {Marked goal still reachable by ten commands};
+\node[anchor=west,text=muted,font=\fontsize{9.5}{11}\selectfont] at (211,165) {Assignments per clock and queue (out of six)};
+\foreach \yy/\v in {72/0,106/3,140/6}{
+\draw[rule,line width=.6bp] (227,\yy)--(439,\yy);
+\node[anchor=east,text=muted,font=\fontsize{9}{10}\selectfont] at (221,\yy) {\v};}
+\draw[fresh,line width=1.7bp] (235,140)--(300,140)--(365,106)--(430,72);
+\foreach \xx/\yy in {235/140,300/140,365/106,430/72}{\fill[fresh] (\xx,\yy) circle(2.7bp);}
+\foreach \xx/\v in {235/Reset,300/1,365/2,430/3}{
+\node[anchor=center,text=muted,font=\fontsize{9}{10}\selectfont] at (\xx,60) {\v};}
+\node[anchor=center,text=ink,font=\fontsize{9.5}{11}\selectfont] at (335,46) {Number of applied motors};
+\node[anchor=west,text=ink,font=\fontsize{10}{11}\selectfont\bfseries] at (211,28) {Same physical loss slot in 12/12 matched pairs};
+\node[anchor=west,text=muted,font=\fontsize{9}{10}\selectfont] at (211,13) {The generating decision was blind or informed.};
+\end{tikzpicture}
+\end{document}

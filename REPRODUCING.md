@@ -34,3 +34,7 @@ The measurement notes reconstruct how the second goal was selected at all 1,609 
 ## Reuse
 
 Ali Al-Bustami's code is Apache 2.0 and his original numerical measurements are CC BY 4.0. Scanned-building derivatives, apartment imagery, papers, fonts and reconstructions have source-specific terms. Consult the row groups and media credits for the files you use. [Dataset and code sources](SOURCES.md) · [Manuscript and figure notice](paper/NOTICE.md) · [Website credits](https://alibustami.github.io/navwitness/#credits)
+
+## Decision evidence supplement
+
+Run `python3 -IB decision-supplement/verify_decision.py` for the new six tables. For the source-derived article, see [the build and source licenses](paper-decision-evidence/README.md).

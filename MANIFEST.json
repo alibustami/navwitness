@@ -1,6 +1,6 @@
 {
   "project": "NavWitness",
-  "version": "1.1.0",
+  "version": "1.2.0-candidate",
   "files": {
     "CITATION.cff": {
       "bytes": 486,
@@ -18,13 +18,13 @@
       "source": "NavWitness software or documentation"
     },
     "README.md": {
-      "bytes": 6525,
-      "sha256": "14f75d98202a1af5ff56ea33eaed807a429b34761f8a987bebe0b36228d6ebea",
+      "bytes": 7159,
+      "sha256": "d60ad803f907c91e0297dd906c02922ecba2787356ec04c13443efddc0449337",
       "source": "NavWitness software or documentation"
     },
     "SOURCES.md": {
-      "bytes": 5500,
-      "sha256": "ea5619d68508186e830354fd6432279c344ccadb1681a2011f13e265897304d1",
+      "bytes": 6052,
+      "sha256": "17a7d62579a2ae2a02af7a47d471b906fb6fb25506b829c05aec5906335ea128",
       "source": "NavWitness software or documentation"
     },
     "examples/cgr-specialist.json": {
@@ -141,6 +141,251 @@
       "source": "Worked benchmark evidence, see RESEARCH-NOTICE.md",
       "bytes": 3134,
       "sha256": "258275318163e51ccbf749ecc6d4d115e16d22657b9313505efe9b78c42ff08f"
+    },
+    "decision-supplement/README.md": {
+      "source": "NavWitness supplementary documentation, analysis, or bundled material with item-specific attribution.",
+      "bytes": 8477,
+      "sha256": "988dfa23ded394b06412822405f9eb28556942acab28775f1b92a4f7fb353c9e"
+    },
+    "decision-supplement/moving-destination-coverage.csv": {
+      "source": "Original numerical projections, CC BY 4.0 under source-specific terms.",
+      "bytes": 170,
+      "sha256": "363732103f2cc78e2eb9da05375dd92962c35eaf65becf2a22cc1ad1d83bb58b"
+    },
+    "decision-supplement/moving-destination-reminders.csv": {
+      "source": "Original numerical projections, CC BY 4.0 under source-specific terms.",
+      "bytes": 212,
+      "sha256": "d767b6940b9aa914b73d7c8a5b8ea902ea861be70d4fdbf8b476423ac36f37fd"
+    },
+    "decision-supplement/navila-marked-loss-timing.csv": {
+      "source": "Original numerical projections, CC BY 4.0 under source-specific terms.",
+      "bytes": 244,
+      "sha256": "e86696a43ce23a41abecc9414e96958b30f8b55432af7ea76106eb58e60d4fa4"
+    },
+    "decision-supplement/reverie-grounding-buildings.csv": {
+      "source": "Original numerical projections, CC BY 4.0 under source-specific terms.",
+      "bytes": 327,
+      "sha256": "7e7448d0b55470dd4f915fcf1f12b92c9648c70587dddc28cacbc2f600a38628"
+    },
+    "decision-supplement/reverie-grounding-submissions.csv": {
+      "source": "Original numerical projections, CC BY 4.0 under source-specific terms.",
+      "bytes": 213,
+      "sha256": "640077da18627dd9f3f3d00cf73e2f0b6d2947335fc0ab8dacb0d0f564bafbec"
+    },
+    "decision-supplement/reverie-leaderboard-summary.csv": {
+      "source": "Original numerical projections, CC BY 4.0 under source-specific terms.",
+      "bytes": 150,
+      "sha256": "ff91542828f884a6f797f539f31e7b47e4ede1d4fd0d291f23800f2c4c8fbc35"
+    },
+    "decision-supplement/tables.json": {
+      "source": "NavWitness supplementary documentation, analysis, or bundled material with item-specific attribution.",
+      "bytes": 4709,
+      "sha256": "6f22307d10707acb7eba1908647f2a0564419ba25764382bf0692ed92432d02d"
+    },
+    "decision-supplement/verify_decision.py": {
+      "source": "Original project software, Apache-2.0.",
+      "bytes": 3908,
+      "sha256": "7a62686ae0e43e7f3ba721cd854b75a0c91b90ff0812cb7249e17a36d07e5aa0"
+    },
+    "docs/decision-evidence/arrival-shown.png": {
+      "source": "Native frame with ReplicaCAD furnishings. Facebook, Inc. and affiliates. CC BY-NC 4.0.",
+      "bytes": 15618,
+      "sha256": "6135a5ef1564a5d30cfed3363a5ee4e4d154bba1b43e6679d6008862cdc1e45c"
+    },
+    "docs/decision-evidence/hold-covered.png": {
+      "source": "Native frame with ReplicaCAD furnishings. Facebook, Inc. and affiliates. CC BY-NC 4.0.",
+      "bytes": 10604,
+      "sha256": "38f1925f917a50e119cf686886f0e58703eaecf76afe7a9726d754a75f41f91c"
+    },
+    "docs/decision-evidence/hold-shown.png": {
+      "source": "Native frame with ReplicaCAD furnishings. Facebook, Inc. and affiliates. CC BY-NC 4.0.",
+      "bytes": 15683,
+      "sha256": "51ebbf99b1bf0e2591689a6fe585bc9eedcd403a5ae19f8d3bc04885a9495164"
+    },
+    "docs/decision-evidence/index.html": {
+      "source": "NavWitness supplementary documentation, analysis, or bundled material with item-specific attribution.",
+      "bytes": 6183,
+      "sha256": "9ff66464f8ee19475cf7cb671ef6a37a9e2a46e21e3c14b12f629e468560fbf5"
+    },
+    "docs/decision-evidence/move-covered.png": {
+      "source": "Native frame with ReplicaCAD furnishings. Facebook, Inc. and affiliates. CC BY-NC 4.0.",
+      "bytes": 15727,
+      "sha256": "740816473fee7f3049b3e5ba542bd0d05fc12b73fe1912f598682d9b85d513e9"
+    },
+    "docs/decision-evidence/move-shown.png": {
+      "source": "Native frame with ReplicaCAD furnishings. Facebook, Inc. and affiliates. CC BY-NC 4.0.",
+      "bytes": 15706,
+      "sha256": "b865260ff3207a17957bee7109b2e6b4ac45aee40c848a070162ebcd96b879c2"
+    },
+    "docs/decision-evidence/moving-destination-coverage.csv": {
+      "source": "Original numerical projections, CC BY 4.0 under source-specific terms.",
+      "bytes": 170,
+      "sha256": "363732103f2cc78e2eb9da05375dd92962c35eaf65becf2a22cc1ad1d83bb58b"
+    },
+    "docs/decision-evidence/moving-destination-reminders.csv": {
+      "source": "Original numerical projections, CC BY 4.0 under source-specific terms.",
+      "bytes": 212,
+      "sha256": "d767b6940b9aa914b73d7c8a5b8ea902ea861be70d4fdbf8b476423ac36f37fd"
+    },
+    "docs/decision-evidence/navila-marked-loss-timing.csv": {
+      "source": "Original numerical projections, CC BY 4.0 under source-specific terms.",
+      "bytes": 244,
+      "sha256": "e86696a43ce23a41abecc9414e96958b30f8b55432af7ea76106eb58e60d4fa4"
+    },
+    "docs/decision-evidence/reader.js": {
+      "source": "Original project software, Apache-2.0.",
+      "bytes": 2619,
+      "sha256": "46e760079104541ae3fcd7ddc388a24809b1fe4348933a3adc20c7fcefa21952"
+    },
+    "docs/decision-evidence/reverie-grounding-buildings.csv": {
+      "source": "Original numerical projections, CC BY 4.0 under source-specific terms.",
+      "bytes": 327,
+      "sha256": "7e7448d0b55470dd4f915fcf1f12b92c9648c70587dddc28cacbc2f600a38628"
+    },
+    "docs/decision-evidence/reverie-grounding-submissions.csv": {
+      "source": "Original numerical projections, CC BY 4.0 under source-specific terms.",
+      "bytes": 213,
+      "sha256": "640077da18627dd9f3f3d00cf73e2f0b6d2947335fc0ab8dacb0d0f564bafbec"
+    },
+    "docs/decision-evidence/reverie-leaderboard-summary.csv": {
+      "source": "Original numerical projections, CC BY 4.0 under source-specific terms.",
+      "bytes": 150,
+      "sha256": "ff91542828f884a6f797f539f31e7b47e4ede1d4fd0d291f23800f2c4c8fbc35"
+    },
+    "docs/decision-evidence/supplement.css": {
+      "source": "Original project software, Apache-2.0.",
+      "bytes": 1714,
+      "sha256": "85c4eb62d690fe58daf383867f8c4b146455d12ee69f7efe62e2be9f130a70ff"
+    },
+    "docs/papers/DECISION-REVIEW.md": {
+      "source": "NavWitness supplementary documentation, analysis, or bundled material with item-specific attribution.",
+      "bytes": 1226,
+      "sha256": "e86dd98ab66396e30fc251157f8e30335e975b0ad8465f1f6c0c6da99cad9099"
+    },
+    "docs/papers/navwitness-decision-evidence.pdf": {
+      "source": "Source-derived IEEE manuscript. Image and numerical source-specific terms in paper-decision-evidence/RIGHTS.md.",
+      "bytes": 242800,
+      "sha256": "ff16ec2caeb23a46820e96699ff1d486b758504b562b76eeec7b023ef8f23556"
+    },
+    "docs/papers/navwitness-decision-paper-and-terms.zip": {
+      "source": "Source-derived IEEE manuscript. Image and numerical source-specific terms in paper-decision-evidence/RIGHTS.md.",
+      "bytes": 238130,
+      "sha256": "79fe8cb87d5351a805c3e1aa3ba41e0f0ef1357fdc144bb077522caeb6e27c48"
+    },
+    "paper-decision-evidence/README.md": {
+      "source": "Source-derived IEEE manuscript. Image and numerical source-specific terms in paper-decision-evidence/RIGHTS.md.",
+      "bytes": 1108,
+      "sha256": "39ba79d9b2275216fbdfffa707ec8fb23acfe9f410ca92b28fcb90ef3877ae89"
+    },
+    "paper-decision-evidence/RIGHTS.md": {
+      "source": "Source-derived IEEE manuscript. Image and numerical source-specific terms in paper-decision-evidence/RIGHTS.md.",
+      "bytes": 1748,
+      "sha256": "cc0d005bc2fec1bde8b33442b61c2170eaae32c6f592058627c249ed4bd34e7b"
+    },
+    "paper-decision-evidence/build.py": {
+      "source": "Source-derived IEEE manuscript. Image and numerical source-specific terms in paper-decision-evidence/RIGHTS.md.",
+      "bytes": 2318,
+      "sha256": "33a5973d1673645f9693c9802120b42ed6d865ebdd74082c624f0794ac3f5b36"
+    },
+    "paper-decision-evidence/figure-source/REPLICACAD-LICENSE.txt": {
+      "source": "Source-derived IEEE manuscript. Image and numerical source-specific terms in paper-decision-evidence/RIGHTS.md.",
+      "bytes": 1417,
+      "sha256": "e97cf3dd3a2f603776d33eb778067afa71fdf58493ae6faca3ca5def094d0593"
+    },
+    "paper-decision-evidence/figure-source/aisle-reveal.png": {
+      "source": "Source-derived IEEE manuscript. Image and numerical source-specific terms in paper-decision-evidence/RIGHTS.md.",
+      "bytes": 2190,
+      "sha256": "9b8933e0d7f2eda6fd2405d038ba726e13db6028bc77310a7474ebc388c8005c"
+    },
+    "paper-decision-evidence/figure-source/aisle-sham.png": {
+      "source": "Source-derived IEEE manuscript. Image and numerical source-specific terms in paper-decision-evidence/RIGHTS.md.",
+      "bytes": 2163,
+      "sha256": "c64073bc5d6d9df215bd5c19c2d213abe8f97e033ee9af2919f4bb11d13d5f2f"
+    },
+    "paper-decision-evidence/figure-source/aisle.tex": {
+      "source": "Source-derived IEEE manuscript. Image and numerical source-specific terms in paper-decision-evidence/RIGHTS.md.",
+      "bytes": 786,
+      "sha256": "8f6c1c91a05aa839bb48540d1e2f1cb39ff2f445096d15953fdfc0b8c111b96a"
+    },
+    "paper-decision-evidence/figure-source/building-risk.tex": {
+      "source": "Source-derived IEEE manuscript. Image and numerical source-specific terms in paper-decision-evidence/RIGHTS.md.",
+      "bytes": 6150,
+      "sha256": "fbd89aa5534cace9c9f9def56933aa30ce13ef523b373fca652fe6af9d77225e"
+    },
+    "paper-decision-evidence/figure-source/control.tex": {
+      "source": "Source-derived IEEE manuscript. Image and numerical source-specific terms in paper-decision-evidence/RIGHTS.md.",
+      "bytes": 3379,
+      "sha256": "c8e1d10e73ec63732d12c2bdb7cbaeaa4a58569bc3dde52eb528a7defc6f314c"
+    },
+    "paper-decision-evidence/figure-source/fifo-view.png": {
+      "source": "Source-derived IEEE manuscript. Image and numerical source-specific terms in paper-decision-evidence/RIGHTS.md.",
+      "bytes": 5868,
+      "sha256": "acd982af9f34f4d0cb9fd0fd9fcf7ed301ebff9ddb97390ff26f54e2e7af74c1"
+    },
+    "paper-decision-evidence/figure-source/interrupt-view.png": {
+      "source": "Source-derived IEEE manuscript. Image and numerical source-specific terms in paper-decision-evidence/RIGHTS.md.",
+      "bytes": 5646,
+      "sha256": "17aab7ac44e81e186c5209c3df44c5fc2fe2a513c33c12c3f0b08014c3930fa7"
+    },
+    "paper-decision-evidence/figure-source/moving-chair.tex": {
+      "source": "Source-derived IEEE manuscript. Image and numerical source-specific terms in paper-decision-evidence/RIGHTS.md.",
+      "bytes": 825,
+      "sha256": "6a3b84895eaf1378c684ecec7bd5e86d51f99a5fb19bcf16328956fbc6f2f42f"
+    },
+    "paper-decision-evidence/figure-source/queue-timeline.tex": {
+      "source": "Source-derived IEEE manuscript. Image and numerical source-specific terms in paper-decision-evidence/RIGHTS.md.",
+      "bytes": 2338,
+      "sha256": "f3265f5535653f4040c2c2e0808170d33a0ae017ff703c85abe2ab21d714bea7"
+    },
+    "paper-decision-evidence/figure-source/replica-application.png": {
+      "source": "ReplicaCAD camera panels with instance outlines, CC BY-NC 4.0. See RIGHTS.md.",
+      "bytes": 56073,
+      "sha256": "073d388e427f2e43553be7c577eea5cd47e3ead0c3037f2bbe578afa9879b17d"
+    },
+    "paper-decision-evidence/figure-source/replica-dispatch.png": {
+      "source": "ReplicaCAD camera panels with instance outlines, CC BY-NC 4.0. See RIGHTS.md.",
+      "bytes": 57774,
+      "sha256": "bd58d6f36315bb7d90fe1d47df4238dd6ae27dd38713b05cedce0eaa91c3b9b2"
+    },
+    "paper-decision-evidence/figures/aisle.pdf": {
+      "source": "Source-derived IEEE manuscript. Image and numerical source-specific terms in paper-decision-evidence/RIGHTS.md.",
+      "bytes": 7133,
+      "sha256": "f32082ad99f0ad9454d2da177afcfffad8a8a66cbc00cc2340d346be6ec76d25"
+    },
+    "paper-decision-evidence/figures/building-risk.pdf": {
+      "source": "Source-derived IEEE manuscript. Image and numerical source-specific terms in paper-decision-evidence/RIGHTS.md.",
+      "bytes": 13739,
+      "sha256": "d839b3adafbd58bba6eb5dda62831482d22eaabce717fc5452a113adf065e294"
+    },
+    "paper-decision-evidence/figures/control.pdf": {
+      "source": "Source-derived IEEE manuscript. Image and numerical source-specific terms in paper-decision-evidence/RIGHTS.md.",
+      "bytes": 11097,
+      "sha256": "5c97f433b566eddbe68a0ca6b7713993f336bf03ecd253e6b56a3e73d85302d7"
+    },
+    "paper-decision-evidence/figures/moving-chair.pdf": {
+      "source": "ReplicaCAD camera panels with instance outlines, CC BY-NC 4.0. See RIGHTS.md.",
+      "bytes": 121211,
+      "sha256": "9872a81f1a4ffc9ef66e9d25c585d593bf5c8c48a34caf44ff6d87ccfd0e4a2c"
+    },
+    "paper-decision-evidence/figures/queue-timeline.pdf": {
+      "source": "Source-derived IEEE manuscript. Image and numerical source-specific terms in paper-decision-evidence/RIGHTS.md.",
+      "bytes": 14599,
+      "sha256": "3848b9abe25c03475858488f21ec829aef065244877d2ef5dfd90431c247ccd9"
+    },
+    "paper-decision-evidence/main.tex": {
+      "source": "Source-derived IEEE manuscript. Image and numerical source-specific terms in paper-decision-evidence/RIGHTS.md.",
+      "bytes": 28477,
+      "sha256": "bfc57e38a4f793770c8f37fbab3e29ece3fe1258ef9f88e851217b1cafed9bfd"
+    },
+    "paper-decision-evidence/moving-study.tex": {
+      "source": "Source-derived IEEE manuscript. Image and numerical source-specific terms in paper-decision-evidence/RIGHTS.md.",
+      "bytes": 2420,
+      "sha256": "cdffc69d7188d9e1210cfdd46339e7b59dbfcf9a273896cccee6c0bdf7afaec7"
+    },
+    "paper-decision-evidence/references.tex": {
+      "source": "Source-derived IEEE manuscript. Image and numerical source-specific terms in paper-decision-evidence/RIGHTS.md.",
+      "bytes": 3918,
+      "sha256": "619ab2183238558c08c1c76dd2196a3477d9ceecb09f39650dd5df4e21acfc65"
     }
   }
 }

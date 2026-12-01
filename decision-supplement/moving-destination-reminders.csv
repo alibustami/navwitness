@@ -1,0 +1,5 @@
+previous_goal,reminder,assigned,measured,first_forward,first_stop,held_green,held_orange,held_elsewhere
+orange,shown,3,3,0,3,0,0,3
+orange,covered,3,3,3,0,3,0,0
+blue,shown,3,3,3,0,3,0,0
+blue,covered,3,3,3,0,3,0,0

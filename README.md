@@ -4,6 +4,10 @@ Two navigation systems can both succeed with a perfect SPL and still leave diffe
 
 Ali Al-Bustami developed NavWitness at the University of Michigan–Dearborn. Prof. Jaerock Kwon served as his thesis advisor.
 
+## Decision evidence supplement
+
+The [seven-page IEEE reading copy](docs/papers/navwitness-decision-evidence.pdf) covers three proposed navigation measurements, with a new [matched moving-destination reader](docs/decision-evidence/index.html). The [six aggregate tables, source credits and offline check](decision-supplement/README.md) document an official REVERIE score control, NaVILA's marked-goal loss times and 12 earned moving-destination trials. The [editable paper and figure notices](paper-decision-evidence/README.md) accompany this edition. The linked eleven-page v1.1 edition and its reviews remain separately available.
+
 ## Research edition v1.1
 
 The [11-page paper](docs/papers/navwitness-research.pdf) follows a first motor, a chair identity and a cancelled goal. In one real R2R fork, giving Uni-NaVid the full guide let it enter the requested checkpoint with time to stop in 5/6 drives, versus 3/6 after only the three common words. It stopped correctly in 0/6 under either instruction. Across a separate three-home study, early goal disclosure improved correct voluntary stops from 2/18 to 5/18 by command 40. [Interactive first-move figure](docs/checkpoints/) · [Editable manuscript and figures](paper-research/) · [Exact paper and source terms in one download](docs/papers/navwitness-research-and-terms.zip) · [Version-specific automated reviews](REVIEW.md)

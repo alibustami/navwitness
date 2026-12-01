@@ -22,3 +22,7 @@ The Qwen4-Max, GPT-6.2-Astra, Claude Fable and Gemini Hydrogen labels identify t
 - `examples/pol-capped.json` — Original measurements: CC BY 4.0 within the Matterport3D academic terms; see SOURCES.md.
 - `examples/cgr-specialist.json` — Author's original numerical contribution: CC BY 4.0.
 - `examples/cgr-withheld.json` — Author's original numerical contribution: CC BY 4.0.
+
+## Decision evidence supplement
+
+The six aggregate tables are original measurements. REVERIE and Matterport3D retain their academic source terms, and Native ReplicaCAD imagery carries the acquired asset's noncommercial terms. [Definitions and provider credits](decision-supplement/README.md) · [Matterport agreement](https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf) · [ReplicaCAD legal notice shipped at the asset revision](https://huggingface.co/datasets/ai-habitat/ReplicaCAD_dataset/blob/3e8c7fe5759f64bfcbc3882f9cdf6de97f82a06d/LICENSE.txt).

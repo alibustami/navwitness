@@ -1,0 +1,3 @@
+choice,instructions,success_rate,spl,remote_grounding_success,remote_grounding_spl
+rival,3521,1.0,0.9993639712856311,0.6441351888667992,0.6436544710183071
+target,3521,1.0,0.9993639712856311,1.0,0.9993639712856311

@@ -1,0 +1,75 @@
+\documentclass{article}
+\usepackage[T1]{fontenc}\renewcommand{\rmdefault}{ptm}
+\usepackage{tikz}\usepackage[paperwidth=484bp,paperheight=172bp,margin=0bp]{geometry}
+\pagestyle{empty}
+\definecolor{ink}{HTML}{172C2D}\definecolor{green}{HTML}{176B64}
+\definecolor{rust}{HTML}{994822}\definecolor{light}{HTML}{D0E3DF}\definecolor{rule}{HTML}{CBD6D5}
+\begin{document}\noindent\begin{tikzpicture}[x=1bp,y=1bp,inner sep=0,outer sep=0,text=ink]
+\path[use as bounding box] (0,0) rectangle (483,171);
+\tikzset{heading/.style={anchor=west,font=\fontsize{12}{13}\selectfont\bfseries},
+label/.style={anchor=west,font=\fontsize{9.5}{11}\selectfont},
+axis/.style={font=\fontsize{8}{9}\selectfont}}
+
+\node[heading] at (5,157) {Where was another same-name object visible?};
+\node[heading] at (264,157) {What did the native scores detect?};
+\node[label] at (5,139) {Fraction of instructions in each validation home};
+\node[label] at (264,139) {Same paths; only the selected ID changes};
+\draw[rule] (25,36.00) -- (239,36.00);
+\node[axis,anchor=east] at (21,36.0) {0\%};
+\draw[rule] (25,64.50) -- (239,64.50);
+\node[axis,anchor=east] at (21,64.5) {25\%};
+\draw[rule] (25,93.00) -- (239,93.00);
+\node[axis,anchor=east] at (21,93.0) {50\%};
+\draw[rule] (25,121.50) -- (239,121.50);
+\node[axis,anchor=east] at (21,121.49999999999999) {75\%};
+\fill[light] (28,36) rectangle (41,79.3487);
+\fill[green] (28,36) rectangle (41,77.9118);
+\node[axis] at (34.5,28) {1};
+\fill[light] (49,36) rectangle (62,94.7273);
+\fill[green] (49,36) rectangle (62,94.7273);
+\node[axis] at (55.5,28) {2};
+\fill[light] (70,36) rectangle (83,75.1232);
+\fill[green] (70,36) rectangle (83,72.5025);
+\node[axis] at (76.5,28) {3};
+\fill[light] (91,36) rectangle (104,86.1523);
+\fill[green] (91,36) rectangle (104,68.7919);
+\node[axis] at (97.5,28) {4};
+\fill[light] (112,36) rectangle (125,75.2515);
+\fill[green] (112,36) rectangle (125,67.0599);
+\node[axis] at (118.5,28) {5};
+\fill[light] (133,36) rectangle (146,70.3562);
+\fill[green] (133,36) rectangle (146,66.4521);
+\node[axis] at (139.5,28) {6};
+\fill[light] (154,36) rectangle (167,74.0000);
+\fill[green] (154,36) rectangle (167,74.0000);
+\node[axis] at (160.5,28) {7};
+\fill[light] (175,36) rectangle (188,67.5743);
+\fill[green] (175,36) rectangle (188,67.5743);
+\node[axis] at (181.5,28) {8};
+\fill[light] (196,36) rectangle (209,76.3683);
+\fill[green] (196,36) rectangle (209,56.6686);
+\node[axis] at (202.5,28) {9};
+\fill[light] (217,36) rectangle (230,71.7158);
+\fill[green] (217,36) rectangle (230,71.3005);
+\node[axis] at (223.5,28) {10};
+\fill[green] (5,8) rectangle (13,15);
+\node[label] at (17,11) {Same camera};
+\fill[light] (95,8) rectangle (103,15);
+\node[label] at (107,11) {Other camera in panorama};
+\draw[rule] (266,105) -- (330,105);
+\draw[rule] (337,105) -- (401,105);
+\draw[rule] (407,105) -- (471,105);
+\node[label] at (266,116) {Observer};
+\node[label] at (337,116) {Target ID};
+\node[label] at (407,116) {Rival swap};
+\node[label] at (266,87) {Arrival};
+\node[label] at (337,87) {100.00\%};
+\node[label] at (407,87) {100.00\%};
+\node[label] at (266,65) {SPL};
+\node[label] at (337,65) {99.94\%};
+\node[label] at (407,65) {99.94\%};
+\node[label] at (266,43) {Object ID};
+\node[label] at (337,43) {100.00\%};
+\node[label,text=rust] at (407,43) {64.41\%};
+\node[label] at (265,14) {Reference paths, 3,521 instructions};
+\end{tikzpicture}\end{document}
