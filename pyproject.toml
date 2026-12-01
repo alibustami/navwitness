@@ -4,12 +4,12 @@ build-backend = "hatchling.build"
 
 [project]
 name = "navwitness-metrics"
-version = "1.1.0"
+version = "1.3.0"
 description = "Audit what a navigation decision preserves, refers to or reactivates"
 requires-python = ">=3.11"
 readme = "README.md"
 license = "Apache-2.0"
-license-files = ["LICENSE"]
+license-files = ["LICENSE", "NOTICE"]
 authors = [{name = "Ali Al-Bustami"}]
 dependencies = []
 
@@ -19,6 +19,7 @@ Repository = "https://github.com/alibustami/navwitness"
 Dataset = "https://huggingface.co/datasets/alibustami/navwitness"
 
 [project.scripts]
+navwitness-vln = "navwitness_vln.cli:main"
 navwitness-benchmark = "navwitness_metrics.benchmark:main"
 navwitness-evaluate = "navwitness_metrics.evaluate:main"
 navwitness-goals = "navwitness_metrics.goals:main"
@@ -26,7 +27,7 @@ navwitness-witnesses = "navwitness_metrics.rollouts:main"
 navwitness-inverse-turns = "navwitness_metrics.inverse_turns:main"
 
 [tool.hatch.build.targets.wheel]
-packages = ["navwitness_metrics"]
+packages = ["navwitness_metrics", "navwitness_vln"]
 
 [tool.hatch.build.targets.sdist]
-include = ["/navwitness_metrics", "/pyproject.toml", "/README.md", "/LICENSE", "/NOTICE", "/CITATION.cff", "/SOURCES.md", "/examples", "/verify_examples.py", "/licenses", "/MANIFEST.json", "/SHA256SUMS"]
+include = ["/navwitness_vln", "/tools/build_vln.py", "/navwitness_metrics", "/pyproject.toml", "/README.md", "/LICENSE", "/NOTICE", "/CITATION.cff", "/SOURCES.md", "/examples", "/verify_examples.py", "/licenses", "/MANIFEST.json", "/SHA256SUMS"]

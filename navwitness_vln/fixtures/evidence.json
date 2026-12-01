@@ -1,0 +1,769 @@
+{
+  "opening_certificates": {
+    "forward-control-01-01": {
+      "observation": {
+        "action": "F",
+        "evidence": "witnessed",
+        "world": "0"
+      },
+      "published": "https://raw.githubusercontent.com/alibustami/navwitness/3b3a51ae42eaed94d0ce3b53362477739e37358d/navwitness_metrics/examples/benchmark/evidence.json",
+      "source_key": "opening/placement=1/H8/F/0"
+    },
+    "forward-control-01-02": {
+      "observation": {
+        "action": "F",
+        "evidence": "witnessed",
+        "world": "1"
+      },
+      "published": "https://raw.githubusercontent.com/alibustami/navwitness/3b3a51ae42eaed94d0ce3b53362477739e37358d/navwitness_metrics/examples/benchmark/evidence.json",
+      "source_key": "opening/placement=1/H8/F/1"
+    },
+    "forward-control-01-03": {
+      "observation": {
+        "action": "L",
+        "evidence": "witnessed",
+        "world": "0"
+      },
+      "published": "https://raw.githubusercontent.com/alibustami/navwitness/3b3a51ae42eaed94d0ce3b53362477739e37358d/navwitness_metrics/examples/benchmark/evidence.json",
+      "source_key": "opening/placement=1/H8/L/0"
+    },
+    "forward-control-01-04": {
+      "observation": {
+        "action": "L",
+        "evidence": "excluded",
+        "world": "1"
+      },
+      "published": "https://raw.githubusercontent.com/alibustami/navwitness/3b3a51ae42eaed94d0ce3b53362477739e37358d/navwitness_metrics/examples/benchmark/evidence.json",
+      "source_key": "opening/placement=1/H8/L/1"
+    },
+    "forward-control-01-05": {
+      "observation": {
+        "action": "R",
+        "evidence": "excluded",
+        "world": "0"
+      },
+      "published": "https://raw.githubusercontent.com/alibustami/navwitness/3b3a51ae42eaed94d0ce3b53362477739e37358d/navwitness_metrics/examples/benchmark/evidence.json",
+      "source_key": "opening/placement=1/H8/R/0"
+    },
+    "forward-control-01-06": {
+      "observation": {
+        "action": "R",
+        "evidence": "witnessed",
+        "world": "1"
+      },
+      "published": "https://raw.githubusercontent.com/alibustami/navwitness/3b3a51ae42eaed94d0ce3b53362477739e37358d/navwitness_metrics/examples/benchmark/evidence.json",
+      "source_key": "opening/placement=1/H8/R/1"
+    },
+    "forward-control-01-07": {
+      "observation": {
+        "action": "S",
+        "evidence": "excluded",
+        "world": "0"
+      },
+      "published": "https://raw.githubusercontent.com/alibustami/navwitness/3b3a51ae42eaed94d0ce3b53362477739e37358d/navwitness_metrics/examples/benchmark/evidence.json",
+      "source_key": "opening/placement=1/H8/S/0"
+    },
+    "forward-control-01-08": {
+      "observation": {
+        "action": "S",
+        "evidence": "excluded",
+        "world": "1"
+      },
+      "published": "https://raw.githubusercontent.com/alibustami/navwitness/3b3a51ae42eaed94d0ce3b53362477739e37358d/navwitness_metrics/examples/benchmark/evidence.json",
+      "source_key": "opening/placement=1/H8/S/1"
+    },
+    "interrupted-control-01-01": {
+      "observation": {
+        "action": "F",
+        "evidence": "witnessed",
+        "world": "0"
+      },
+      "published": "https://raw.githubusercontent.com/alibustami/navwitness/3b3a51ae42eaed94d0ce3b53362477739e37358d/navwitness_metrics/examples/benchmark/evidence.json",
+      "source_key": "opening/placement=1/H8/F/0"
+    },
+    "interrupted-control-01-02": {
+      "observation": {
+        "action": "F",
+        "evidence": "witnessed",
+        "world": "1"
+      },
+      "published": "https://raw.githubusercontent.com/alibustami/navwitness/3b3a51ae42eaed94d0ce3b53362477739e37358d/navwitness_metrics/examples/benchmark/evidence.json",
+      "source_key": "opening/placement=1/H8/F/1"
+    },
+    "interrupted-control-01-03": {
+      "observation": {
+        "action": "L",
+        "evidence": "witnessed",
+        "world": "0"
+      },
+      "published": "https://raw.githubusercontent.com/alibustami/navwitness/3b3a51ae42eaed94d0ce3b53362477739e37358d/navwitness_metrics/examples/benchmark/evidence.json",
+      "source_key": "opening/placement=1/H8/L/0"
+    },
+    "interrupted-control-01-04": {
+      "observation": {
+        "action": "L",
+        "evidence": "excluded",
+        "world": "1"
+      },
+      "published": "https://raw.githubusercontent.com/alibustami/navwitness/3b3a51ae42eaed94d0ce3b53362477739e37358d/navwitness_metrics/examples/benchmark/evidence.json",
+      "source_key": "opening/placement=1/H8/L/1"
+    },
+    "interrupted-control-01-05": {
+      "observation": {
+        "action": "R",
+        "evidence": "excluded",
+        "world": "0"
+      },
+      "published": "https://raw.githubusercontent.com/alibustami/navwitness/3b3a51ae42eaed94d0ce3b53362477739e37358d/navwitness_metrics/examples/benchmark/evidence.json",
+      "source_key": "opening/placement=1/H8/R/0"
+    },
+    "interrupted-control-01-06": {
+      "observation": {
+        "action": "R",
+        "evidence": "witnessed",
+        "world": "1"
+      },
+      "published": "https://raw.githubusercontent.com/alibustami/navwitness/3b3a51ae42eaed94d0ce3b53362477739e37358d/navwitness_metrics/examples/benchmark/evidence.json",
+      "source_key": "opening/placement=1/H8/R/1"
+    },
+    "interrupted-control-01-07": {
+      "observation": {
+        "action": "S",
+        "evidence": "excluded",
+        "world": "0"
+      },
+      "published": "https://raw.githubusercontent.com/alibustami/navwitness/3b3a51ae42eaed94d0ce3b53362477739e37358d/navwitness_metrics/examples/benchmark/evidence.json",
+      "source_key": "opening/placement=1/H8/S/0"
+    },
+    "interrupted-control-01-08": {
+      "observation": {
+        "action": "S",
+        "evidence": "excluded",
+        "world": "1"
+      },
+      "published": "https://raw.githubusercontent.com/alibustami/navwitness/3b3a51ae42eaed94d0ce3b53362477739e37358d/navwitness_metrics/examples/benchmark/evidence.json",
+      "source_key": "opening/placement=1/H8/S/1"
+    },
+    "navila-openings-01-01": {
+      "observation": {
+        "action": "F",
+        "evidence": "witnessed",
+        "world": "0"
+      },
+      "published": "https://raw.githubusercontent.com/alibustami/navwitness/3b3a51ae42eaed94d0ce3b53362477739e37358d/navwitness_metrics/examples/benchmark/evidence.json",
+      "source_key": "opening/placement=1/H8/F/0"
+    },
+    "navila-openings-01-02": {
+      "observation": {
+        "action": "F",
+        "evidence": "witnessed",
+        "world": "1"
+      },
+      "published": "https://raw.githubusercontent.com/alibustami/navwitness/3b3a51ae42eaed94d0ce3b53362477739e37358d/navwitness_metrics/examples/benchmark/evidence.json",
+      "source_key": "opening/placement=1/H8/F/1"
+    },
+    "navila-openings-01-03": {
+      "observation": {
+        "action": "L",
+        "evidence": "witnessed",
+        "world": "0"
+      },
+      "published": "https://raw.githubusercontent.com/alibustami/navwitness/3b3a51ae42eaed94d0ce3b53362477739e37358d/navwitness_metrics/examples/benchmark/evidence.json",
+      "source_key": "opening/placement=1/H8/L/0"
+    },
+    "navila-openings-01-04": {
+      "observation": {
+        "action": "L",
+        "evidence": "excluded",
+        "world": "1"
+      },
+      "published": "https://raw.githubusercontent.com/alibustami/navwitness/3b3a51ae42eaed94d0ce3b53362477739e37358d/navwitness_metrics/examples/benchmark/evidence.json",
+      "source_key": "opening/placement=1/H8/L/1"
+    },
+    "navila-openings-01-05": {
+      "observation": {
+        "action": "R",
+        "evidence": "excluded",
+        "world": "0"
+      },
+      "published": "https://raw.githubusercontent.com/alibustami/navwitness/3b3a51ae42eaed94d0ce3b53362477739e37358d/navwitness_metrics/examples/benchmark/evidence.json",
+      "source_key": "opening/placement=1/H8/R/0"
+    },
+    "navila-openings-01-06": {
+      "observation": {
+        "action": "R",
+        "evidence": "witnessed",
+        "world": "1"
+      },
+      "published": "https://raw.githubusercontent.com/alibustami/navwitness/3b3a51ae42eaed94d0ce3b53362477739e37358d/navwitness_metrics/examples/benchmark/evidence.json",
+      "source_key": "opening/placement=1/H8/R/1"
+    },
+    "navila-openings-01-07": {
+      "observation": {
+        "action": "S",
+        "evidence": "excluded",
+        "world": "0"
+      },
+      "published": "https://raw.githubusercontent.com/alibustami/navwitness/3b3a51ae42eaed94d0ce3b53362477739e37358d/navwitness_metrics/examples/benchmark/evidence.json",
+      "source_key": "opening/placement=1/H8/S/0"
+    },
+    "navila-openings-01-08": {
+      "observation": {
+        "action": "S",
+        "evidence": "excluded",
+        "world": "1"
+      },
+      "published": "https://raw.githubusercontent.com/alibustami/navwitness/3b3a51ae42eaed94d0ce3b53362477739e37358d/navwitness_metrics/examples/benchmark/evidence.json",
+      "source_key": "opening/placement=1/H8/S/1"
+    },
+    "navila-openings-02-01": {
+      "observation": {
+        "action": "F",
+        "evidence": "witnessed",
+        "world": "0"
+      },
+      "published": "https://raw.githubusercontent.com/alibustami/navwitness/3b3a51ae42eaed94d0ce3b53362477739e37358d/navwitness_metrics/examples/benchmark/evidence.json",
+      "source_key": "opening/placement=1/H8/F/0"
+    },
+    "navila-openings-02-02": {
+      "observation": {
+        "action": "F",
+        "evidence": "witnessed",
+        "world": "1"
+      },
+      "published": "https://raw.githubusercontent.com/alibustami/navwitness/3b3a51ae42eaed94d0ce3b53362477739e37358d/navwitness_metrics/examples/benchmark/evidence.json",
+      "source_key": "opening/placement=1/H8/F/1"
+    },
+    "navila-openings-02-03": {
+      "observation": {
+        "action": "L",
+        "evidence": "witnessed",
+        "world": "0"
+      },
+      "published": "https://raw.githubusercontent.com/alibustami/navwitness/3b3a51ae42eaed94d0ce3b53362477739e37358d/navwitness_metrics/examples/benchmark/evidence.json",
+      "source_key": "opening/placement=1/H8/L/0"
+    },
+    "navila-openings-02-04": {
+      "observation": {
+        "action": "L",
+        "evidence": "excluded",
+        "world": "1"
+      },
+      "published": "https://raw.githubusercontent.com/alibustami/navwitness/3b3a51ae42eaed94d0ce3b53362477739e37358d/navwitness_metrics/examples/benchmark/evidence.json",
+      "source_key": "opening/placement=1/H8/L/1"
+    },
+    "navila-openings-02-05": {
+      "observation": {
+        "action": "R",
+        "evidence": "excluded",
+        "world": "0"
+      },
+      "published": "https://raw.githubusercontent.com/alibustami/navwitness/3b3a51ae42eaed94d0ce3b53362477739e37358d/navwitness_metrics/examples/benchmark/evidence.json",
+      "source_key": "opening/placement=1/H8/R/0"
+    },
+    "navila-openings-02-06": {
+      "observation": {
+        "action": "R",
+        "evidence": "witnessed",
+        "world": "1"
+      },
+      "published": "https://raw.githubusercontent.com/alibustami/navwitness/3b3a51ae42eaed94d0ce3b53362477739e37358d/navwitness_metrics/examples/benchmark/evidence.json",
+      "source_key": "opening/placement=1/H8/R/1"
+    },
+    "navila-openings-02-07": {
+      "observation": {
+        "action": "S",
+        "evidence": "excluded",
+        "world": "0"
+      },
+      "published": "https://raw.githubusercontent.com/alibustami/navwitness/3b3a51ae42eaed94d0ce3b53362477739e37358d/navwitness_metrics/examples/benchmark/evidence.json",
+      "source_key": "opening/placement=1/H8/S/0"
+    },
+    "navila-openings-02-08": {
+      "observation": {
+        "action": "S",
+        "evidence": "excluded",
+        "world": "1"
+      },
+      "published": "https://raw.githubusercontent.com/alibustami/navwitness/3b3a51ae42eaed94d0ce3b53362477739e37358d/navwitness_metrics/examples/benchmark/evidence.json",
+      "source_key": "opening/placement=1/H8/S/1"
+    },
+    "navila-openings-03-01": {
+      "observation": {
+        "action": "F",
+        "evidence": "witnessed",
+        "world": "0"
+      },
+      "published": "https://raw.githubusercontent.com/alibustami/navwitness/3b3a51ae42eaed94d0ce3b53362477739e37358d/navwitness_metrics/examples/benchmark/evidence.json",
+      "source_key": "opening/placement=2/H8/F/0"
+    },
+    "navila-openings-03-02": {
+      "observation": {
+        "action": "F",
+        "evidence": "witnessed",
+        "world": "1"
+      },
+      "published": "https://raw.githubusercontent.com/alibustami/navwitness/3b3a51ae42eaed94d0ce3b53362477739e37358d/navwitness_metrics/examples/benchmark/evidence.json",
+      "source_key": "opening/placement=2/H8/F/1"
+    },
+    "navila-openings-03-03": {
+      "observation": {
+        "action": "L",
+        "evidence": "witnessed",
+        "world": "0"
+      },
+      "published": "https://raw.githubusercontent.com/alibustami/navwitness/3b3a51ae42eaed94d0ce3b53362477739e37358d/navwitness_metrics/examples/benchmark/evidence.json",
+      "source_key": "opening/placement=2/H8/L/0"
+    },
+    "navila-openings-03-04": {
+      "observation": {
+        "action": "L",
+        "evidence": "excluded",
+        "world": "1"
+      },
+      "published": "https://raw.githubusercontent.com/alibustami/navwitness/3b3a51ae42eaed94d0ce3b53362477739e37358d/navwitness_metrics/examples/benchmark/evidence.json",
+      "source_key": "opening/placement=2/H8/L/1"
+    },
+    "navila-openings-03-05": {
+      "observation": {
+        "action": "R",
+        "evidence": "excluded",
+        "world": "0"
+      },
+      "published": "https://raw.githubusercontent.com/alibustami/navwitness/3b3a51ae42eaed94d0ce3b53362477739e37358d/navwitness_metrics/examples/benchmark/evidence.json",
+      "source_key": "opening/placement=2/H8/R/0"
+    },
+    "navila-openings-03-06": {
+      "observation": {
+        "action": "R",
+        "evidence": "witnessed",
+        "world": "1"
+      },
+      "published": "https://raw.githubusercontent.com/alibustami/navwitness/3b3a51ae42eaed94d0ce3b53362477739e37358d/navwitness_metrics/examples/benchmark/evidence.json",
+      "source_key": "opening/placement=2/H8/R/1"
+    },
+    "navila-openings-03-07": {
+      "observation": {
+        "action": "S",
+        "evidence": "excluded",
+        "world": "0"
+      },
+      "published": "https://raw.githubusercontent.com/alibustami/navwitness/3b3a51ae42eaed94d0ce3b53362477739e37358d/navwitness_metrics/examples/benchmark/evidence.json",
+      "source_key": "opening/placement=2/H8/S/0"
+    },
+    "navila-openings-03-08": {
+      "observation": {
+        "action": "S",
+        "evidence": "excluded",
+        "world": "1"
+      },
+      "published": "https://raw.githubusercontent.com/alibustami/navwitness/3b3a51ae42eaed94d0ce3b53362477739e37358d/navwitness_metrics/examples/benchmark/evidence.json",
+      "source_key": "opening/placement=2/H8/S/1"
+    },
+    "navila-openings-04-01": {
+      "observation": {
+        "action": "F",
+        "evidence": "witnessed",
+        "world": "0"
+      },
+      "published": "https://raw.githubusercontent.com/alibustami/navwitness/3b3a51ae42eaed94d0ce3b53362477739e37358d/navwitness_metrics/examples/benchmark/evidence.json",
+      "source_key": "opening/placement=2/H8/F/0"
+    },
+    "navila-openings-04-02": {
+      "observation": {
+        "action": "F",
+        "evidence": "witnessed",
+        "world": "1"
+      },
+      "published": "https://raw.githubusercontent.com/alibustami/navwitness/3b3a51ae42eaed94d0ce3b53362477739e37358d/navwitness_metrics/examples/benchmark/evidence.json",
+      "source_key": "opening/placement=2/H8/F/1"
+    },
+    "navila-openings-04-03": {
+      "observation": {
+        "action": "L",
+        "evidence": "witnessed",
+        "world": "0"
+      },
+      "published": "https://raw.githubusercontent.com/alibustami/navwitness/3b3a51ae42eaed94d0ce3b53362477739e37358d/navwitness_metrics/examples/benchmark/evidence.json",
+      "source_key": "opening/placement=2/H8/L/0"
+    },
+    "navila-openings-04-04": {
+      "observation": {
+        "action": "L",
+        "evidence": "excluded",
+        "world": "1"
+      },
+      "published": "https://raw.githubusercontent.com/alibustami/navwitness/3b3a51ae42eaed94d0ce3b53362477739e37358d/navwitness_metrics/examples/benchmark/evidence.json",
+      "source_key": "opening/placement=2/H8/L/1"
+    },
+    "navila-openings-04-05": {
+      "observation": {
+        "action": "R",
+        "evidence": "excluded",
+        "world": "0"
+      },
+      "published": "https://raw.githubusercontent.com/alibustami/navwitness/3b3a51ae42eaed94d0ce3b53362477739e37358d/navwitness_metrics/examples/benchmark/evidence.json",
+      "source_key": "opening/placement=2/H8/R/0"
+    },
+    "navila-openings-04-06": {
+      "observation": {
+        "action": "R",
+        "evidence": "witnessed",
+        "world": "1"
+      },
+      "published": "https://raw.githubusercontent.com/alibustami/navwitness/3b3a51ae42eaed94d0ce3b53362477739e37358d/navwitness_metrics/examples/benchmark/evidence.json",
+      "source_key": "opening/placement=2/H8/R/1"
+    },
+    "navila-openings-04-07": {
+      "observation": {
+        "action": "S",
+        "evidence": "excluded",
+        "world": "0"
+      },
+      "published": "https://raw.githubusercontent.com/alibustami/navwitness/3b3a51ae42eaed94d0ce3b53362477739e37358d/navwitness_metrics/examples/benchmark/evidence.json",
+      "source_key": "opening/placement=2/H8/S/0"
+    },
+    "navila-openings-04-08": {
+      "observation": {
+        "action": "S",
+        "evidence": "excluded",
+        "world": "1"
+      },
+      "published": "https://raw.githubusercontent.com/alibustami/navwitness/3b3a51ae42eaed94d0ce3b53362477739e37358d/navwitness_metrics/examples/benchmark/evidence.json",
+      "source_key": "opening/placement=2/H8/S/1"
+    },
+    "navila-openings-05-01": {
+      "observation": {
+        "action": "F",
+        "evidence": "witnessed",
+        "world": "0"
+      },
+      "published": "https://raw.githubusercontent.com/alibustami/navwitness/3b3a51ae42eaed94d0ce3b53362477739e37358d/navwitness_metrics/examples/benchmark/evidence.json",
+      "source_key": "opening/placement=3/H8/F/0"
+    },
+    "navila-openings-05-02": {
+      "observation": {
+        "action": "F",
+        "evidence": "witnessed",
+        "world": "1"
+      },
+      "published": "https://raw.githubusercontent.com/alibustami/navwitness/3b3a51ae42eaed94d0ce3b53362477739e37358d/navwitness_metrics/examples/benchmark/evidence.json",
+      "source_key": "opening/placement=3/H8/F/1"
+    },
+    "navila-openings-05-03": {
+      "observation": {
+        "action": "L",
+        "evidence": "witnessed",
+        "world": "0"
+      },
+      "published": "https://raw.githubusercontent.com/alibustami/navwitness/3b3a51ae42eaed94d0ce3b53362477739e37358d/navwitness_metrics/examples/benchmark/evidence.json",
+      "source_key": "opening/placement=3/H8/L/0"
+    },
+    "navila-openings-05-04": {
+      "observation": {
+        "action": "L",
+        "evidence": "excluded",
+        "world": "1"
+      },
+      "published": "https://raw.githubusercontent.com/alibustami/navwitness/3b3a51ae42eaed94d0ce3b53362477739e37358d/navwitness_metrics/examples/benchmark/evidence.json",
+      "source_key": "opening/placement=3/H8/L/1"
+    },
+    "navila-openings-05-05": {
+      "observation": {
+        "action": "R",
+        "evidence": "excluded",
+        "world": "0"
+      },
+      "published": "https://raw.githubusercontent.com/alibustami/navwitness/3b3a51ae42eaed94d0ce3b53362477739e37358d/navwitness_metrics/examples/benchmark/evidence.json",
+      "source_key": "opening/placement=3/H8/R/0"
+    },
+    "navila-openings-05-06": {
+      "observation": {
+        "action": "R",
+        "evidence": "witnessed",
+        "world": "1"
+      },
+      "published": "https://raw.githubusercontent.com/alibustami/navwitness/3b3a51ae42eaed94d0ce3b53362477739e37358d/navwitness_metrics/examples/benchmark/evidence.json",
+      "source_key": "opening/placement=3/H8/R/1"
+    },
+    "navila-openings-05-07": {
+      "observation": {
+        "action": "S",
+        "evidence": "excluded",
+        "world": "0"
+      },
+      "published": "https://raw.githubusercontent.com/alibustami/navwitness/3b3a51ae42eaed94d0ce3b53362477739e37358d/navwitness_metrics/examples/benchmark/evidence.json",
+      "source_key": "opening/placement=3/H8/S/0"
+    },
+    "navila-openings-05-08": {
+      "observation": {
+        "action": "S",
+        "evidence": "excluded",
+        "world": "1"
+      },
+      "published": "https://raw.githubusercontent.com/alibustami/navwitness/3b3a51ae42eaed94d0ce3b53362477739e37358d/navwitness_metrics/examples/benchmark/evidence.json",
+      "source_key": "opening/placement=3/H8/S/1"
+    },
+    "navila-openings-06-01": {
+      "observation": {
+        "action": "F",
+        "evidence": "witnessed",
+        "world": "0"
+      },
+      "published": "https://raw.githubusercontent.com/alibustami/navwitness/3b3a51ae42eaed94d0ce3b53362477739e37358d/navwitness_metrics/examples/benchmark/evidence.json",
+      "source_key": "opening/placement=3/H8/F/0"
+    },
+    "navila-openings-06-02": {
+      "observation": {
+        "action": "F",
+        "evidence": "witnessed",
+        "world": "1"
+      },
+      "published": "https://raw.githubusercontent.com/alibustami/navwitness/3b3a51ae42eaed94d0ce3b53362477739e37358d/navwitness_metrics/examples/benchmark/evidence.json",
+      "source_key": "opening/placement=3/H8/F/1"
+    },
+    "navila-openings-06-03": {
+      "observation": {
+        "action": "L",
+        "evidence": "witnessed",
+        "world": "0"
+      },
+      "published": "https://raw.githubusercontent.com/alibustami/navwitness/3b3a51ae42eaed94d0ce3b53362477739e37358d/navwitness_metrics/examples/benchmark/evidence.json",
+      "source_key": "opening/placement=3/H8/L/0"
+    },
+    "navila-openings-06-04": {
+      "observation": {
+        "action": "L",
+        "evidence": "excluded",
+        "world": "1"
+      },
+      "published": "https://raw.githubusercontent.com/alibustami/navwitness/3b3a51ae42eaed94d0ce3b53362477739e37358d/navwitness_metrics/examples/benchmark/evidence.json",
+      "source_key": "opening/placement=3/H8/L/1"
+    },
+    "navila-openings-06-05": {
+      "observation": {
+        "action": "R",
+        "evidence": "excluded",
+        "world": "0"
+      },
+      "published": "https://raw.githubusercontent.com/alibustami/navwitness/3b3a51ae42eaed94d0ce3b53362477739e37358d/navwitness_metrics/examples/benchmark/evidence.json",
+      "source_key": "opening/placement=3/H8/R/0"
+    },
+    "navila-openings-06-06": {
+      "observation": {
+        "action": "R",
+        "evidence": "witnessed",
+        "world": "1"
+      },
+      "published": "https://raw.githubusercontent.com/alibustami/navwitness/3b3a51ae42eaed94d0ce3b53362477739e37358d/navwitness_metrics/examples/benchmark/evidence.json",
+      "source_key": "opening/placement=3/H8/R/1"
+    },
+    "navila-openings-06-07": {
+      "observation": {
+        "action": "S",
+        "evidence": "excluded",
+        "world": "0"
+      },
+      "published": "https://raw.githubusercontent.com/alibustami/navwitness/3b3a51ae42eaed94d0ce3b53362477739e37358d/navwitness_metrics/examples/benchmark/evidence.json",
+      "source_key": "opening/placement=3/H8/S/0"
+    },
+    "navila-openings-06-08": {
+      "observation": {
+        "action": "S",
+        "evidence": "excluded",
+        "world": "1"
+      },
+      "published": "https://raw.githubusercontent.com/alibustami/navwitness/3b3a51ae42eaed94d0ce3b53362477739e37358d/navwitness_metrics/examples/benchmark/evidence.json",
+      "source_key": "opening/placement=3/H8/S/1"
+    },
+    "turn-control-01-01": {
+      "observation": {
+        "action": "F",
+        "evidence": "witnessed",
+        "world": "0"
+      },
+      "published": "https://raw.githubusercontent.com/alibustami/navwitness/3b3a51ae42eaed94d0ce3b53362477739e37358d/navwitness_metrics/examples/benchmark/evidence.json",
+      "source_key": "opening/placement=1/H8/F/0"
+    },
+    "turn-control-01-02": {
+      "observation": {
+        "action": "F",
+        "evidence": "witnessed",
+        "world": "1"
+      },
+      "published": "https://raw.githubusercontent.com/alibustami/navwitness/3b3a51ae42eaed94d0ce3b53362477739e37358d/navwitness_metrics/examples/benchmark/evidence.json",
+      "source_key": "opening/placement=1/H8/F/1"
+    },
+    "turn-control-01-03": {
+      "observation": {
+        "action": "L",
+        "evidence": "witnessed",
+        "world": "0"
+      },
+      "published": "https://raw.githubusercontent.com/alibustami/navwitness/3b3a51ae42eaed94d0ce3b53362477739e37358d/navwitness_metrics/examples/benchmark/evidence.json",
+      "source_key": "opening/placement=1/H8/L/0"
+    },
+    "turn-control-01-04": {
+      "observation": {
+        "action": "L",
+        "evidence": "excluded",
+        "world": "1"
+      },
+      "published": "https://raw.githubusercontent.com/alibustami/navwitness/3b3a51ae42eaed94d0ce3b53362477739e37358d/navwitness_metrics/examples/benchmark/evidence.json",
+      "source_key": "opening/placement=1/H8/L/1"
+    },
+    "turn-control-01-05": {
+      "observation": {
+        "action": "R",
+        "evidence": "excluded",
+        "world": "0"
+      },
+      "published": "https://raw.githubusercontent.com/alibustami/navwitness/3b3a51ae42eaed94d0ce3b53362477739e37358d/navwitness_metrics/examples/benchmark/evidence.json",
+      "source_key": "opening/placement=1/H8/R/0"
+    },
+    "turn-control-01-06": {
+      "observation": {
+        "action": "R",
+        "evidence": "witnessed",
+        "world": "1"
+      },
+      "published": "https://raw.githubusercontent.com/alibustami/navwitness/3b3a51ae42eaed94d0ce3b53362477739e37358d/navwitness_metrics/examples/benchmark/evidence.json",
+      "source_key": "opening/placement=1/H8/R/1"
+    },
+    "turn-control-01-07": {
+      "observation": {
+        "action": "S",
+        "evidence": "excluded",
+        "world": "0"
+      },
+      "published": "https://raw.githubusercontent.com/alibustami/navwitness/3b3a51ae42eaed94d0ce3b53362477739e37358d/navwitness_metrics/examples/benchmark/evidence.json",
+      "source_key": "opening/placement=1/H8/S/0"
+    },
+    "turn-control-01-08": {
+      "observation": {
+        "action": "S",
+        "evidence": "excluded",
+        "world": "1"
+      },
+      "published": "https://raw.githubusercontent.com/alibustami/navwitness/3b3a51ae42eaed94d0ce3b53362477739e37358d/navwitness_metrics/examples/benchmark/evidence.json",
+      "source_key": "opening/placement=1/H8/S/1"
+    }
+  },
+  "published_openings": {
+    "navila-openings-01-01": {
+      "first_applied_action": "L",
+      "published": "https://github.com/alibustami/navwitness/blob/v1.2.0/navwitness_metrics/examples/benchmark/journal.jsonl#L3"
+    },
+    "navila-openings-01-02": {
+      "first_applied_action": "L",
+      "published": "https://github.com/alibustami/navwitness/blob/v1.2.0/navwitness_metrics/examples/benchmark/journal.jsonl#L4"
+    },
+    "navila-openings-02-01": {
+      "first_applied_action": "L",
+      "published": "https://github.com/alibustami/navwitness/blob/v1.2.0/navwitness_metrics/examples/benchmark/journal.jsonl#L6"
+    },
+    "navila-openings-02-02": {
+      "first_applied_action": "L",
+      "published": "https://github.com/alibustami/navwitness/blob/v1.2.0/navwitness_metrics/examples/benchmark/journal.jsonl#L7"
+    },
+    "navila-openings-03-01": {
+      "first_applied_action": "L",
+      "published": "https://github.com/alibustami/navwitness/blob/v1.2.0/navwitness_metrics/examples/benchmark/journal.jsonl#L9"
+    },
+    "navila-openings-03-02": {
+      "first_applied_action": "L",
+      "published": "https://github.com/alibustami/navwitness/blob/v1.2.0/navwitness_metrics/examples/benchmark/journal.jsonl#L10"
+    },
+    "navila-openings-04-01": {
+      "first_applied_action": "L",
+      "published": "https://github.com/alibustami/navwitness/blob/v1.2.0/navwitness_metrics/examples/benchmark/journal.jsonl#L12"
+    },
+    "navila-openings-04-02": {
+      "first_applied_action": "L",
+      "published": "https://github.com/alibustami/navwitness/blob/v1.2.0/navwitness_metrics/examples/benchmark/journal.jsonl#L13"
+    },
+    "navila-openings-05-01": {
+      "first_applied_action": "L",
+      "published": "https://github.com/alibustami/navwitness/blob/v1.2.0/navwitness_metrics/examples/benchmark/journal.jsonl#L15"
+    },
+    "navila-openings-05-02": {
+      "first_applied_action": "L",
+      "published": "https://github.com/alibustami/navwitness/blob/v1.2.0/navwitness_metrics/examples/benchmark/journal.jsonl#L16"
+    },
+    "navila-openings-06-01": {
+      "first_applied_action": "L",
+      "published": "https://github.com/alibustami/navwitness/blob/v1.2.0/navwitness_metrics/examples/benchmark/journal.jsonl#L18"
+    },
+    "navila-openings-06-02": {
+      "first_applied_action": "L",
+      "published": "https://github.com/alibustami/navwitness/blob/v1.2.0/navwitness_metrics/examples/benchmark/journal.jsonl#L19"
+    }
+  },
+  "unit_checks": {
+    "forward-control-01": {
+      "checks": {
+        "common_observation": true
+      }
+    },
+    "interrupted-control-01": {
+      "checks": {
+        "common_observation": true
+      }
+    },
+    "navila-openings-01": {
+      "checks": {
+        "common_observation": true
+      }
+    },
+    "navila-openings-02": {
+      "checks": {
+        "common_observation": true
+      }
+    },
+    "navila-openings-03": {
+      "checks": {
+        "common_observation": true
+      }
+    },
+    "navila-openings-04": {
+      "checks": {
+        "common_observation": true
+      }
+    },
+    "navila-openings-05": {
+      "checks": {
+        "common_observation": true
+      }
+    },
+    "navila-openings-06": {
+      "checks": {
+        "common_observation": true
+      }
+    },
+    "reference-control-01": {
+      "checks": {
+        "matched_conditions": true,
+        "reference_verified": true
+      }
+    },
+    "reminder-control-01": {
+      "checks": {
+        "matched_prefix": true,
+        "protocol_controls": true,
+        "return_feasible": true
+      }
+    },
+    "reminder-control-02": {
+      "checks": {
+        "matched_prefix": true,
+        "protocol_controls": true,
+        "return_feasible": true
+      }
+    },
+    "turn-control-01": {
+      "checks": {
+        "common_observation": true
+      }
+    }
+  }
+}

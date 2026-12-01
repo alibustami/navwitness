@@ -1,0 +1,26 @@
+{
+  "chair_post_originals": {
+    "main_decisions": 176,
+    "main_worlds": 8,
+    "option_decisions": 216,
+    "option_worlds": 8,
+    "ordinary_decisions": 34,
+    "ordinary_worlds": 2,
+    "probe_decisions": 88,
+    "probe_worlds": 4,
+    "repeat-cue_decisions": 68,
+    "repeat-cue_worlds": 4,
+    "repeat-hidden_decisions": 34,
+    "repeat-hidden_worlds": 2
+  },
+  "habitat_replayed": {
+    "pol_motors": 32,
+    "pol_roles": 5,
+    "rd_camera_prefix_slots": 240,
+    "rd_motors": 104,
+    "rd_roles": 8
+  },
+  "public_scorer_release": "v1.2.0 (package 1.1.0)",
+  "public_scorer_release_sha256": "118d0fe6b6bc5e0afc0e55469e5c9993de09d98c3724178a86a429e5657871f9",
+  "setting": "One project-authored chair floor for POL/RD and one project-authored chair/post layout with two appearance mappings for CGR. Rows name their own actor and apparatus; no pooled agent score."
+}

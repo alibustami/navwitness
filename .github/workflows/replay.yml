@@ -14,3 +14,7 @@ jobs:
         run: python3 -ISB reproduce.py
       - name: Recompute decision evidence supplement
         run: python3 -IB decision-supplement/verify_decision.py
+      - name: Rebuild the VLN application and score the six measured controls
+        run: python3 -ISB tools/verify_vln.py
+      - name: Regrade all 280 wording-study comparisons
+        run: python3 -ISB docs/r2r-wording/verify_wording.py docs/r2r-wording/r2r-wording-comparisons.csv

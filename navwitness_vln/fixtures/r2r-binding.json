@@ -1,0 +1,14 @@
+[
+  {
+    "episode": "1",
+    "format": "r2r",
+    "interface": "native FIFO motors",
+    "panel": "navila-openings",
+    "policy": "NaVILA Llama3-8B-8F",
+    "prediction_record_sha256": "7d67ae86f672e27afaab92e2766517937b869320459f626249562b9ad8f9bd17",
+    "role": "navila-openings-01-02",
+    "source": "evidence.json#/published_openings/navila-openings-01-02",
+    "suite_sha256": "f521ff3fc4ee15c985892620ea055670b081562e78a23b009712d5c7080f63a1",
+    "unit": "navila-openings-01"
+  }
+]

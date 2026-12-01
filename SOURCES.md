@@ -26,3 +26,11 @@ The Qwen4-Max, GPT-6.2-Astra, Claude Fable and Gemini Hydrogen labels identify t
 ## Decision evidence supplement
 
 The six aggregate tables are original measurements. REVERIE and Matterport3D retain their academic source terms, and Native ReplicaCAD imagery carries the acquired asset's noncommercial terms. [Definitions and provider credits](decision-supplement/README.md) · [Matterport agreement](https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf) · [ReplicaCAD legal notice shipped at the asset revision](https://huggingface.co/datasets/ai-habitat/ReplicaCAD_dataset/blob/3e8c7fe5759f64bfcbc3882f9cdf6de97f82a06d/LICENSE.txt).
+
+## Seven-building R2R wording study
+
+Ali Al-Bustami’s original endpoint categories and paired scores accompany the public analysis under CC BY 4.0 for the author’s contributions. The original code uses Apache 2.0. The organizer’s R2R-CE policy, human guides and Matterport3D scans retain their source terms. The table groups terminal distances into five intervals. It contains no guide text, camera frames, poses or scan identifiers. [Data dictionary](docs/r2r-wording/DATA.md) · [VLN-CE implementation](https://github.com/jacobkrantz/VLN-CE) · [Matterport3D agreement](https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf)
+
+## VLN scoring application
+
+The CLI, recording adapter and deterministic package builder are original Apache 2.0 software. The authored chair-room traces and original numerical control observations use CC BY 4.0. The public ordinary inputs encode a single authored-world drive in two submission formats. [Authors, sources and scope of every fixture](navwitness_vln/NOTICE.md)

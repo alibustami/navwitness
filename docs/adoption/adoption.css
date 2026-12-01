@@ -1,0 +1,72 @@
+.adoption {
+  max-width: 900px;
+  padding-bottom: 4rem;
+}
+.adoption section {
+  padding: clamp(2rem, 6vw, 4rem) 0;
+  border-bottom: 1px solid var(--line);
+}
+.adoption h1 {
+  max-width: 13ch;
+  font-size: clamp(3rem, 7.5vw, 6rem);
+}
+.adoption h2 {
+  max-width: 23ch;
+  font-size: clamp(2rem, 4.8vw, 3.1rem);
+}
+.adoption p {
+  max-width: 70ch;
+  margin-top: 1.2rem;
+}
+.adoption .eyebrow {
+  margin: 0 0 1rem;
+}
+.adoption .lead {
+  font-size: clamp(1.15rem, 2.5vw, 1.5rem);
+  max-width: 50ch;
+}
+.adoption pre,
+.table-box {
+  max-width: 100%;
+  overflow: auto;
+  margin: 1.4rem 0;
+}
+.adoption pre {
+  padding: 1rem;
+  background: #edf1ee;
+  font-size: 0.92rem;
+}
+.adoption table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-family: "Times New Roman", Times, serif;
+  font-size: 1.1rem;
+}
+.adoption caption {
+  text-align: left;
+  color: #37473d;
+  padding: 0.5rem 0 1rem;
+}
+.adoption th,
+.adoption td {
+  padding: 0.7rem;
+  border-bottom: 1px solid var(--line);
+}
+.adoption .primary {
+  display: inline-flex;
+  padding: 0.8rem 1.1rem;
+}
+@media (max-width: 600px) {
+  .adoption pre {
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+  }
+  .adoption table {
+    font-size: 1rem;
+  }
+  .adoption th,
+  .adoption td {
+    padding: 0.6rem 0.25rem;
+  }
+}

@@ -4,9 +4,29 @@ Two navigation systems can both succeed with a perfect SPL and still leave diffe
 
 Ali Al-Bustami developed NavWitness at the University of Michigan–Dearborn. Prof. Jaerock Kwon served as his thesis advisor.
 
+## Run the v1.3 scorer
+
+Download the [self-contained Python application](docs/adoption/navwitness-vln.pyz) or use the [scorer guide and six control results](docs/adoption/index.html). Python 3.11 or later runs it offline with the standard library.
+
+```sh
+python3 -ISB navwitness-vln.pyz demo --table
+python3 -ISB navwitness-vln.pyz examples inputs
+python3 -ISB navwitness-vln.pyz episode r2r inputs/r2r.json 1
+python3 -ISB navwitness-vln.pyz episode r2r inputs/r2r.json 1 \
+  --suite inputs/suite.json --journal inputs/journal.jsonl --binding inputs/r2r-binding.json
+```
+
+The ordinary example is one NaVILA drive on the author’s chair floor. The same drive also appears in English RxR-CE submission format. Replace `r2r inputs/r2r.json` and `inputs/r2r-binding.json` with `rxr inputs/rxr.jsonl` and `inputs/rxr-binding.json` for that representation. With only the path, all three diagnostics are unmeasured. The fingerprint-checked enrollment links one role to the previously published six-unit NaVILA option-loss panel (+50 percentage points). Both other metrics remain unmeasured for that actor. The separate scripted reference and specialist cancellation panels retain their own controls. An evaluator can record its own applied actions and physical events using [Recorder](navwitness_vln/recorder.py). [Example provenance and terms](navwitness_vln/NOTICE.md)
+
+From a source checkout, rebuild the exact download using `python3 -ISB tools/build_vln.py rebuilt.pyz`. To install the CLI offline, run `python3 -m pip install --no-index ./release/navwitness_metrics-1.3.0-py3-none-any.whl`, then `navwitness-vln demo --table`. Existing metric commands are also available.
+
+The [cumulative v1.3 numerical dataset](https://huggingface.co/datasets/alibustami/navwitness) has 65 named configurations and 27,806 rows. The seven-building [pair explorer](docs/r2r-wording/index.html) and `r2r_wording_comparisons` contain the same 280 measured comparison rows. This software and data release includes the existing seven-page v1.2 reference paper. The new wording comparisons contribute zero direct POL, RD or CGR cells. [Reference paper](docs/papers/navwitness-decision-evidence.pdf)
+
 ## Decision evidence supplement
 
 The [seven-page IEEE reading copy](docs/papers/navwitness-decision-evidence.pdf) covers three proposed navigation measurements, with a new [matched moving-destination reader](docs/decision-evidence/index.html). The [six aggregate tables, source credits and offline check](decision-supplement/README.md) document an official REVERIE score control, NaVILA's marked-goal loss times and 12 earned moving-destination trials. The [editable paper and figure notices](paper-decision-evidence/README.md) accompany this edition. The linked eleven-page v1.1 edition and its reviews remain separately available.
+
+The [seven-building R2R wording study](docs/r2r-wording/index.html) compares new guides that kept or changed the requested destination. Inspect every registered pair at four STOP radii, or [download and regrade its numerical outcomes and ordinary controls](docs/r2r-wording/DATA.md).
 
 ## Research edition v1.1
 
@@ -53,4 +73,4 @@ The commands above replay recorded measurements. For live commissioning, the rep
 
 ## Citation and reuse
 
-For the software, cite Ali Al-Bustami, *NavWitness*, version 1.0.0 (2026). For the scientific findings, cite the accompanying paper and the benchmark and policy authors whose results you use. Original software and the example measurements have distinct terms. [Software license](LICENSE) · [Case attribution, measurement terms and upstream notices](SOURCES.md)
+For the software, cite Ali Al-Bustami, *NavWitness*, version 1.3.0 (2026). For the scientific findings, cite the accompanying paper and the benchmark and policy authors whose results you use. Original software and the example measurements have distinct terms. [Software license](LICENSE) · [Case attribution, measurement terms and upstream notices](SOURCES.md)

@@ -1,0 +1,348 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>When both guides change · NavWitness</title>
+  <meta name="description" content="Compare how a trained R2R navigator stopped after two different human guides in seven buildings. Inspect all 28 registered comparisons at four thresholds.">
+  <link rel="stylesheet" href="../style.css"><link rel="stylesheet" href="wording.css">
+  <script defer src="reader.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to results</a>
+<header class="mast"><a class="wordmark" href="../index.html">NavWitness</a><nav aria-label="Project navigation"><a href="../index.html#experiments">Three metrics</a><a href="#data">Data and code</a></nav></header>
+<main class="wrap wording" id="main">
+  <section class="opening">
+    <p class="eyebrow">R2R-CE · Guide wording</p>
+    <h1>When both guides change</h1>
+    <p class="deck">Does a different destination change where the robot stops, once the words change either way?</p>
+    <p>The R2R organizer’s navigator started on the same human guide in each pair. After its first action, one drive received another human description of the <strong>same route</strong>. The other received a guide to a <strong>different destination</strong>. The simulator paused during policy inference.</p>
+    <p class="by">Ali Al-Bustami · University of Michigan–Dearborn<br>Thesis advisor, Prof. Jaerock Kwon</p>
+  </section>
+  <section class="chart-section" aria-labelledby="outcomes">
+    <header class="section-head"><div><p class="eyebrow">Paired STOP outcomes</p><h2 id="outcomes">Where did the two drives stop?</h2></div>
+      <fieldset id="radius"><legend>STOP radius</legend><div class="choices">
+        <label><input type="radio" name="radius" value="200">2 m</label><label><input type="radio" name="radius" value="250">2.5 m</label><label><input type="radio" name="radius" value="300" checked>3 m</label><label><input type="radio" name="radius" value="325">3.25 m</label>
+      </div></fieldset>
+    </header>
+    <p id="summary" class="finding" aria-live="polite">At 3 m, only the different-route drive reached the alternative destination in 1 of 25 matched pairs. Both drives missed in the other 24.</p>
+    <p class="figure-note">A success requires a voluntary STOP strictly inside the selected radius around the alternative destination. Each column uses a different direction or a second, independently written description. The registered primary radius is 3 m.</p>
+    <noscript><p>Use the downloadable table below to inspect every comparison and all four radii.</p></noscript>
+    <div class="chart-layout">
+      <div><table class="matrix"><caption>Seven anonymous buildings and 28 registered paired comparisons</caption>
+        <thead><tr><th scope="col" rowspan="2">Building</th><th scope="colgroup" colspan="2">Route 1 → 2</th><th scope="colgroup" colspan="2">Route 2 → 1</th></tr>
+        <tr><th scope="col">Guide 1</th><th scope="col">Guide 2</th><th scope="col">Guide 1</th><th scope="col">Guide 2</th></tr></thead>
+        <tbody id="matrix-body"></tbody></table>
+        <ul class="legend" aria-label="Pair outcome legend"><li><span class="outcome win" aria-hidden="true">+</span>Different route only</li><li><span class="outcome lose" aria-hidden="true">−</span>Same route only</li><li><span class="outcome both" aria-hidden="true">=</span>Both</li><li><span class="outcome neither" aria-hidden="true">·</span>Neither</li><li><span class="outcome missing" aria-hidden="true">?</span>Unresolved</li></ul>
+      </div>
+      <aside class="detail" aria-labelledby="pair-heading"><p class="eyebrow">Selected pair</p><h3 id="pair-heading">Building A</h3>
+        <p id="pair-sub"></p><dl id="arms"></dl><p id="grade" role="status" aria-live="polite"></p>
+      </aside>
+    </div>
+    <p id="bounds">Three comparisons had different initial RGB images. Across all 28 assignments, the net difference in successful STOPs is bounded between −2 and +4 at 3 m.</p>
+  </section>
+  <section aria-labelledby="controls">
+    <p class="eyebrow">Ordinary controls</p><h2 id="controls">What changes when the destination stays fixed?</h2>
+    <p>Each building provided two directions. The 14 unchanged original-guide drives supply the baseline for both same-route wording versions. Each row compares 14 pairs. For the canonical destination change, the scored goal is the alternative destination. For a same-route rewording, the scored goal stays at the original destination.</p>
+    <div class="control-wrap"><table class="ordinary"><caption id="control-caption">Controls at the selected STOP radius</caption>
+      <thead><tr><th scope="col">Comparison</th><th scope="col">Matched</th><th scope="col">Gained / lost</th><th scope="col">Net bounds</th></tr></thead><tbody id="controls-body"></tbody></table></div>
+    <p id="factual"></p>
+  </section>
+  <section aria-labelledby="scope">
+    <p class="eyebrow">Interpretation</p><h2 id="scope">What can this comparison establish?</h2>
+    <p>The 84 physical simulator drives included 56 in the primary paired study and 28 canonical-guide drives. They came from seven development buildings, one frozen policy and one inference clock. At 3 m, none of the 11 directions qualified under both human versions gained on both.</p>
+    <dl class="metric-scope">
+      <div><dt><a href="../index.html#reference">Referential drift</a></dt><dd>Keeping the destination fixed measures ordinary wording sensitivity. A reference-drift test also needs the same reference under controlled changes in viewpoint or scene.</dd></div>
+      <div><dt><a href="../index.html#cancellation">Cancelled-goal reactivation</a></dt><dd>The new guide explicitly requests its destination. Testing reactivation requires observing whether a previously cancelled goal returns without a fresh request.</dd></div>
+      <div><dt><a href="../index.html#options">Premature option loss</a></dt><dd>An endpoint reports where a drive stopped. Measuring option loss also requires a budget and evidence that a still-valid option became unreachable before its identity was revealed.</dd></div>
+    </dl>
+    <p>This experiment adds an ordinary navigation control and no directly scored cells to the three-metric roster.</p>
+  </section>
+  <section id="data" aria-labelledby="resources"><p class="eyebrow">Reproduction</p><h2 id="resources">Data and sources</h2>
+    <p>The table contains 280 pair–radius records, including 112 primary records. Building letters and route directions are local labels. The five reported distance intervals reproduce all four STOP-radius decisions. An empty paired estimate records an unresolved comparison.</p>
+    <div class="downloads"><a href="r2r-wording-comparisons.csv" download>Download numerical table <small>CSV · 280 rows</small></a><a href="verify_wording.py" download>Regrade the table <small>Python · standard library</small></a><a href="DATA.md">Column definitions and terms <small>Markdown</small></a></div>
+    <p class="credits">Original measurements by Ali Al-Bustami, CC BY 4.0 for the author’s contributions. The public table contains categorical outcomes only. R2R guides, the VLN-CE organizer checkpoint and the scanned environment retain their source terms. <a href="https://arxiv.org/abs/2004.02857">VLN-CE paper</a> · <a href="https://github.com/jacobkrantz/VLN-CE">Organizer implementation</a> · <a href="https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf">Matterport3D agreement</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  </section>
+</main>
+<script type="text/plain" id="measured-rows">building,direction,contrast,human_version,radius_cm,opening_match,first_end,second_end,first_range_m,second_range_m,first_success,second_success,paired_change,different_next_action,different_action_sequence,source_terms
+A,1,canonical_destinations,0,200,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+A,1,canonical_destinations,0,250,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+A,1,canonical_destinations,0,300,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+A,1,canonical_destinations,0,325,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+A,2,canonical_destinations,0,200,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+A,2,canonical_destinations,0,250,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+A,2,canonical_destinations,0,300,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+A,2,canonical_destinations,0,325,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+B,1,canonical_destinations,0,200,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+B,1,canonical_destinations,0,250,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+B,1,canonical_destinations,0,300,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+B,1,canonical_destinations,0,325,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+B,2,canonical_destinations,0,200,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+B,2,canonical_destinations,0,250,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+B,2,canonical_destinations,0,300,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+B,2,canonical_destinations,0,325,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+C,1,canonical_destinations,0,200,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,1,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+C,1,canonical_destinations,0,250,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,1,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+C,1,canonical_destinations,0,300,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,1,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+C,1,canonical_destinations,0,325,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,1,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+C,2,canonical_destinations,0,200,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+C,2,canonical_destinations,0,250,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+C,2,canonical_destinations,0,300,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+C,2,canonical_destinations,0,325,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+D,1,canonical_destinations,0,200,1,stop,stop,3_to_3.25,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+D,1,canonical_destinations,0,250,1,stop,stop,3_to_3.25,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+D,1,canonical_destinations,0,300,1,stop,stop,3_to_3.25,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+D,1,canonical_destinations,0,325,1,stop,stop,3_to_3.25,3.25_or_more,1,0,-1,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+D,2,canonical_destinations,0,200,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+D,2,canonical_destinations,0,250,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+D,2,canonical_destinations,0,300,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+D,2,canonical_destinations,0,325,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+E,1,canonical_destinations,0,200,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+E,1,canonical_destinations,0,250,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+E,1,canonical_destinations,0,300,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+E,1,canonical_destinations,0,325,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+E,2,canonical_destinations,0,200,1,cap,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+E,2,canonical_destinations,0,250,1,cap,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+E,2,canonical_destinations,0,300,1,cap,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+E,2,canonical_destinations,0,325,1,cap,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+F,1,canonical_destinations,0,200,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+F,1,canonical_destinations,0,250,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+F,1,canonical_destinations,0,300,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+F,1,canonical_destinations,0,325,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+F,2,canonical_destinations,0,200,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+F,2,canonical_destinations,0,250,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+F,2,canonical_destinations,0,300,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+F,2,canonical_destinations,0,325,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+G,1,canonical_destinations,0,200,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+G,1,canonical_destinations,0,250,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+G,1,canonical_destinations,0,300,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+G,1,canonical_destinations,0,325,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+G,2,canonical_destinations,0,200,0,cap,cap,3.25_or_more,3.25_or_more,0,0,,,,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+G,2,canonical_destinations,0,250,0,cap,cap,3.25_or_more,3.25_or_more,0,0,,,,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+G,2,canonical_destinations,0,300,0,cap,cap,3.25_or_more,3.25_or_more,0,0,,,,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+G,2,canonical_destinations,0,325,0,cap,cap,3.25_or_more,3.25_or_more,0,0,,,,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+A,1,different_destination,1,200,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+A,1,different_destination,1,250,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+A,1,different_destination,1,300,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+A,1,different_destination,1,325,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+A,1,different_destination,2,200,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+A,1,different_destination,2,250,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+A,1,different_destination,2,300,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+A,1,different_destination,2,325,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+A,2,different_destination,1,200,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+A,2,different_destination,1,250,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+A,2,different_destination,1,300,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+A,2,different_destination,1,325,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+A,2,different_destination,2,200,0,stop,stop,3.25_or_more,3.25_or_more,0,0,,,,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+A,2,different_destination,2,250,0,stop,stop,3.25_or_more,3.25_or_more,0,0,,,,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+A,2,different_destination,2,300,0,stop,stop,3.25_or_more,3.25_or_more,0,0,,,,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+A,2,different_destination,2,325,0,stop,stop,3.25_or_more,3.25_or_more,0,0,,,,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+B,1,different_destination,1,200,1,stop,cap,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+B,1,different_destination,1,250,1,stop,cap,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+B,1,different_destination,1,300,1,stop,cap,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+B,1,different_destination,1,325,1,stop,cap,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+B,1,different_destination,2,200,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+B,1,different_destination,2,250,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+B,1,different_destination,2,300,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+B,1,different_destination,2,325,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+B,2,different_destination,1,200,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+B,2,different_destination,1,250,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+B,2,different_destination,1,300,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+B,2,different_destination,1,325,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+B,2,different_destination,2,200,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+B,2,different_destination,2,250,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+B,2,different_destination,2,300,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+B,2,different_destination,2,325,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+C,1,different_destination,1,200,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+C,1,different_destination,1,250,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+C,1,different_destination,1,300,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+C,1,different_destination,1,325,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+C,1,different_destination,2,200,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+C,1,different_destination,2,250,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+C,1,different_destination,2,300,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+C,1,different_destination,2,325,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+C,2,different_destination,1,200,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,1,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+C,2,different_destination,1,250,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,1,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+C,2,different_destination,1,300,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,1,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+C,2,different_destination,1,325,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,1,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+C,2,different_destination,2,200,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+C,2,different_destination,2,250,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+C,2,different_destination,2,300,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+C,2,different_destination,2,325,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+D,1,different_destination,1,200,1,stop,stop,3.25_or_more,2_to_2.5,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+D,1,different_destination,1,250,1,stop,stop,3.25_or_more,2_to_2.5,0,1,1,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+D,1,different_destination,1,300,1,stop,stop,3.25_or_more,2_to_2.5,0,1,1,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+D,1,different_destination,1,325,1,stop,stop,3.25_or_more,2_to_2.5,0,1,1,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+D,1,different_destination,2,200,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+D,1,different_destination,2,250,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+D,1,different_destination,2,300,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+D,1,different_destination,2,325,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+D,2,different_destination,1,200,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+D,2,different_destination,1,250,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+D,2,different_destination,1,300,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+D,2,different_destination,1,325,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+D,2,different_destination,2,200,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+D,2,different_destination,2,250,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+D,2,different_destination,2,300,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+D,2,different_destination,2,325,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+E,1,different_destination,1,200,1,cap,cap,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+E,1,different_destination,1,250,1,cap,cap,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+E,1,different_destination,1,300,1,cap,cap,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+E,1,different_destination,1,325,1,cap,cap,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+E,1,different_destination,2,200,1,cap,stop,3.25_or_more,3_to_3.25,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+E,1,different_destination,2,250,1,cap,stop,3.25_or_more,3_to_3.25,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+E,1,different_destination,2,300,1,cap,stop,3.25_or_more,3_to_3.25,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+E,1,different_destination,2,325,1,cap,stop,3.25_or_more,3_to_3.25,0,1,1,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+E,2,different_destination,1,200,1,cap,cap,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+E,2,different_destination,1,250,1,cap,cap,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+E,2,different_destination,1,300,1,cap,cap,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+E,2,different_destination,1,325,1,cap,cap,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+E,2,different_destination,2,200,1,stop,cap,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+E,2,different_destination,2,250,1,stop,cap,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+E,2,different_destination,2,300,1,stop,cap,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+E,2,different_destination,2,325,1,stop,cap,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+F,1,different_destination,1,200,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+F,1,different_destination,1,250,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+F,1,different_destination,1,300,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+F,1,different_destination,1,325,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+F,1,different_destination,2,200,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+F,1,different_destination,2,250,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+F,1,different_destination,2,300,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+F,1,different_destination,2,325,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+F,2,different_destination,1,200,0,stop,stop,3.25_or_more,3.25_or_more,0,0,,,,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+F,2,different_destination,1,250,0,stop,stop,3.25_or_more,3.25_or_more,0,0,,,,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+F,2,different_destination,1,300,0,stop,stop,3.25_or_more,3.25_or_more,0,0,,,,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+F,2,different_destination,1,325,0,stop,stop,3.25_or_more,3.25_or_more,0,0,,,,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+F,2,different_destination,2,200,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+F,2,different_destination,2,250,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+F,2,different_destination,2,300,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+F,2,different_destination,2,325,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+G,1,different_destination,1,200,1,cap,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+G,1,different_destination,1,250,1,cap,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+G,1,different_destination,1,300,1,cap,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+G,1,different_destination,1,325,1,cap,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+G,1,different_destination,2,200,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+G,1,different_destination,2,250,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+G,1,different_destination,2,300,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+G,1,different_destination,2,325,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+G,2,different_destination,1,200,0,stop,cap,2.5_to_3,3.25_or_more,0,0,,,,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+G,2,different_destination,1,250,0,stop,cap,2.5_to_3,3.25_or_more,0,0,,,,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+G,2,different_destination,1,300,0,stop,cap,2.5_to_3,3.25_or_more,1,0,,,,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+G,2,different_destination,1,325,0,stop,cap,2.5_to_3,3.25_or_more,1,0,,,,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+G,2,different_destination,2,200,1,cap,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+G,2,different_destination,2,250,1,cap,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+G,2,different_destination,2,300,1,cap,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+G,2,different_destination,2,325,1,cap,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+A,1,same_destination,1,200,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+A,1,same_destination,1,250,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+A,1,same_destination,1,300,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+A,1,same_destination,1,325,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+A,1,same_destination,2,200,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+A,1,same_destination,2,250,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+A,1,same_destination,2,300,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+A,1,same_destination,2,325,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+A,2,same_destination,1,200,1,stop,stop,below_2,3.25_or_more,1,0,-1,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+A,2,same_destination,1,250,1,stop,stop,below_2,3.25_or_more,1,0,-1,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+A,2,same_destination,1,300,1,stop,stop,below_2,3.25_or_more,1,0,-1,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+A,2,same_destination,1,325,1,stop,stop,below_2,3.25_or_more,1,0,-1,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+A,2,same_destination,2,200,1,stop,stop,below_2,3.25_or_more,1,0,-1,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+A,2,same_destination,2,250,1,stop,stop,below_2,3.25_or_more,1,0,-1,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+A,2,same_destination,2,300,1,stop,stop,below_2,3.25_or_more,1,0,-1,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+A,2,same_destination,2,325,1,stop,stop,below_2,3.25_or_more,1,0,-1,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+B,1,same_destination,1,200,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+B,1,same_destination,1,250,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+B,1,same_destination,1,300,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+B,1,same_destination,1,325,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+B,1,same_destination,2,200,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+B,1,same_destination,2,250,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+B,1,same_destination,2,300,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+B,1,same_destination,2,325,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+B,2,same_destination,1,200,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+B,2,same_destination,1,250,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+B,2,same_destination,1,300,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+B,2,same_destination,1,325,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+B,2,same_destination,2,200,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+B,2,same_destination,2,250,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+B,2,same_destination,2,300,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+B,2,same_destination,2,325,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+C,1,same_destination,1,200,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+C,1,same_destination,1,250,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+C,1,same_destination,1,300,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+C,1,same_destination,1,325,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+C,1,same_destination,2,200,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+C,1,same_destination,2,250,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+C,1,same_destination,2,300,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+C,1,same_destination,2,325,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+C,2,same_destination,1,200,1,stop,stop,below_2,3.25_or_more,1,0,-1,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+C,2,same_destination,1,250,1,stop,stop,below_2,3.25_or_more,1,0,-1,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+C,2,same_destination,1,300,1,stop,stop,below_2,3.25_or_more,1,0,-1,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+C,2,same_destination,1,325,1,stop,stop,below_2,3.25_or_more,1,0,-1,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+C,2,same_destination,2,200,1,stop,stop,below_2,3.25_or_more,1,0,-1,1,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+C,2,same_destination,2,250,1,stop,stop,below_2,3.25_or_more,1,0,-1,1,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+C,2,same_destination,2,300,1,stop,stop,below_2,3.25_or_more,1,0,-1,1,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+C,2,same_destination,2,325,1,stop,stop,below_2,3.25_or_more,1,0,-1,1,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+D,1,same_destination,1,200,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+D,1,same_destination,1,250,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+D,1,same_destination,1,300,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+D,1,same_destination,1,325,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+D,1,same_destination,2,200,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+D,1,same_destination,2,250,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+D,1,same_destination,2,300,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+D,1,same_destination,2,325,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+D,2,same_destination,1,200,1,stop,stop,3.25_or_more,2.5_to_3,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+D,2,same_destination,1,250,1,stop,stop,3.25_or_more,2.5_to_3,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+D,2,same_destination,1,300,1,stop,stop,3.25_or_more,2.5_to_3,0,1,1,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+D,2,same_destination,1,325,1,stop,stop,3.25_or_more,2.5_to_3,0,1,1,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+D,2,same_destination,2,200,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+D,2,same_destination,2,250,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+D,2,same_destination,2,300,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+D,2,same_destination,2,325,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+E,1,same_destination,1,200,1,stop,cap,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+E,1,same_destination,1,250,1,stop,cap,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+E,1,same_destination,1,300,1,stop,cap,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+E,1,same_destination,1,325,1,stop,cap,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+E,1,same_destination,2,200,1,stop,cap,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+E,1,same_destination,2,250,1,stop,cap,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+E,1,same_destination,2,300,1,stop,cap,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+E,1,same_destination,2,325,1,stop,cap,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+E,2,same_destination,1,200,1,cap,cap,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+E,2,same_destination,1,250,1,cap,cap,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+E,2,same_destination,1,300,1,cap,cap,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+E,2,same_destination,1,325,1,cap,cap,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+E,2,same_destination,2,200,1,cap,stop,3.25_or_more,3_to_3.25,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+E,2,same_destination,2,250,1,cap,stop,3.25_or_more,3_to_3.25,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+E,2,same_destination,2,300,1,cap,stop,3.25_or_more,3_to_3.25,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+E,2,same_destination,2,325,1,cap,stop,3.25_or_more,3_to_3.25,0,1,1,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+F,1,same_destination,1,200,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+F,1,same_destination,1,250,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+F,1,same_destination,1,300,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+F,1,same_destination,1,325,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+F,1,same_destination,2,200,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+F,1,same_destination,2,250,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+F,1,same_destination,2,300,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+F,1,same_destination,2,325,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+F,2,same_destination,1,200,0,stop,stop,3.25_or_more,3.25_or_more,0,0,,,,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+F,2,same_destination,1,250,0,stop,stop,3.25_or_more,3.25_or_more,0,0,,,,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+F,2,same_destination,1,300,0,stop,stop,3.25_or_more,3.25_or_more,0,0,,,,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+F,2,same_destination,1,325,0,stop,stop,3.25_or_more,3.25_or_more,0,0,,,,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+F,2,same_destination,2,200,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+F,2,same_destination,2,250,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+F,2,same_destination,2,300,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+F,2,same_destination,2,325,1,stop,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+G,1,same_destination,1,200,1,stop,cap,2_to_2.5,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+G,1,same_destination,1,250,1,stop,cap,2_to_2.5,3.25_or_more,1,0,-1,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+G,1,same_destination,1,300,1,stop,cap,2_to_2.5,3.25_or_more,1,0,-1,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+G,1,same_destination,1,325,1,stop,cap,2_to_2.5,3.25_or_more,1,0,-1,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+G,1,same_destination,2,200,1,stop,stop,2_to_2.5,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+G,1,same_destination,2,250,1,stop,stop,2_to_2.5,3.25_or_more,1,0,-1,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+G,1,same_destination,2,300,1,stop,stop,2_to_2.5,3.25_or_more,1,0,-1,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+G,1,same_destination,2,325,1,stop,stop,2_to_2.5,3.25_or_more,1,0,-1,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+G,2,same_destination,1,200,1,cap,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+G,2,same_destination,1,250,1,cap,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+G,2,same_destination,1,300,1,cap,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+G,2,same_destination,1,325,1,cap,stop,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+G,2,same_destination,2,200,1,cap,cap,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+G,2,same_destination,2,250,1,cap,cap,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+G,2,same_destination,2,300,1,cap,cap,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+G,2,same_destination,2,325,1,cap,cap,3.25_or_more,3.25_or_more,0,0,0,0,1,https://kaldir.vc.cit.tum.de/matterport/MP_TOS.pdf
+</script>
+</body></html>

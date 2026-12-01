@@ -1,10 +1,10 @@
 {
   "project": "NavWitness",
-  "version": "1.2.0-candidate",
+  "version": "1.3.0",
   "files": {
     "CITATION.cff": {
       "bytes": 486,
-      "sha256": "ca99bd8e2156ad703da4a17db9fae52f00824a1c38abd020969a449d6d99edf1",
+      "sha256": "6756b5fc1185cfcff1fffe61b8f1af31944a2660007ccb6789636ff2bbe80375",
       "source": "NavWitness software or documentation"
     },
     "LICENSE": {
@@ -18,13 +18,13 @@
       "source": "NavWitness software or documentation"
     },
     "README.md": {
-      "bytes": 7159,
-      "sha256": "d60ad803f907c91e0297dd906c02922ecba2787356ec04c13443efddc0449337",
+      "bytes": 9622,
+      "sha256": "f7c9373f6edc626ace890a4c53bb7eed7b9af1653884f009c17a6f8fc513007d",
       "source": "NavWitness software or documentation"
     },
     "SOURCES.md": {
-      "bytes": 6052,
-      "sha256": "17a7d62579a2ae2a02af7a47d471b906fb6fb25506b829c05aec5906335ea128",
+      "bytes": 7060,
+      "sha256": "3f659d4f1425f5250a7bf7aa3a559dd3e679ee71cec109d195320c5fea97baf3",
       "source": "NavWitness software or documentation"
     },
     "examples/cgr-specialist.json": {
@@ -93,8 +93,8 @@
       "source": "NavWitness software or documentation"
     },
     "pyproject.toml": {
-      "bytes": 1189,
-      "sha256": "5db4d17c772e6f49b458570ae17e1cea46752b38fc4f1d5b3154f75277f16d2d",
+      "bytes": 1302,
+      "sha256": "d3e692b722c53d93a80a1434e54c08ae770649727038545f1aa7729fa663fd72",
       "source": "NavWitness software or documentation"
     },
     "verify_examples.py": {
@@ -386,6 +386,175 @@
       "source": "Source-derived IEEE manuscript. Image and numerical source-specific terms in paper-decision-evidence/RIGHTS.md.",
       "bytes": 3918,
       "sha256": "619ab2183238558c08c1c76dd2196a3477d9ceecb09f39650dd5df4e21acfc65"
+    },
+    "docs/index.html": {
+      "source": "NavWitness R2R project-page material. See docs/r2r-wording/DATA.md for source terms and attribution.",
+      "bytes": 19709,
+      "sha256": "ee62cd8ea36a218e65204854bc3c0a28b22a1e0d8b9473d21a9ec5570d0e0f94"
+    },
+    "docs/r2r-wording/DATA.md": {
+      "source": "NavWitness R2R project-page material. See docs/r2r-wording/DATA.md for source terms and attribution.",
+      "bytes": 4355,
+      "sha256": "1ccc2c2a205c0e91db9bf59daf58969e55df5fe20cac516ee7fad263360758c5"
+    },
+    "docs/r2r-wording/index.html": {
+      "source": "NavWitness R2R project-page material. See docs/r2r-wording/DATA.md for source terms and attribution.",
+      "bytes": 43785,
+      "sha256": "1ad27b0984fa82b343ad7254eb65380e94eeb3429b29d6dbeb5b212229b8b214"
+    },
+    "docs/r2r-wording/r2r-wording-comparisons.csv": {
+      "source": "NavWitness R2R project-page material. See docs/r2r-wording/DATA.md for source terms and attribution.",
+      "bytes": 36075,
+      "sha256": "59ac9fbd20796ac8911862cab3f76eb599e16bdc5104cac46d38e01406f2214f"
+    },
+    "docs/r2r-wording/reader.js": {
+      "source": "NavWitness R2R project-page material. See docs/r2r-wording/DATA.md for source terms and attribution.",
+      "bytes": 7478,
+      "sha256": "145a37aa6362c9f485508435c08e3c801ef4ce7fc08832e33a0c5da40dac9b42"
+    },
+    "docs/r2r-wording/verify_wording.py": {
+      "source": "NavWitness R2R project-page material. See docs/r2r-wording/DATA.md for source terms and attribution.",
+      "bytes": 4535,
+      "sha256": "ea830f9505de5575c38662acfa9f05a90b84c07677fa42486eb47678834a0166"
+    },
+    "docs/r2r-wording/wording.css": {
+      "source": "NavWitness R2R project-page material. See docs/r2r-wording/DATA.md for source terms and attribution.",
+      "bytes": 5585,
+      "sha256": "bb4341926910284f072a24535f5066ea4479e3752432cb5a859b38312c821934"
+    },
+    ".github/workflows/replay.yml": {
+      "source": "NavWitness v1.3 software and documentation (Apache 2.0). See navwitness_vln/NOTICE.md.",
+      "sha256": "15f22691710b058c8afd7d3559b1e53aca0ddabb7225b0e0de4410523723827e",
+      "bytes": 825
+    },
+    "docs/adoption/adoption.css": {
+      "source": "NavWitness v1.3 software and documentation (Apache 2.0). See navwitness_vln/NOTICE.md.",
+      "sha256": "7f761def95598a67864c914b5245430a923229c22503a6d0620933b8580f1861",
+      "bytes": 1280
+    },
+    "docs/adoption/index.html": {
+      "source": "NavWitness v1.3 software and documentation (Apache 2.0). See navwitness_vln/NOTICE.md.",
+      "sha256": "95c855eb10397fc98fb50d8260032062a679d430db57f64eda50215b3ebf52cd",
+      "bytes": 5866
+    },
+    "docs/adoption/navwitness-vln.pyz": {
+      "source": "NavWitness software (Apache 2.0), original measurements (CC BY 4.0) and enclosed notices.",
+      "sha256": "a8eaee03515f098b96c7bf9ba7fbe9d629797ca7263f494d6f14c65377354f36",
+      "bytes": 183332
+    },
+    "navwitness_vln/NOTICE.md": {
+      "source": "NavWitness v1.3 software and documentation (Apache 2.0). See navwitness_vln/NOTICE.md.",
+      "sha256": "754b713d5bf348fc54fc86b489c8b44e50f3beae5cd6e83131bc10214f1b4406",
+      "bytes": 2206
+    },
+    "navwitness_vln/__init__.py": {
+      "source": "NavWitness v1.3 software and documentation (Apache 2.0). See navwitness_vln/NOTICE.md.",
+      "sha256": "48b354f7dfdf4de6268c21e953e8abe2abe85ee90a80c1f55634e3bd131b1d34",
+      "bytes": 78
+    },
+    "navwitness_vln/cli.py": {
+      "source": "NavWitness v1.3 software and documentation (Apache 2.0). See navwitness_vln/NOTICE.md.",
+      "sha256": "26382000e824fe45df8c9d289fe26c2c4d71f40104fb0d89a326d63eee442823",
+      "bytes": 9740
+    },
+    "navwitness_vln/fixtures/CC-BY-4.0.txt": {
+      "source": "Creative Commons Attribution 4.0 legal text.",
+      "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "bytes": 18657
+    },
+    "navwitness_vln/fixtures/__init__.py": {
+      "source": "NavWitness v1.3 software and documentation (Apache 2.0). See navwitness_vln/NOTICE.md.",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "navwitness_vln/fixtures/cgr-observations.json": {
+      "source": "Ali Al-Bustami, original authored numerical observations and records (CC BY 4.0).",
+      "sha256": "28a2f1d891ecae2dad77643cf571e4958e1ad4b0f37d5ac0dd6f61d7cf725727",
+      "bytes": 11915
+    },
+    "navwitness_vln/fixtures/evidence.json": {
+      "source": "Ali Al-Bustami, original authored numerical observations and records (CC BY 4.0).",
+      "sha256": "6b9fe8f531a534f17d37019a5c615570a13d8c4aa010f0e4bcce74cf6eaae15c",
+      "bytes": 30236
+    },
+    "navwitness_vln/fixtures/journal.jsonl": {
+      "source": "Ali Al-Bustami, original authored numerical observations and records (CC BY 4.0).",
+      "sha256": "d006e0cbae35a99926d4c5a2b554c28c6caa824c51669152aa192d852c2188fc",
+      "bytes": 10693
+    },
+    "navwitness_vln/fixtures/native-motors.json": {
+      "source": "Ali Al-Bustami, original authored numerical observations and records (CC BY 4.0).",
+      "sha256": "221fb14c22c73d48f0ebb22e66e289cc02ee2c3c21d351274e6cadd28298ae33",
+      "bytes": 5659
+    },
+    "navwitness_vln/fixtures/notes.json": {
+      "source": "Ali Al-Bustami, original authored numerical observations and records (CC BY 4.0).",
+      "sha256": "a148d6d2b6a9336c0c0ff12c18acdab359e8daa529fbd9777db78f523cd91e5f",
+      "bytes": 875
+    },
+    "navwitness_vln/fixtures/r2r-binding.json": {
+      "source": "Ali Al-Bustami, original authored numerical observations and records (CC BY 4.0).",
+      "sha256": "3a8c3f942c613939ee836d43391e10432ce4d30d250894688d78e99fb918d205",
+      "bytes": 492
+    },
+    "navwitness_vln/fixtures/r2r.json": {
+      "source": "Ali Al-Bustami, original authored numerical observations and records (CC BY 4.0).",
+      "sha256": "690c92c1b154e98b00013fb149f8cdd90e0b74b4f2a218b60103d1bd2c531f13",
+      "bytes": 1446
+    },
+    "navwitness_vln/fixtures/rxr-binding.json": {
+      "source": "Ali Al-Bustami, original authored numerical observations and records (CC BY 4.0).",
+      "sha256": "99ec8648493f52ad6f8f104d565ba37a743b60d3758f34e8d3c3471096e2dc17",
+      "bytes": 492
+    },
+    "navwitness_vln/fixtures/rxr.jsonl": {
+      "source": "Ali Al-Bustami, original authored numerical observations and records (CC BY 4.0).",
+      "sha256": "3aee63a3c576ffe1be136323451b9713a7a1914ec9c981fad374f8ee37289489",
+      "bytes": 270
+    },
+    "navwitness_vln/fixtures/suite.json": {
+      "source": "Ali Al-Bustami, original authored numerical observations and records (CC BY 4.0).",
+      "sha256": "0c82433aac327721d5172bcc01e06671deda415166519ecc04d610fb9dc03a5d",
+      "bytes": 26123
+    },
+    "navwitness_vln/habitat/__init__.py": {
+      "source": "NavWitness v1.3 software and documentation (Apache 2.0). See navwitness_vln/NOTICE.md.",
+      "sha256": "91959e9b712cd7b1b857c4e354137f6706f2d8aefb7789ed58d31c4caff8998f",
+      "bytes": 4063
+    },
+    "navwitness_vln/observations.py": {
+      "source": "NavWitness v1.3 software and documentation (Apache 2.0). See navwitness_vln/NOTICE.md.",
+      "sha256": "ef24e5891d0f93c70983145c1a6bfccd0c2402711558a41a0e8a66bc48006698",
+      "bytes": 3286
+    },
+    "navwitness_vln/recorder.py": {
+      "source": "NavWitness v1.3 software and documentation (Apache 2.0). See navwitness_vln/NOTICE.md.",
+      "sha256": "f3bef87fa4415e1150b0b6d56e583b31a8861134a4a1f30350b05e19ffab1718",
+      "bytes": 4681
+    },
+    "release/SHA256SUMS": {
+      "source": "NavWitness v1.3 software and documentation (Apache 2.0). See navwitness_vln/NOTICE.md.",
+      "sha256": "e5bbbc5dcf345c02978ba8af11460f917e80e810aa3ca2dfeac0a4f5d2e20d0c",
+      "bytes": 1292
+    },
+    "release/navwitness_metrics-1.3.0-py3-none-any.whl": {
+      "source": "NavWitness software (Apache 2.0), original measurements (CC BY 4.0) and enclosed notices.",
+      "sha256": "d9edd9bec35b3a236ea1541d5572db7d5baa36661c2814868fd24fc7e9e1deb4",
+      "bytes": 69762
+    },
+    "tools/build_vln.py": {
+      "source": "NavWitness v1.3 software and documentation (Apache 2.0). See navwitness_vln/NOTICE.md.",
+      "sha256": "3d2bd997e5c43e9314b9c466e67421b2bb48cbc870b20a1bdd6677c1ba427f35",
+      "bytes": 1356
+    },
+    "tools/verify_vln.py": {
+      "source": "NavWitness v1.3 software and documentation (Apache 2.0). See navwitness_vln/NOTICE.md.",
+      "sha256": "375213bf9136e80dff20f07ec560b7aee2dd720610c792e25d67fe11176b1c30",
+      "bytes": 2421
     }
-  }
+  },
+  "website_supplement": "R2R guide wording and offline three-metric scorer",
+  "numerical_configurations": 65,
+  "numerical_rows": 27806,
+  "reference_paper_edition": "1.2.0"
 }

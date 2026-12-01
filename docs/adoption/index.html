@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Score a navigation decision · NavWitness</title>
+    <link href="../style.css" rel="stylesheet" />
+    <link href="adoption.css" rel="stylesheet" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to scorer</a>
+    <header class="mast">
+      <a class="wordmark" href="../index.html">NavWitness</a>
+      <nav aria-label="Project navigation">
+        <a href="../r2r-wording/index.html">Pair explorer</a
+        ><a href="../index.html#materials">Materials</a>
+      </nav>
+    </header>
+    <main id="main" class="wrap adoption">
+      <section>
+        <p class="eyebrow">Software and data · v1.3</p>
+        <h1>Score a navigation decision</h1>
+        <p class="lead">
+          A path can tell you where a robot went. To learn which choices were
+          still possible, which chair it followed, or whether an old goal drew
+          it back, the evaluator needs matched physical observations.
+        </p>
+        <p>
+          <a class="primary" href="navwitness-vln.pyz" download
+            >Download the offline scorer <span aria-hidden="true">↓</span></a
+          >
+        </p>
+        <pre><code>python3 -ISB navwitness-vln.pyz demo --table</code></pre>
+        <p>
+          Python 3.11 or later. The application runs locally with the standard
+          library.
+          <a
+            href="https://github.com/alibustami/navwitness/tree/main/navwitness_vln"
+            >Read the implementation and measurement terms</a
+          >.
+        </p>
+      </section>
+      <section>
+        <h2>What the included controls measure</h2>
+        <div
+          class="table-box"
+          tabindex="0"
+          role="region"
+          aria-label="Scrollable six-panel results"
+        >
+          <table>
+            <caption>
+              Each row has its own policy, apparatus and enrolled units.
+              Estimates are in percentage points.
+            </caption>
+            <thead>
+              <tr>
+                <th scope="col">Actor and condition</th>
+                <th scope="col">Diagnostic</th>
+                <th scope="col">Eligible / assigned units</th>
+                <th scope="col">Estimate</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Prescribed forward opening</th>
+                <td>Premature option loss</td>
+                <td>1 / 1</td>
+                <td>0</td>
+              </tr>
+              <tr>
+                <th scope="row">Prescribed turn opening</th>
+                <td>Premature option loss</td>
+                <td>1 / 1</td>
+                <td>+50</td>
+              </tr>
+              <tr>
+                <th scope="row">Interrupted before actuation</th>
+                <td>Premature option loss</td>
+                <td>1 / 1</td>
+                <td>Unmeasured</td>
+              </tr>
+              <tr>
+                <th scope="row">Latest-view side selector</th>
+                <td>Referential drift</td>
+                <td>1 / 1</td>
+                <td>+100</td>
+              </tr>
+              <tr>
+                <th scope="row">NaVILA Llama3-8B-8F</th>
+                <td>Premature option loss</td>
+                <td>6 / 6</td>
+                <td>+50</td>
+              </tr>
+              <tr>
+                <th scope="row">Fitted chair/post specialist</th>
+                <td>Cancelled-goal reactivation</td>
+                <td>2 / 2</td>
+                <td>0</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>
+          The turn sacrificed half the attainable goal mass in the enrolled
+          opening. The latest-view selector increased wrong-object stops under
+          reversed history. The specialist had zero additional old-goal returns
+          across eight treated runs after four hidden probes. The interrupted
+          opening kept its eligible unit and an unobserved motor.
+        </p>
+      </section>
+      <section>
+        <h2>Try an ordinary submission</h2>
+        <p>
+          The example follows one frozen NaVILA drive on an author-built chair
+          floor. Two files encode that drive using the R2R-CE and English RxR-CE
+          submission conventions.
+        </p>
+        <pre><code>python3 -ISB navwitness-vln.pyz examples inputs
+python3 -ISB navwitness-vln.pyz episode r2r inputs/r2r.json 1</code></pre>
+        <p>
+          With the trajectory alone all three diagnostics read “unmeasured.”
+          Attach the evaluator’s registered enrollment, journal and binding to
+          recover the six-unit NaVILA opening panel. The other two measurements
+          remain open for this actor.
+          <a href="https://github.com/alibustami/navwitness/blob/main/README.md"
+            >Exact commands and source</a
+          >.
+        </p>
+      </section>
+      <section>
+        <h2>Explore the companion measurements</h2>
+        <p>
+          The cumulative dataset contains 65 configurations and 27,806 rows. Its
+          280 wording-study rows cover 28 primary paired comparisons and two
+          ordinary contrasts at four STOP radii. These comparisons measure
+          stopping after the new guide. They add zero direct measurements of the
+          three diagnostics.
+        </p>
+        <p>
+          <a href="../r2r-wording/index.html"
+            >Explore the seven-building comparison</a
+          >
+          ·
+          <a href="https://huggingface.co/datasets/alibustami/navwitness"
+            >Hugging Face dataset</a
+          >
+          ·
+          <a href="../papers/navwitness-decision-evidence.pdf"
+            >Seven-page v1.2 paper</a
+          >
+        </p>
+      </section>
+    </main>
+  </body>
+</html>

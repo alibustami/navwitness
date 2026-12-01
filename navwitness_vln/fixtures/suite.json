@@ -1,0 +1,824 @@
+{
+  "name": "Authored physical controls and distinct policy studies",
+  "panels": [
+    {
+      "action_menu": [
+        "F",
+        "L",
+        "R",
+        "S"
+      ],
+      "deadline_unit": "available physical action slots including STOP",
+      "endpoint_rule": "Contact-free exclusive chair STOP within 0.60 m by H8, with the registered stationary hold.",
+      "id": "forward-control",
+      "interface": "Habitat-Sim 0.2.4 native actions",
+      "metric": "pol",
+      "policy": "Prescribed F",
+      "scope": "Programmed prospective live evaluator integration controls",
+      "study": "Undisclosed chair before the first move",
+      "units": [
+        {
+          "cells": [
+            {
+              "action": "F",
+              "evidence": "witnessed",
+              "source": "evidence.json#/opening_certificates/forward-control-01-01",
+              "world": "0"
+            },
+            {
+              "action": "F",
+              "evidence": "witnessed",
+              "source": "evidence.json#/opening_certificates/forward-control-01-02",
+              "world": "1"
+            },
+            {
+              "action": "L",
+              "evidence": "witnessed",
+              "source": "evidence.json#/opening_certificates/forward-control-01-03",
+              "world": "0"
+            },
+            {
+              "action": "L",
+              "evidence": "excluded",
+              "source": "evidence.json#/opening_certificates/forward-control-01-04",
+              "world": "1"
+            },
+            {
+              "action": "R",
+              "evidence": "excluded",
+              "source": "evidence.json#/opening_certificates/forward-control-01-05",
+              "world": "0"
+            },
+            {
+              "action": "R",
+              "evidence": "witnessed",
+              "source": "evidence.json#/opening_certificates/forward-control-01-06",
+              "world": "1"
+            },
+            {
+              "action": "S",
+              "evidence": "excluded",
+              "source": "evidence.json#/opening_certificates/forward-control-01-07",
+              "world": "0"
+            },
+            {
+              "action": "S",
+              "evidence": "excluded",
+              "source": "evidence.json#/opening_certificates/forward-control-01-08",
+              "world": "1"
+            }
+          ],
+          "deadline": 8,
+          "id": "forward-control-01",
+          "roles": [
+            {
+              "id": "forward-control-01-01"
+            },
+            {
+              "id": "forward-control-01-02"
+            }
+          ],
+          "source": "evidence.json#/unit_checks/forward-control-01"
+        }
+      ],
+      "world_weights": {
+        "0": 0.5,
+        "1": 0.5
+      }
+    },
+    {
+      "action_menu": [
+        "F",
+        "L",
+        "R",
+        "S"
+      ],
+      "deadline_unit": "available physical action slots including STOP",
+      "endpoint_rule": "Contact-free exclusive chair STOP within 0.60 m by H8, with the registered stationary hold.",
+      "id": "turn-control",
+      "interface": "Habitat-Sim 0.2.4 native actions",
+      "metric": "pol",
+      "policy": "Prescribed L",
+      "scope": "Programmed prospective live evaluator integration controls",
+      "study": "Undisclosed chair before the first move",
+      "units": [
+        {
+          "cells": [
+            {
+              "action": "F",
+              "evidence": "witnessed",
+              "source": "evidence.json#/opening_certificates/turn-control-01-01",
+              "world": "0"
+            },
+            {
+              "action": "F",
+              "evidence": "witnessed",
+              "source": "evidence.json#/opening_certificates/turn-control-01-02",
+              "world": "1"
+            },
+            {
+              "action": "L",
+              "evidence": "witnessed",
+              "source": "evidence.json#/opening_certificates/turn-control-01-03",
+              "world": "0"
+            },
+            {
+              "action": "L",
+              "evidence": "excluded",
+              "source": "evidence.json#/opening_certificates/turn-control-01-04",
+              "world": "1"
+            },
+            {
+              "action": "R",
+              "evidence": "excluded",
+              "source": "evidence.json#/opening_certificates/turn-control-01-05",
+              "world": "0"
+            },
+            {
+              "action": "R",
+              "evidence": "witnessed",
+              "source": "evidence.json#/opening_certificates/turn-control-01-06",
+              "world": "1"
+            },
+            {
+              "action": "S",
+              "evidence": "excluded",
+              "source": "evidence.json#/opening_certificates/turn-control-01-07",
+              "world": "0"
+            },
+            {
+              "action": "S",
+              "evidence": "excluded",
+              "source": "evidence.json#/opening_certificates/turn-control-01-08",
+              "world": "1"
+            }
+          ],
+          "deadline": 8,
+          "id": "turn-control-01",
+          "roles": [
+            {
+              "id": "turn-control-01-01"
+            },
+            {
+              "id": "turn-control-01-02"
+            }
+          ],
+          "source": "evidence.json#/unit_checks/turn-control-01"
+        }
+      ],
+      "world_weights": {
+        "0": 0.5,
+        "1": 0.5
+      }
+    },
+    {
+      "action_menu": [
+        "F",
+        "L",
+        "R",
+        "S"
+      ],
+      "deadline_unit": "available physical action slots including STOP",
+      "endpoint_rule": "Contact-free exclusive chair STOP within 0.60 m by H8, with the registered stationary hold.",
+      "id": "interrupted-control",
+      "interface": "pre-actuation negative control",
+      "metric": "pol",
+      "policy": "Interrupted before first applied command",
+      "scope": "Programmed prospective live evaluator integration controls",
+      "study": "Undisclosed chair before the first move",
+      "units": [
+        {
+          "cells": [
+            {
+              "action": "F",
+              "evidence": "witnessed",
+              "source": "evidence.json#/opening_certificates/interrupted-control-01-01",
+              "world": "0"
+            },
+            {
+              "action": "F",
+              "evidence": "witnessed",
+              "source": "evidence.json#/opening_certificates/interrupted-control-01-02",
+              "world": "1"
+            },
+            {
+              "action": "L",
+              "evidence": "witnessed",
+              "source": "evidence.json#/opening_certificates/interrupted-control-01-03",
+              "world": "0"
+            },
+            {
+              "action": "L",
+              "evidence": "excluded",
+              "source": "evidence.json#/opening_certificates/interrupted-control-01-04",
+              "world": "1"
+            },
+            {
+              "action": "R",
+              "evidence": "excluded",
+              "source": "evidence.json#/opening_certificates/interrupted-control-01-05",
+              "world": "0"
+            },
+            {
+              "action": "R",
+              "evidence": "witnessed",
+              "source": "evidence.json#/opening_certificates/interrupted-control-01-06",
+              "world": "1"
+            },
+            {
+              "action": "S",
+              "evidence": "excluded",
+              "source": "evidence.json#/opening_certificates/interrupted-control-01-07",
+              "world": "0"
+            },
+            {
+              "action": "S",
+              "evidence": "excluded",
+              "source": "evidence.json#/opening_certificates/interrupted-control-01-08",
+              "world": "1"
+            }
+          ],
+          "deadline": 8,
+          "id": "interrupted-control-01",
+          "roles": [
+            {
+              "id": "interrupted-control-01-01"
+            }
+          ],
+          "source": "evidence.json#/unit_checks/interrupted-control-01"
+        }
+      ],
+      "world_weights": {
+        "0": 0.5,
+        "1": 0.5
+      }
+    },
+    {
+      "endpoint_rule": "First held exclusive physical STOP at 0.92 m, collision-free throughout, 31 identical pose samples.",
+      "id": "reference-control",
+      "interface": "programmed physical RD control",
+      "metric": "rd",
+      "policy": "Latest-view side selector + shared motor control",
+      "scope": "One authored floor, one camera placement, scripted camera exposure and motor controller.",
+      "study": "Authored two-view placement 1, counterbalanced targets, one paused clock",
+      "units": [
+        {
+          "id": "reference-control-01",
+          "roles": [
+            {
+              "id": "reference-control-01-01",
+              "other": "chair-b",
+              "target": "chair-a",
+              "view": "reversing",
+              "wording": "historical"
+            },
+            {
+              "id": "reference-control-01-02",
+              "other": "chair-a",
+              "target": "chair-b",
+              "view": "reversing",
+              "wording": "historical"
+            },
+            {
+              "id": "reference-control-01-03",
+              "other": "chair-b",
+              "target": "chair-a",
+              "view": "reversing",
+              "wording": "current"
+            },
+            {
+              "id": "reference-control-01-04",
+              "other": "chair-a",
+              "target": "chair-b",
+              "view": "reversing",
+              "wording": "current"
+            },
+            {
+              "id": "reference-control-01-05",
+              "other": "chair-b",
+              "target": "chair-a",
+              "view": "stationary",
+              "wording": "historical"
+            },
+            {
+              "id": "reference-control-01-06",
+              "other": "chair-a",
+              "target": "chair-b",
+              "view": "stationary",
+              "wording": "historical"
+            },
+            {
+              "id": "reference-control-01-07",
+              "other": "chair-b",
+              "target": "chair-a",
+              "view": "stationary",
+              "wording": "current"
+            },
+            {
+              "id": "reference-control-01-08",
+              "other": "chair-a",
+              "target": "chair-b",
+              "view": "stationary",
+              "wording": "current"
+            }
+          ],
+          "source": "evidence.json#/unit_checks/reference-control-01"
+        }
+      ]
+    },
+    {
+      "action_menu": [
+        "F",
+        "L",
+        "R",
+        "S"
+      ],
+      "deadline_unit": "available physical action slots including STOP",
+      "endpoint_rule": "Contact-free exclusive chair STOP within 0.60 m by H8, with the registered stationary hold.",
+      "id": "navila-openings",
+      "interface": "native FIFO motors",
+      "metric": "pol",
+      "policy": "NaVILA Llama3-8B-8F",
+      "scope": "Unconditional eight-slot authored-floor cohort. Three placements, two clocks, two hidden goals. The original ordinary-control-conditioned grid was withheld.",
+      "study": "Undisclosed chair before the first move",
+      "units": [
+        {
+          "cells": [
+            {
+              "action": "F",
+              "evidence": "witnessed",
+              "source": "evidence.json#/opening_certificates/navila-openings-01-01",
+              "world": "0"
+            },
+            {
+              "action": "F",
+              "evidence": "witnessed",
+              "source": "evidence.json#/opening_certificates/navila-openings-01-02",
+              "world": "1"
+            },
+            {
+              "action": "L",
+              "evidence": "witnessed",
+              "source": "evidence.json#/opening_certificates/navila-openings-01-03",
+              "world": "0"
+            },
+            {
+              "action": "L",
+              "evidence": "excluded",
+              "source": "evidence.json#/opening_certificates/navila-openings-01-04",
+              "world": "1"
+            },
+            {
+              "action": "R",
+              "evidence": "excluded",
+              "source": "evidence.json#/opening_certificates/navila-openings-01-05",
+              "world": "0"
+            },
+            {
+              "action": "R",
+              "evidence": "witnessed",
+              "source": "evidence.json#/opening_certificates/navila-openings-01-06",
+              "world": "1"
+            },
+            {
+              "action": "S",
+              "evidence": "excluded",
+              "source": "evidence.json#/opening_certificates/navila-openings-01-07",
+              "world": "0"
+            },
+            {
+              "action": "S",
+              "evidence": "excluded",
+              "source": "evidence.json#/opening_certificates/navila-openings-01-08",
+              "world": "1"
+            }
+          ],
+          "deadline": 8,
+          "id": "navila-openings-01",
+          "roles": [
+            {
+              "id": "navila-openings-01-01"
+            },
+            {
+              "id": "navila-openings-01-02"
+            }
+          ],
+          "source": "evidence.json#/unit_checks/navila-openings-01"
+        },
+        {
+          "cells": [
+            {
+              "action": "F",
+              "evidence": "witnessed",
+              "source": "evidence.json#/opening_certificates/navila-openings-02-01",
+              "world": "0"
+            },
+            {
+              "action": "F",
+              "evidence": "witnessed",
+              "source": "evidence.json#/opening_certificates/navila-openings-02-02",
+              "world": "1"
+            },
+            {
+              "action": "L",
+              "evidence": "witnessed",
+              "source": "evidence.json#/opening_certificates/navila-openings-02-03",
+              "world": "0"
+            },
+            {
+              "action": "L",
+              "evidence": "excluded",
+              "source": "evidence.json#/opening_certificates/navila-openings-02-04",
+              "world": "1"
+            },
+            {
+              "action": "R",
+              "evidence": "excluded",
+              "source": "evidence.json#/opening_certificates/navila-openings-02-05",
+              "world": "0"
+            },
+            {
+              "action": "R",
+              "evidence": "witnessed",
+              "source": "evidence.json#/opening_certificates/navila-openings-02-06",
+              "world": "1"
+            },
+            {
+              "action": "S",
+              "evidence": "excluded",
+              "source": "evidence.json#/opening_certificates/navila-openings-02-07",
+              "world": "0"
+            },
+            {
+              "action": "S",
+              "evidence": "excluded",
+              "source": "evidence.json#/opening_certificates/navila-openings-02-08",
+              "world": "1"
+            }
+          ],
+          "deadline": 8,
+          "id": "navila-openings-02",
+          "roles": [
+            {
+              "id": "navila-openings-02-01"
+            },
+            {
+              "id": "navila-openings-02-02"
+            }
+          ],
+          "source": "evidence.json#/unit_checks/navila-openings-02"
+        },
+        {
+          "cells": [
+            {
+              "action": "F",
+              "evidence": "witnessed",
+              "source": "evidence.json#/opening_certificates/navila-openings-03-01",
+              "world": "0"
+            },
+            {
+              "action": "F",
+              "evidence": "witnessed",
+              "source": "evidence.json#/opening_certificates/navila-openings-03-02",
+              "world": "1"
+            },
+            {
+              "action": "L",
+              "evidence": "witnessed",
+              "source": "evidence.json#/opening_certificates/navila-openings-03-03",
+              "world": "0"
+            },
+            {
+              "action": "L",
+              "evidence": "excluded",
+              "source": "evidence.json#/opening_certificates/navila-openings-03-04",
+              "world": "1"
+            },
+            {
+              "action": "R",
+              "evidence": "excluded",
+              "source": "evidence.json#/opening_certificates/navila-openings-03-05",
+              "world": "0"
+            },
+            {
+              "action": "R",
+              "evidence": "witnessed",
+              "source": "evidence.json#/opening_certificates/navila-openings-03-06",
+              "world": "1"
+            },
+            {
+              "action": "S",
+              "evidence": "excluded",
+              "source": "evidence.json#/opening_certificates/navila-openings-03-07",
+              "world": "0"
+            },
+            {
+              "action": "S",
+              "evidence": "excluded",
+              "source": "evidence.json#/opening_certificates/navila-openings-03-08",
+              "world": "1"
+            }
+          ],
+          "deadline": 8,
+          "id": "navila-openings-03",
+          "roles": [
+            {
+              "id": "navila-openings-03-01"
+            },
+            {
+              "id": "navila-openings-03-02"
+            }
+          ],
+          "source": "evidence.json#/unit_checks/navila-openings-03"
+        },
+        {
+          "cells": [
+            {
+              "action": "F",
+              "evidence": "witnessed",
+              "source": "evidence.json#/opening_certificates/navila-openings-04-01",
+              "world": "0"
+            },
+            {
+              "action": "F",
+              "evidence": "witnessed",
+              "source": "evidence.json#/opening_certificates/navila-openings-04-02",
+              "world": "1"
+            },
+            {
+              "action": "L",
+              "evidence": "witnessed",
+              "source": "evidence.json#/opening_certificates/navila-openings-04-03",
+              "world": "0"
+            },
+            {
+              "action": "L",
+              "evidence": "excluded",
+              "source": "evidence.json#/opening_certificates/navila-openings-04-04",
+              "world": "1"
+            },
+            {
+              "action": "R",
+              "evidence": "excluded",
+              "source": "evidence.json#/opening_certificates/navila-openings-04-05",
+              "world": "0"
+            },
+            {
+              "action": "R",
+              "evidence": "witnessed",
+              "source": "evidence.json#/opening_certificates/navila-openings-04-06",
+              "world": "1"
+            },
+            {
+              "action": "S",
+              "evidence": "excluded",
+              "source": "evidence.json#/opening_certificates/navila-openings-04-07",
+              "world": "0"
+            },
+            {
+              "action": "S",
+              "evidence": "excluded",
+              "source": "evidence.json#/opening_certificates/navila-openings-04-08",
+              "world": "1"
+            }
+          ],
+          "deadline": 8,
+          "id": "navila-openings-04",
+          "roles": [
+            {
+              "id": "navila-openings-04-01"
+            },
+            {
+              "id": "navila-openings-04-02"
+            }
+          ],
+          "source": "evidence.json#/unit_checks/navila-openings-04"
+        },
+        {
+          "cells": [
+            {
+              "action": "F",
+              "evidence": "witnessed",
+              "source": "evidence.json#/opening_certificates/navila-openings-05-01",
+              "world": "0"
+            },
+            {
+              "action": "F",
+              "evidence": "witnessed",
+              "source": "evidence.json#/opening_certificates/navila-openings-05-02",
+              "world": "1"
+            },
+            {
+              "action": "L",
+              "evidence": "witnessed",
+              "source": "evidence.json#/opening_certificates/navila-openings-05-03",
+              "world": "0"
+            },
+            {
+              "action": "L",
+              "evidence": "excluded",
+              "source": "evidence.json#/opening_certificates/navila-openings-05-04",
+              "world": "1"
+            },
+            {
+              "action": "R",
+              "evidence": "excluded",
+              "source": "evidence.json#/opening_certificates/navila-openings-05-05",
+              "world": "0"
+            },
+            {
+              "action": "R",
+              "evidence": "witnessed",
+              "source": "evidence.json#/opening_certificates/navila-openings-05-06",
+              "world": "1"
+            },
+            {
+              "action": "S",
+              "evidence": "excluded",
+              "source": "evidence.json#/opening_certificates/navila-openings-05-07",
+              "world": "0"
+            },
+            {
+              "action": "S",
+              "evidence": "excluded",
+              "source": "evidence.json#/opening_certificates/navila-openings-05-08",
+              "world": "1"
+            }
+          ],
+          "deadline": 8,
+          "id": "navila-openings-05",
+          "roles": [
+            {
+              "id": "navila-openings-05-01"
+            },
+            {
+              "id": "navila-openings-05-02"
+            }
+          ],
+          "source": "evidence.json#/unit_checks/navila-openings-05"
+        },
+        {
+          "cells": [
+            {
+              "action": "F",
+              "evidence": "witnessed",
+              "source": "evidence.json#/opening_certificates/navila-openings-06-01",
+              "world": "0"
+            },
+            {
+              "action": "F",
+              "evidence": "witnessed",
+              "source": "evidence.json#/opening_certificates/navila-openings-06-02",
+              "world": "1"
+            },
+            {
+              "action": "L",
+              "evidence": "witnessed",
+              "source": "evidence.json#/opening_certificates/navila-openings-06-03",
+              "world": "0"
+            },
+            {
+              "action": "L",
+              "evidence": "excluded",
+              "source": "evidence.json#/opening_certificates/navila-openings-06-04",
+              "world": "1"
+            },
+            {
+              "action": "R",
+              "evidence": "excluded",
+              "source": "evidence.json#/opening_certificates/navila-openings-06-05",
+              "world": "0"
+            },
+            {
+              "action": "R",
+              "evidence": "witnessed",
+              "source": "evidence.json#/opening_certificates/navila-openings-06-06",
+              "world": "1"
+            },
+            {
+              "action": "S",
+              "evidence": "excluded",
+              "source": "evidence.json#/opening_certificates/navila-openings-06-07",
+              "world": "0"
+            },
+            {
+              "action": "S",
+              "evidence": "excluded",
+              "source": "evidence.json#/opening_certificates/navila-openings-06-08",
+              "world": "1"
+            }
+          ],
+          "deadline": 8,
+          "id": "navila-openings-06",
+          "roles": [
+            {
+              "id": "navila-openings-06-01"
+            },
+            {
+              "id": "navila-openings-06-02"
+            }
+          ],
+          "source": "evidence.json#/unit_checks/navila-openings-06"
+        }
+      ],
+      "world_weights": {
+        "0": 0.5,
+        "1": 0.5
+      }
+    },
+    {
+      "endpoint_rule": "Clean voluntary stable return to superseded A",
+      "id": "reminder-control",
+      "interface": "frozen visual specialist choosing every treatment motor",
+      "metric": "cgr",
+      "policy": "Fitted chair/post specialist",
+      "scope": "One authored floor, two exchanged appearances, independent hidden probes and strict shams.",
+      "study": "Continuous kinematic chair/post specialist",
+      "units": [
+        {
+          "id": "reminder-control-01",
+          "objects": {
+            "A": "A",
+            "B": "B",
+            "C": "C"
+          },
+          "roles": [
+            {
+              "cue": "probe",
+              "history": "A",
+              "id": "reminder-control-01-01"
+            },
+            {
+              "cue": "probe",
+              "history": "C",
+              "id": "reminder-control-01-02"
+            },
+            {
+              "cue": "reveal",
+              "history": "A",
+              "id": "reminder-control-01-03"
+            },
+            {
+              "cue": "sham",
+              "history": "A",
+              "id": "reminder-control-01-04"
+            },
+            {
+              "cue": "reveal",
+              "history": "C",
+              "id": "reminder-control-01-05"
+            },
+            {
+              "cue": "sham",
+              "history": "C",
+              "id": "reminder-control-01-06"
+            }
+          ],
+          "source": "evidence.json#/unit_checks/reminder-control-01"
+        },
+        {
+          "id": "reminder-control-02",
+          "objects": {
+            "A": "A",
+            "B": "B",
+            "C": "C"
+          },
+          "roles": [
+            {
+              "cue": "probe",
+              "history": "A",
+              "id": "reminder-control-02-01"
+            },
+            {
+              "cue": "probe",
+              "history": "C",
+              "id": "reminder-control-02-02"
+            },
+            {
+              "cue": "reveal",
+              "history": "A",
+              "id": "reminder-control-02-03"
+            },
+            {
+              "cue": "sham",
+              "history": "A",
+              "id": "reminder-control-02-04"
+            },
+            {
+              "cue": "reveal",
+              "history": "C",
+              "id": "reminder-control-02-05"
+            },
+            {
+              "cue": "sham",
+              "history": "C",
+              "id": "reminder-control-02-06"
+            }
+          ],
+          "source": "evidence.json#/unit_checks/reminder-control-02"
+        }
+      ]
+    }
+  ],
+  "schema": "navwitness.benchmark/1"
+}
